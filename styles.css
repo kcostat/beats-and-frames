@@ -80,7 +80,7 @@ a { color: inherit; text-decoration: none; }
   object-fit: contain;
   filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.28));
 }
-.hero-nav { display: flex; gap: 26px; flex-wrap: wrap; }
+.hero-nav { display: flex; gap: 18px; flex-wrap: wrap; }
 .hero-nav a { font-weight: 700; opacity: 0.86; transition: opacity 0.15s; }
 .hero-nav a:hover { opacity: 1; color: var(--pink); }
 .hero-right-hud { display: flex; align-items: center; gap: 20px; font-weight: 700; }
@@ -336,7 +336,7 @@ a { color: inherit; text-decoration: none; }
 .split-end i { width: 42px; height: 2px; background: var(--pink); display: block; margin-top: 14px; }
 
 /* 04 Audio Series */
-.audio-section { padding: 64px 0; background: var(--paper); }
+.audio-section { padding: 88px 0 64px; background: var(--paper); }
 .series-banner { background: #fff; border: 1px solid var(--border-light); padding: 24px; margin-bottom: 22px; }
 .series-banner .badge { display: inline-block; background: var(--ink); color: #fff; padding: 3px 10px; font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; font-weight: 700; margin-bottom: 8px; }
 .series-banner h3 { margin: 0 0 4px; font-size: 1.5rem; font-family: 'Oswald', sans-serif; }
@@ -677,6 +677,953 @@ body.is-inner .inner-topbar { display: flex; }
 .audio-section[class*="theme-"] .tl-detail,
 .audio-section[class*="theme-"] .tl-node.active { border-color: var(--theme-accent, var(--pink)); }
 
+/* ===== ÁUDIO-SÉRIES: EM BREVE NO AR ===== */
+.series-coming-soon {
+  position: relative;
+  border-left: 4px solid var(--theme-accent, var(--pink));
+}
+.series-banner-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+.series-banner-head .badge { margin-bottom: 0; }
+.soon-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  padding: 5px 12px;
+  background: rgba(230, 30, 107, 0.16);
+  border: 1px solid rgba(230, 30, 107, 0.55);
+  color: #fff;
+}
+.soon-pill i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--pink);
+  box-shadow: 0 0 10px var(--pink);
+  animation: bfPulse 1.4s ease-in-out infinite;
+}
+@keyframes bfPulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.35; transform: scale(0.82); }
+}
+.series-banner-sub {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.78rem;
+  color: #cbd5e1;
+  letter-spacing: 0.04em;
+  margin-bottom: 6px;
+}
+.soon-callout {
+  margin-top: 16px;
+  padding: 16px 18px;
+  background: rgba(15, 23, 42, 0.55);
+  border: 1px dashed rgba(230, 30, 107, 0.45);
+}
+.soon-callout strong {
+  display: block;
+  font-family: 'Oswald', sans-serif;
+  font-size: 1.15rem;
+  letter-spacing: 0.03em;
+  color: #fff;
+  margin-bottom: 4px;
+}
+.soon-callout p {
+  margin: 0 !important;
+  font-size: 0.88rem;
+  line-height: 1.55;
+}
+
+/* ===== SYNTH STUDIO CONSOLE + MIDI RECORDER ===== */
+.env-oct-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.env-oct-label {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  color: #cbd5e1;
+}
+.env-oct-btns {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.env-oct-val {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem;
+  color: #fff;
+  min-width: 48px;
+  text-align: center;
+}
+.midi-bar {
+  margin-top: 18px;
+  padding: 14px 16px;
+  background: #0b0e13;
+  border: 1px solid #262c35;
+}
+.midi-bar-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+.midi-bar-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.74rem;
+}
+.midi-bar-title strong {
+  color: #fff;
+  letter-spacing: 0.1em;
+}
+.midi-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #475569;
+  transition: background 0.15s, box-shadow 0.15s;
+}
+.midi-dot.active {
+  background: #ef4444;
+  box-shadow: 0 0 12px #ef4444;
+  animation: bfPulse 0.9s ease-in-out infinite;
+}
+.midi-status {
+  color: #94a3b8;
+  font-size: 0.72rem;
+}
+.midi-hw-badge {
+  padding: 2px 8px;
+  background: rgba(16, 185, 129, 0.16);
+  border: 1px solid rgba(16, 185, 129, 0.5);
+  color: #34d399;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+.midi-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.midi-btn {
+  background: #1b212a;
+  color: #e2e8f0;
+  border: 1px solid #334155;
+  padding: 8px 13px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s, opacity 0.15s;
+}
+.midi-btn:hover:not(:disabled) {
+  background: #28313e;
+  border-color: #64748b;
+}
+.midi-btn:disabled {
+  opacity: 0.38;
+  cursor: not-allowed;
+}
+.midi-btn-rec {
+  background: rgba(239, 68, 68, 0.16);
+  border-color: #ef4444;
+  color: #fecaca;
+}
+.midi-btn-rec:hover:not(:disabled) {
+  background: #dc2626;
+  color: #fff;
+}
+.midi-btn-rec.is-recording {
+  background: #ef4444;
+  border-color: #f87171;
+  color: #fff;
+}
+.midi-btn-dl {
+  background: rgba(56, 189, 248, 0.14);
+  border-color: #38bdf8;
+  color: #bae6fd;
+}
+.midi-btn-dl:hover:not(:disabled) {
+  background: #0284c7;
+  border-color: #38bdf8;
+  color: #fff;
+}
+.midi-btn-ghost {
+  background: transparent;
+  border-color: #334155;
+  color: #94a3b8;
+}
+.midi-roll-wrap {
+  width: 100%;
+  border: 1px solid #1e242d;
+  background: #0a0d11;
+  overflow: hidden;
+}
+#midi-roll-canvas {
+  display: block;
+  width: 100%;
+  height: 58px;
+}
+.synth-keys {
+  display: flex;
+  gap: 3px;
+  margin-top: 16px;
+  overflow-x: auto;
+  padding-bottom: 6px;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.s-key {
+  flex: 1 0 34px;
+  min-width: 34px;
+  height: 92px;
+  background: linear-gradient(180deg, #ffffff 0%, #eef2f6 100%);
+  color: #111315;
+  border: 1px solid #cbd5e1;
+  border-radius: 0 0 4px 4px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.64rem;
+  font-weight: 700;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 2px 7px;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: background 0.06s, transform 0.06s;
+}
+.s-key.blk {
+  flex: 0.82 0 27px;
+  min-width: 27px;
+  height: 62px;
+  background: linear-gradient(180deg, #272d37 0%, #111419 100%);
+  color: #e2e8f0;
+  border-color: #090b0f;
+}
+.s-key.is-pressed,
+.s-key:active {
+  background: var(--pink) !important;
+  color: #fff !important;
+  border-color: var(--pink) !important;
+  transform: translateY(2px);
+}
+.s-key-kbd {
+  font-size: 0.56rem;
+  opacity: 0.52;
+  padding: 1px 4px;
+  border: 1px solid currentColor;
+  border-radius: 2px;
+}
+.s-key-note {
+  font-size: 0.64rem;
+}
+.synth-hint {
+  margin-top: 10px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.68rem;
+  color: #94a3b8;
+  letter-spacing: 0.03em;
+}
+
+/* ===== TURISTINHA ESPACIAL — UNIVERSO ILUSTRADO ===== */
+.turistinha-section {
+  background: #090d16;
+  color: #f8fafc;
+}
+.turi-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 92px 0 64px;
+  background:
+    radial-gradient(circle at 18% 22%, rgba(56, 189, 248, 0.22), transparent 46%),
+    radial-gradient(circle at 82% 28%, rgba(132, 204, 85, 0.2), transparent 44%),
+    radial-gradient(circle at 55% 95%, rgba(245, 158, 11, 0.14), transparent 48%),
+    linear-gradient(180deg, #0b1120 0%, #090d16 100%);
+  border-bottom: 1px solid rgba(148, 163, 184, 0.16);
+}
+.turi-bubbles {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+.turi-bubbles span {
+  position: absolute;
+  border-radius: 50%;
+  border: 1px solid rgba(186, 230, 253, 0.35);
+  background: radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.25), rgba(56, 189, 248, 0.06) 65%, transparent);
+  animation: turiFloat 12s ease-in-out infinite;
+}
+.turi-bubbles span:nth-child(1) { width: 74px; height: 74px; left: 6%; top: 18%; animation-delay: 0s; }
+.turi-bubbles span:nth-child(2) { width: 38px; height: 38px; left: 22%; top: 72%; animation-delay: 2s; }
+.turi-bubbles span:nth-child(3) { width: 52px; height: 52px; left: 48%; top: 14%; animation-delay: 4s; }
+.turi-bubbles span:nth-child(4) { width: 28px; height: 28px; left: 62%; top: 78%; animation-delay: 1s; }
+.turi-bubbles span:nth-child(5) { width: 64px; height: 64px; right: 7%; top: 16%; animation-delay: 3s; }
+.turi-bubbles span:nth-child(6) { width: 34px; height: 34px; right: 18%; bottom: 14%; animation-delay: 5s; }
+@keyframes turiFloat {
+  0%, 100% { transform: translateY(0) scale(1); opacity: 0.55; }
+  50% { transform: translateY(-18px) scale(1.06); opacity: 0.9; }
+}
+.turi-hero-grid {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 44px;
+  align-items: center;
+}
+.turi-eyebrow {
+  display: inline-block;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: #84cc55;
+  padding: 5px 12px;
+  background: rgba(132, 204, 85, 0.12);
+  border: 1px solid rgba(132, 204, 85, 0.38);
+  margin-bottom: 16px;
+}
+.turi-title {
+  font-family: 'Oswald', sans-serif;
+  font-size: clamp(2.8rem, 6vw, 4.8rem);
+  line-height: 0.96;
+  margin: 0 0 18px;
+  letter-spacing: 0.02em;
+  background: linear-gradient(120deg, #a3e635 0%, #38bdf8 55%, #fbbf24 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.turi-lead {
+  font-size: 1.08rem;
+  line-height: 1.65;
+  color: #e2e8f0;
+  margin: 0 0 26px;
+  max-width: 58ch;
+}
+.turi-cta-row {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 28px;
+}
+.turi-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 13px 22px;
+  background: #84cc55;
+  color: #09101a;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  border: 0;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.15s, background 0.15s;
+}
+.turi-btn-primary:hover {
+  background: #a3e635;
+  transform: translateY(-2px);
+}
+.turi-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 13px 20px;
+  background: rgba(56, 189, 248, 0.12);
+  color: #e0f2fe;
+  border: 1px solid rgba(56, 189, 248, 0.45);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+}
+.turi-btn-secondary:hover {
+  background: rgba(56, 189, 248, 0.24);
+  border-color: #38bdf8;
+}
+.turi-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  padding-top: 22px;
+  border-top: 1px solid rgba(148, 163, 184, 0.2);
+}
+.turi-stats strong {
+  display: block;
+  font-family: 'Oswald', sans-serif;
+  font-size: 1.2rem;
+  color: #fbbf24;
+  letter-spacing: 0.04em;
+}
+.turi-stats span {
+  font-size: 0.78rem;
+  color: #94a3b8;
+}
+.turi-hero-visual {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr;
+  justify-items: center;
+}
+.turi-portrait-card {
+  width: 100%;
+  max-width: 340px;
+  background: linear-gradient(180deg, #fffaf0 0%, #fef3c7 100%);
+  border: 3px solid rgba(251, 191, 36, 0.55);
+  border-radius: 26px;
+  padding: 16px 16px 0;
+  overflow: hidden;
+  box-shadow: 0 28px 60px rgba(0, 0, 0, 0.48), 0 0 40px rgba(56, 189, 248, 0.16);
+}
+.turi-portrait-card img {
+  display: block;
+  width: 100%;
+  height: 410px;
+  object-fit: contain;
+  object-position: bottom center;
+}
+.turi-logo-badge {
+  position: absolute;
+  top: -14px;
+  left: 6px;
+  width: 168px;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 2px solid rgba(132, 204, 85, 0.65);
+  box-shadow: 0 12px 26px rgba(0, 0, 0, 0.45);
+  background: #060910;
+}
+.turi-logo-badge img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.turi-ship-card {
+  position: absolute;
+  bottom: -16px;
+  right: 0;
+  width: 175px;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #fff;
+  border: 2px solid rgba(56, 189, 248, 0.7);
+  box-shadow: 0 16px 32px rgba(0, 0, 0, 0.45);
+}
+.turi-ship-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Turistinha Bands */
+.turi-band {
+  padding: 64px 0;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.12);
+}
+.turi-story-band { background: #0c1220; }
+.turi-biomes-band { background: #090d16; }
+.turi-bible-band { background: #0e1626; }
+.turi-episodes-band { background: #090d16; }
+.turi-shorts-band { background: #0c1220; }
+.turi-partner-band {
+  background: linear-gradient(135deg, #10192d 0%, #141c24 100%);
+  border-bottom: 0;
+}
+.turi-sec-head { margin-bottom: 30px; }
+.turi-sec-head-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.turi-kicker {
+  display: inline-block;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: #38bdf8;
+  margin-bottom: 8px;
+}
+.turi-sec-head h2 {
+  font-family: 'Oswald', sans-serif;
+  font-size: clamp(1.9rem, 3.6vw, 2.7rem);
+  margin: 0 0 8px;
+  color: #fff;
+  letter-spacing: 0.02em;
+}
+.turi-sec-sub {
+  margin: 0;
+  color: #cbd5e1;
+  font-size: 0.96rem;
+  max-width: 66ch;
+}
+
+/* Story Cards */
+.turi-story-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+.turi-story-card {
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  border-top: 3px solid #84cc55;
+  padding: 26px 24px;
+  border-radius: 12px;
+}
+.turi-story-card:nth-child(2) { border-top-color: #38bdf8; }
+.turi-story-card:nth-child(3) { border-top-color: #fbbf24; }
+.turi-card-icon {
+  font-size: 1.9rem;
+  margin-bottom: 10px;
+}
+.turi-card-kicker {
+  display: block;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: #94a3b8;
+  margin-bottom: 6px;
+}
+.turi-story-card h3 {
+  font-family: 'Oswald', sans-serif;
+  font-size: 1.38rem;
+  margin: 0 0 10px;
+  color: #fff;
+}
+.turi-story-card p {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.62;
+  color: #cbd5e1;
+}
+
+/* Biomes Gallery */
+.turi-biomes-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+.turi-biome-card {
+  margin: 0;
+  background: #111827;
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.2s, border-color 0.2s;
+}
+.turi-biome-card:hover {
+  transform: translateY(-4px);
+  border-color: #38bdf8;
+}
+.turi-biome-img-wrap {
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: #0b1120;
+}
+.turi-biome-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.35s;
+}
+.turi-biome-card:hover .turi-biome-img-wrap img {
+  transform: scale(1.06);
+}
+.turi-biome-card figcaption {
+  padding: 13px 14px 15px;
+}
+.turi-biome-card strong {
+  display: block;
+  font-family: 'Oswald', sans-serif;
+  font-size: 1.05rem;
+  color: #fff;
+  margin-bottom: 3px;
+}
+.turi-biome-card span {
+  display: block;
+  font-size: 0.8rem;
+  line-height: 1.45;
+  color: #94a3b8;
+}
+
+/* Visual Bible Showcase */
+.turi-bible-tabs {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.turi-tab-btn {
+  background: rgba(255, 255, 255, 0.05);
+  color: #cbd5e1;
+  border: 1px solid rgba(148, 163, 184, 0.28);
+  padding: 9px 14px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  cursor: pointer;
+}
+.turi-tab-btn.active,
+.turi-tab-btn:hover {
+  background: #fbbf24;
+  color: #0b1120;
+  border-color: #fbbf24;
+}
+.turi-bible-frame {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 2px solid rgba(251, 191, 36, 0.35);
+  background: #fdf8ee;
+  cursor: zoom-in;
+  box-shadow: 0 22px 48px rgba(0, 0, 0, 0.42);
+}
+.turi-bible-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 620px;
+  object-fit: contain;
+}
+.turi-zoom-hint {
+  display: block;
+  text-align: center;
+  background: #0b1120;
+  color: #fef3c7;
+  padding: 10px 14px;
+  border-top: 1px solid rgba(251, 191, 36, 0.25);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+}
+.turi-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(5, 8, 15, 0.92);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 28px;
+}
+.turi-lightbox[hidden] { display: none; }
+.turi-lightbox img {
+  max-width: 96vw;
+  max-height: 90vh;
+  border-radius: 10px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.7);
+}
+.turi-lightbox-close {
+  position: fixed;
+  top: 20px;
+  right: 24px;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  background: rgba(15, 23, 42, 0.9);
+  color: #fff;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+/* Horizontal Episodes Cinema */
+.turi-cinema {
+  display: grid;
+  grid-template-columns: 1.45fr 0.85fr;
+  gap: 28px;
+  align-items: center;
+  background: #101726;
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  border-radius: 16px;
+  padding: 22px;
+  margin-bottom: 24px;
+}
+.turi-cinema-screen {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  background: #000;
+  border-radius: 10px;
+  overflow: hidden;
+}
+.turi-cinema-screen iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+.turi-poster-btn {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  background: #000;
+  cursor: pointer;
+}
+.turi-poster-btn img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s, opacity 0.3s;
+}
+.turi-poster-btn:hover img {
+  transform: scale(1.03);
+  opacity: 0.88;
+}
+.turi-play-orb {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: rgba(132, 204, 85, 0.94);
+  color: #09101a;
+  font-size: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-left: 4px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.55);
+}
+.turi-ep-tag {
+  display: inline-block;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: #fbbf24;
+  margin-bottom: 8px;
+}
+.turi-cinema-meta h3 {
+  font-family: 'Oswald', sans-serif;
+  font-size: 1.75rem;
+  line-height: 1.12;
+  margin: 0 0 12px;
+  color: #fff;
+}
+.turi-cinema-meta p {
+  margin: 0 0 20px;
+  font-size: 0.94rem;
+  line-height: 1.6;
+  color: #cbd5e1;
+}
+.turi-cinema-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.turi-ep-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 14px;
+}
+.turi-ep-card {
+  background: #101726;
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: border-color 0.18s, transform 0.18s;
+}
+.turi-ep-card:hover,
+.turi-ep-card.active {
+  border-color: #84cc55;
+  transform: translateY(-3px);
+}
+.turi-ep-thumb {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  background: #000;
+  overflow: hidden;
+}
+.turi-ep-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.turi-ep-num {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  background: rgba(9, 13, 22, 0.85);
+  color: #84cc55;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.66rem;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 4px;
+}
+.turi-ep-play-mini {
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: rgba(132, 204, 85, 0.92);
+  color: #09101a;
+  font-size: 0.72rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-left: 2px;
+}
+.turi-ep-info {
+  padding: 11px 12px 13px;
+}
+.turi-ep-tag-sm {
+  display: block;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.6rem;
+  color: #38bdf8;
+  letter-spacing: 0.1em;
+  margin-bottom: 4px;
+}
+.turi-ep-info h4 {
+  margin: 0;
+  font-size: 0.84rem;
+  line-height: 1.35;
+  color: #f8fafc;
+}
+
+/* Vertical Shorts 9:16 */
+.turi-shorts-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  justify-items: center;
+}
+.turi-short-phone {
+  width: 100%;
+  max-width: 270px;
+}
+.turi-short-poster {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  background: #0b1120;
+  cursor: pointer;
+}
+.turi-short-poster img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.turi-short-play-badge {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(132, 204, 85, 0.94);
+  color: #09101a;
+  padding: 10px 16px;
+  border-radius: 999px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  white-space: nowrap;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.5);
+}
+.turi-short-tag {
+  display: block;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.64rem;
+  color: #38bdf8;
+  letter-spacing: 0.1em;
+  margin-bottom: 2px;
+}
+.turi-short-phone .phone-caption a {
+  color: #84cc55;
+  text-decoration: none;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.7rem;
+}
+.turi-short-phone .phone-caption a:hover {
+  text-decoration: underline;
+}
+
+/* Partner Banner */
+.turi-partner-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  flex-wrap: wrap;
+  padding: 32px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(132, 204, 85, 0.32);
+  border-radius: 16px;
+}
+.turi-partner-box h3 {
+  font-family: 'Oswald', sans-serif;
+  font-size: 1.75rem;
+  margin: 0 0 8px;
+  color: #fff;
+  max-width: 34ch;
+}
+.turi-partner-box p {
+  margin: 0;
+  color: #cbd5e1;
+  font-size: 0.94rem;
+  max-width: 56ch;
+}
+.turi-partner-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 1120px) {
+  .turi-ep-grid { grid-template-columns: repeat(3, 1fr); }
+  .turi-shorts-grid { grid-template-columns: repeat(2, 1fr); }
+  .turi-biomes-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
 @media (max-width: 960px) {
   .vf-grid, .featured-stage, .split-banner, .contact-grid, .sage-grid { grid-template-columns: 1fr; }
   .vf-side { display: none; }
@@ -690,4 +1637,9 @@ body.is-inner .inner-topbar { display: flex; }
   .env-fm80-iframe { height: 740px; min-height: 580px; }
   .topbar-logo-img { height: 24px; }
   .hero-topbar, .inner-topbar { padding: 14px 18px; }
+  .turi-hero-grid, .turi-story-grid, .turi-cinema { grid-template-columns: 1fr; }
+  .turi-hero-visual { margin-top: 24px; }
+  .turi-ep-grid { grid-template-columns: repeat(2, 1fr); }
+  .turi-shorts-grid { grid-template-columns: 1fr; }
+  .turi-stats { grid-template-columns: 1fr; }
 }

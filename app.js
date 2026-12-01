@@ -5,6 +5,7 @@ const I18N = {
     meta_desc: 'Beats and Frames Lab (beatsandframes.com.br): Música, imagem e histórias em movimento. Direção, conteúdo customizado, documentário, publicidade e séries.',
     nav_work: 'Work',
     nav_vertical: 'Vertical 9:16',
+    nav_turistinha: 'Turistinha',
     nav_prod: 'Produtora',
     nav_about: 'Sobre',
     nav_audio: 'Áudio-Séries',
@@ -42,8 +43,11 @@ const I18N = {
     about_copy2: 'Sua trajetória combina apuração jornalística, olhar humano e linguagem cinematográfica para contar histórias que conectam.',
     about_cta: 'CONHEÇA A TRAJETÓRIA →',
     audio_heading: 'ÁUDIO-SÉRIES',
-    audio_sub: '44 EPISÓDIOS EM 6 SÉRIES ORIGINAIS.',
+    audio_sub: 'VOLTAGEM: A HISTÓRIA DOS SINTETIZADORES — EM BREVE NO AR.',
     audio_desc: 'Pesquisa histórica, roteiro, trilha e locução por Kiko Costato.',
+    audio_soon_badge: 'EM BREVE NO AR',
+    audio_soon_title: 'A série sobre os sintetizadores estreia em breve.',
+    audio_soon_desc: 'Estamos finalizando os episódios de Voltagem — uma jornada sonora pela história dos sintetizadores, do Theremin e Moog aos clássicos digitais e pioneiros brasileiros. Enquanto a série não vai ao ar, toque no Synth Studio Console abaixo, grave sua performance e baixe seu arquivo MIDI (.mid).',
     mode_rss: 'Player HTML5 Direto / Feed RSS Aberto',
     mode_embed: 'Embed Mixcloud / YouTube (Royalties Licenciados)',
     contact_heading: 'VAMOS<br><span class="pink">CONVERSAR?</span>',
@@ -62,6 +66,7 @@ const I18N = {
     meta_desc: 'Beats and Frames Lab (beatsandframes.com.br): Music, image and stories in motion. Directing, branded content, documentary, advertising and series.',
     nav_work: 'Work',
     nav_vertical: 'Vertical 9:16',
+    nav_turistinha: 'Turistinha',
     nav_prod: 'Production',
     nav_about: 'About',
     nav_audio: 'Audio-Series',
@@ -99,8 +104,11 @@ const I18N = {
     about_copy2: 'His path blends journalistic depth, human perspective and cinematic language to tell stories that connect.',
     about_cta: 'EXPLORE THE WORK →',
     audio_heading: 'AUDIO-SERIES',
-    audio_sub: '44 EPISODES ACROSS 6 ORIGINAL SERIES.',
+    audio_sub: 'VOLTAGEM: THE HISTORY OF SYNTHESIZERS — COMING SOON.',
     audio_desc: 'Historical research, scriptwriting, score and narration by Kiko Costato.',
+    audio_soon_badge: 'COMING SOON',
+    audio_soon_title: 'The synthesizer documentary series is launching soon.',
+    audio_soon_desc: 'We are putting the finishing touches on Voltagem — a sonic journey through the history of synthesizers, from Theremin and Moog to digital icons and Brazilian pioneers. While the series prepares to go on air, play the Synth Studio Console below, record your performance and export your MIDI (.mid) file.',
     mode_rss: 'Direct HTML5 Player / Open RSS Feed',
     mode_embed: 'Mixcloud / YouTube Embed (Licensed Royalties)',
     contact_heading: 'LET’S<br><span class="pink">TALK?</span>',
@@ -119,6 +127,7 @@ const I18N = {
     meta_desc: 'Beats and Frames Lab (beatsandframes.com.br): Música, imagen e historias en movimiento. Dirección, contenido de marca, documental, publicidad y series.',
     nav_work: 'Work',
     nav_vertical: 'Vertical 9:16',
+    nav_turistinha: 'Turistinha',
     nav_prod: 'Productora',
     nav_about: 'Sobre',
     nav_audio: 'Audio-Series',
@@ -156,8 +165,11 @@ const I18N = {
     about_copy2: 'Su trayectoria combina rigor periodístico, mirada humana y lenguaje cinematográfico para contar historias que conectan.',
     about_cta: 'CONOCE LA TRAYECTORIA →',
     audio_heading: 'AUDIO-SERIES',
-    audio_sub: '44 EPISODIOS EN 6 SERIES ORIGINALES.',
+    audio_sub: 'VOLTAGEM: LA HISTORIA DE LOS SINTETIZADORES — PRÓXIMAMENTE AL AIRE.',
     audio_desc: 'Investigación histórica, guion, música original y locución por Kiko Costato.',
+    audio_soon_badge: 'PRÓXIMAMENTE AL AIRE',
+    audio_soon_title: 'La serie sobre los sintetizadores se estrena muy pronto.',
+    audio_soon_desc: 'Estamos finalizando Voltagem — un viaje sonoro por la historia de los sintetizadores, del Theremin y Moog a los clásicos digitales y pioneros brasileños. Mientras se estrena, toca en el Synth Studio Console abajo, graba tu interpretación y descarga tu archivo MIDI (.mid).',
     mode_rss: 'Reproductor HTML5 Directo / Feed RSS Abierto',
     mode_embed: 'Embed Mixcloud / YouTube (Derechos Licenciados)',
     contact_heading: '¿VAMOS A<br><span class="pink">CONVERSAR?</span>',
@@ -288,19 +300,26 @@ const WORKS = [
 
 const CATALOG_I18N = {
   voltagem_t1: {
+    pt: {
+      tab: 'Voltagem — Sintetizadores',
+      badge: 'Áudio-Série Documental & Musical',
+      title: 'Voltagem — A História dos Sintetizadores',
+      subtitle: 'Do Theremin aos Modulares, Clássicos Digitais & Pioneiros Brasileiros',
+      description: 'Como a eletricidade virou música: uma viagem documental pelos instrumentos, inventores e discos que reinventaram o som moderno.'
+    },
     en: {
-      tab: 'Voltagem — Season 1',
+      tab: 'Voltagem — Synthesizers',
       badge: 'Documentary & Music Audio-Series',
-      title: 'Voltagem — Season 1: The History of Synthesizers',
-      subtitle: 'From Theremin to Modulars + Brazil Special (9 Episodes)',
-      description: 'How electricity became sound: from the Theremin, Moog and Roland TR-808 to digital synthesizers and Brazilian electronic pioneers.'
+      title: 'Voltagem — The History of Synthesizers',
+      subtitle: 'From Theremin to Modulars, Digital Icons & Brazilian Pioneers',
+      description: 'How electricity became sound: a documentary journey through the instruments, inventors and records that reshaped modern music.'
     },
     es: {
-      tab: 'Voltagem — Temporada 1',
+      tab: 'Voltagem — Sintetizadores',
       badge: 'Audio-Serie Documental & Musical',
-      title: 'Voltagem — Temporada 1: La Historia de los Sintetizadores',
-      subtitle: 'Del Theremin a los Modulares + Especial Brasil (9 Episodios)',
-      description: 'Cómo la electricidad se convirtió en sonido: del Theremin, Moog y Roland TR-808 a los sintetizadores digitales y pioneros brasileños.'
+      title: 'Voltagem — La Historia de los Sintetizadores',
+      subtitle: 'Del Theremin a los Modulares, Clásicos Digitales & Pioneros Brasileños',
+      description: 'Cómo la electricidad se convirtió en sonido: un viaje documental por los instrumentos, inventores y discos que transformaron la música.'
     }
   },
   voltagem_t2: {
@@ -390,6 +409,7 @@ if (!I18N[currentLang]) currentLang = 'pt';
 
 let workApi = null;
 let catalogApi = null;
+let turistinhaApi = null;
 
 function applyStaticTranslations() {
   const t = I18N[currentLang];
@@ -546,15 +566,18 @@ function initWork() {
   };
 }
 
+const VISIBLE_SERIES_IDS = ['voltagem_t1'];
+
 async function initCatalog() {
   const res = await fetch('data/catalogo.json');
-  const catalog = await res.json();
+  const fullCatalog = await res.json();
+  const catalog = fullCatalog.filter(s => VISIBLE_SERIES_IDS.includes(s.id));
   const tabsEl = document.getElementById('series-tabs');
   const detailEl = document.getElementById('series-detail');
   let activeSeriesIdx = 0;
 
   function getSeriesText(s) {
-    if (currentLang !== 'pt' && CATALOG_I18N[s.id] && CATALOG_I18N[s.id][currentLang]) {
+    if (CATALOG_I18N[s.id] && CATALOG_I18N[s.id][currentLang]) {
       return CATALOG_I18N[s.id][currentLang];
     }
     return {
@@ -568,27 +591,10 @@ async function initCatalog() {
 
   function renderSeries(idx) {
     activeSeriesIdx = idx;
-    const s = catalog[idx];
+    const s = catalog[idx] || catalog[0];
     if (!s) return;
     const st = getSeriesText(s);
     const t = I18N[currentLang];
-    const modeLabel = s.legal_mode === 'rss_direct' ? t.mode_rss : t.mode_embed;
-
-    const epsHtml = s.episodes.map(ep => {
-      const img = ep.cover ? `<img class="ep-cover" src="${ep.cover}" alt="${ep.title}" loading="lazy" />` : '';
-      const items = ep.items.slice(0, 10).map(it => `<li>${it.title}</li>`).join('');
-      return `
-        <article class="ep-card">
-          ${img}
-          <div class="ep-body">
-            <div class="ep-code">${ep.code} • ${s.lang}</div>
-            <h4 class="ep-title">${ep.title}</h4>
-            <ol class="ep-list">${items}</ol>
-            <div class="ep-footer">${modeLabel}</div>
-          </div>
-        </article>
-      `;
-    }).join('');
 
     const audioSection = document.getElementById('audioseries');
     if (audioSection) {
@@ -596,13 +602,19 @@ async function initCatalog() {
     }
 
     detailEl.innerHTML = `
-      <div class="series-banner">
-        <span class="badge">${st.badge} • ${s.lang}</span>
+      <div class="series-banner series-coming-soon">
+        <div class="series-banner-head">
+          <span class="badge">${st.badge}</span>
+          <span class="soon-pill"><i></i> ${t.audio_soon_badge}</span>
+        </div>
         <h3>${st.title}</h3>
-        <div>${st.subtitle}</div>
+        <div class="series-banner-sub">${st.subtitle}</div>
         <p>${st.description}</p>
+        <div class="soon-callout">
+          <strong>${t.audio_soon_title}</strong>
+          <p>${t.audio_soon_desc}</p>
+        </div>
       </div>
-      <div class="ep-grid">${epsHtml}</div>
     `;
     const envEl = document.getElementById('series-env');
     if (envEl && window.renderSeriesEnvironment) {
@@ -612,6 +624,11 @@ async function initCatalog() {
 
   function renderTabs() {
     tabsEl.innerHTML = '';
+    if (catalog.length <= 1) {
+      tabsEl.style.display = 'none';
+      return;
+    }
+    tabsEl.style.display = '';
     catalog.forEach((s, idx) => {
       const st = getSeriesText(s);
       const btn = document.createElement('button');
@@ -639,11 +656,541 @@ async function initCatalog() {
     },
     selectById(id) {
       const idx = catalog.findIndex(s => s.id === id);
-      if (idx >= 0) {
-        activeSeriesIdx = idx;
-        renderTabs();
-        renderSeries(idx);
-      }
+      activeSeriesIdx = idx >= 0 ? idx : 0;
+      renderTabs();
+      renderSeries(activeSeriesIdx);
+    }
+  };
+}
+
+const TURISTINHA_DATA = {
+  channelUrl: 'https://www.youtube.com/@turistinhaespacial',
+  horizontal: [
+    {
+      id: 'wm2gcUkSnUg',
+      thumb: 'https://i.ytimg.com/vi/wm2gcUkSnUg/maxresdefault.jpg',
+      pt: { tag: 'CLIPE TEMA', title: 'Turistinha Espacial — Música Tema', desc: 'A canção oficial de abertura que apresenta o pequeno ET viajando pela galáxia até descobrir o planeta Terra.' },
+      en: { tag: 'THEME SONG', title: 'Turistinha Espacial — Theme Song', desc: 'The official opening song introducing the little alien traveling across the galaxy until discovering planet Earth.' },
+      es: { tag: 'CANCIÓN TEMA', title: 'Turistinha Espacial — Canción Tema', desc: 'La canción oficial que presenta al pequeño extraterrestre viajando por la galaxia hasta descubrir la Tierra.' }
+    },
+    {
+      id: 'D7MNCJAGOeY',
+      thumb: 'https://i.ytimg.com/vi/D7MNCJAGOeY/sddefault.jpg',
+      pt: { tag: 'ESPECIAL FAMÍLIA', title: 'Turistinha Espacial em "Natal dos Animais"', desc: 'Uma história poética e acolhedora para toda a família celebrando amizade, empatia e o encontro entre os animais.' },
+      en: { tag: 'FAMILY SPECIAL', title: 'Turistinha Espacial in "Christmas of the Animals"', desc: 'A heartwarming story for the whole family celebrating friendship, empathy and the gathering of animals.' },
+      es: { tag: 'ESPECIAL FAMILIA', title: 'Turistinha Espacial en "Navidad de los Animales"', desc: 'Una historia poética para toda la familia que celebra la amistad, la empatía y el encuentro entre animales.' }
+    },
+    {
+      id: 'jA6L6iOw7II',
+      thumb: 'https://i.ytimg.com/vi/jA6L6iOw7II/sddefault.jpg',
+      pt: { tag: 'AVENTURA & BIOMAS', title: 'É Tempo de Férias com o Turistinha Espacial!', desc: 'Do mergulho nos recifes de coral às praias, parques e fazendas: uma expedição alegre pelos biomas e pela natureza.' },
+      en: { tag: 'ADVENTURE & BIOMES', title: "It's Vacation Time with Turistinha Espacial!", desc: 'From coral reef diving to beaches, parks and farms: a joyful expedition across Earth’s biomes and nature.' },
+      es: { tag: 'AVENTURA & BIOMAS', title: '¡Es Tiempo de Vacaciones con Turistinha Espacial!', desc: 'Desde arrecifes de coral hasta playas, parques y granjas: una alegre expedición por los biomas de la Tierra.' }
+    },
+    {
+      id: 'Q_jktf2-_qs',
+      thumb: 'https://i.ytimg.com/vi/Q_jktf2-_qs/maxresdefault.jpg',
+      pt: { tag: 'MUSICAL', title: 'Cante com o Turistinha! Venha Explorar o Mundo!', desc: 'Clipe musical convidando as crianças a cantarem e explorarem as maravilhas da fauna e da flora da Terra.' },
+      en: { tag: 'MUSIC VIDEO', title: 'Sing with Turistinha! Come Explore the World!', desc: 'A sing-along music video inviting children to discover the wonders of Earth’s fauna and flora.' },
+      es: { tag: 'MUSICAL', title: '¡Canta con Turistinha! ¡Ven a Explorar el Mundo!', desc: 'Videoclip musical que invita a los niños a cantar y descubrir las maravillas de la fauna y flora terrestre.' }
+    },
+    {
+      id: 'ZZLHNONNT08',
+      thumb: 'https://i.ytimg.com/vi/ZZLHNONNT08/maxresdefault.jpg',
+      pt: { tag: 'LYRIC VÍDEO', title: 'Lyric Vídeo — "Natal dos Animais"', desc: 'Versão com letra na tela para pais e crianças cantarem juntos a canção especial de Natal dos Animais.' },
+      en: { tag: 'LYRIC VIDEO', title: 'Lyric Video — "Christmas of the Animals"', desc: 'Sing-along lyric version for parents and kids to enjoy the special Christmas of the Animals song together.' },
+      es: { tag: 'LYRIC VIDEO', title: 'Lyric Video — "Navidad de los Animales"', desc: 'Versión con letra en pantalla para que familias y niños canten juntos la canción de Navidad de los Animales.' }
+    }
+  ],
+  shorts: [
+    {
+      id: 'IdVER7JRBRM',
+      thumb: 'https://i.ytimg.com/vi/IdVER7JRBRM/maxresdefault.jpg',
+      url: 'https://www.youtube.com/shorts/IdVER7JRBRM',
+      pt: { tag: 'SHORT 01', title: 'Conheça o Turistinha Espacial' },
+      en: { tag: 'SHORT 01', title: 'Meet Turistinha Espacial' },
+      es: { tag: 'SHORT 01', title: 'Conoce a Turistinha Espacial' }
+    },
+    {
+      id: 'kCr70mKMW24',
+      thumb: 'https://i.ytimg.com/vi/kCr70mKMW24/maxresdefault.jpg',
+      url: 'https://www.youtube.com/shorts/kCr70mKMW24',
+      pt: { tag: 'SHORT 02', title: 'Turistinha Espacial em Movimento' },
+      en: { tag: 'SHORT 02', title: 'Turistinha Espacial in Motion' },
+      es: { tag: 'SHORT 02', title: 'Turistita Espacial' }
+    },
+    {
+      id: 'WlQFYepBInY',
+      thumb: 'https://i.ytimg.com/vi/WlQFYepBInY/maxresdefault.jpg',
+      url: 'https://www.youtube.com/shorts/WlQFYepBInY',
+      pt: { tag: 'SHORT 03', title: 'Bom Dia com Energia!' },
+      en: { tag: 'SHORT 03', title: 'Good Morning with Energy!' },
+      es: { tag: 'SHORT 03', title: '¡Buenos Días con Energía!' }
+    },
+    {
+      id: 'RPu1n8JhxYk',
+      thumb: 'https://i.ytimg.com/vi/RPu1n8JhxYk/maxresdefault.jpg',
+      url: 'https://www.youtube.com/shorts/RPu1n8JhxYk',
+      pt: { tag: 'SHORT 04', title: 'Os Animais Também Se Divertem!' },
+      en: { tag: 'SHORT 04', title: 'Animals Have Fun Too!' },
+      es: { tag: 'SHORT 04', title: '¡Los Animales También Se Divierten!' }
+    }
+  ],
+  biomes: [
+    { img: 'assets/turistinha/bioma-oceano.jpg', pt: ['Oceanos & Recifes', 'Vida marinha, corais coloridos e peixes tropicais'], en: ['Oceans & Coral Reefs', 'Marine life, colorful corals and tropical fish'], es: ['Océanos y Arrecifes', 'Vida marina, corales y peces tropicales'] },
+    { img: 'assets/turistinha/bioma-floresta.jpg', pt: ['Florestas Tropicais', 'Árvores gigantes, borboletas e sons da mata'], en: ['Tropical Rainforests', 'Giant trees, butterflies and forest sounds'], es: ['Selvas Tropicales', 'Árboles gigantes, mariposas y sonidos del bosque'] },
+    { img: 'assets/turistinha/bioma-praia.jpg', pt: ['Litoral & Praias', 'Caranguejos, conchas e cuidado com os mares'], en: ['Coastlines & Beaches', 'Crabs, shells and protecting our oceans'], es: ['Costas y Playas', 'Cangrejos, caracolas y cuidado del mar'] },
+    { img: 'assets/turistinha/bioma-polar.jpg', pt: ['Regiões Polares', 'Pinguins, neve e auroras sob o céu estrelado'], en: ['Polar Regions', 'Penguins, snow and auroras under starry skies'], es: ['Regiones Polares', 'Pingüinos, nieve y auroras bajo las estrellas'] },
+    { img: 'assets/turistinha/bioma-parque.jpg', pt: ['Lagos & Parques', 'Peixes, patos e o equilíbrio das águas doces'], en: ['Lakes & Parks', 'Fish, ducks and freshwater ecosystems'], es: ['Lagos y Parques', 'Peces, patos y ecosistemas de agua dulce'] },
+    { img: 'assets/turistinha/bioma-fazenda.jpg', pt: ['Campo & Fazenda', 'Cavalos, aves e convivência carinhosa com animais'], en: ['Countryside & Farm', 'Horses, birds and gentle animal friendship'], es: ['Campo y Granja', 'Caballos, aves y convivencia con animales'] },
+    { img: 'assets/turistinha/bioma-cerrado.jpg', pt: ['Cachoeiras & Fauna', 'Tamanduás, libélulas e a riqueza da fauna brasileira'], en: ['Waterfalls & Wildlife', 'Anteaters, dragonflies and Brazilian wildlife'], es: ['Cascadas y Fauna', 'Osos hormigueros, libélulas y fauna brasileña'] },
+    { img: 'assets/turistinha/bioma-copacabana.jpg', pt: ['Paisagens do Brasil', 'A nave de bolhas sobrevoando do Rio à Bahia'], en: ['Landscapes of Brazil', 'The bubble saucer soaring from Rio to Bahia'], es: ['Paisajes de Brasil', 'La nave de burbujas volando de Río a Bahía'] }
+  ],
+  copy: {
+    pt: {
+      eyebrow: 'SÉRIE ORIGINAL BEATS AND FRAMES LAB • UNIVERSO INFANTIL 3D',
+      title: 'TURISTINHA ESPACIAL',
+      lead: 'Um pequeno ET humanoide que viajava pela galáxia em sua nave de bolhas de sabão até descobrir a Terra — e convida as crianças a aprenderem junto com ele sobre a fauna, a flora e os diversos biomas do nosso planeta.',
+      cta_watch: 'ASSISTIR AOS EPISÓDIOS ↓',
+      cta_channel: 'CANAL NO YOUTUBE ↗',
+      stat1: ['0 a 5 ANOS', 'Primeira infância e família'],
+      stat2: ['ANIMAÇÃO 3D', 'Linguagem cinematográfica'],
+      stat3: ['UNIVERSAL', 'Guiado por música e imagem'],
+      story_heading: 'QUEM É O PERSONAGEM & A MENSAGEM DO CANAL',
+      cards: [
+        {
+          icon: '🛸',
+          kicker: 'O PERSONAGEM',
+          title: 'Um ET explorador apaixonado pela Terra',
+          body: 'Turistinha Espacial é um ser humanoide extraterrestre de pele verde-clara, chapéu de explorador, mochila nas costas e câmera no peito. Viajando pela galáxia em sua nave espacial movida a bolhas de sabão, ele pousou na Terra e decidiu conhecer cada cantinho do planeta.'
+        },
+        {
+          icon: '🌍',
+          kicker: 'PROPOSTA EDUCATIVA',
+          title: 'Aprender fauna, flora e biomas junto com ele',
+          body: 'Com olhar curioso e gentil, o Turistinha descobre a natureza ao mesmo tempo que as crianças. Cada aventura apresenta animais, plantas e biomas reais — dos recifes de coral e florestas às praias, fazendas e regiões polares — despertando empatia e cuidado com o meio ambiente.'
+        },
+        {
+          icon: '🎵',
+          kicker: 'O CANAL & A LINGUAGEM',
+          title: 'Ritmo calmo, música original e alcance universal',
+          body: 'Diferente de conteúdos hiperestimulantes, o canal @turistinhaespacial propõe uma experiência contemplativa e musical. Sem depender de diálogos complexos, cada episódio funciona como um pequeno clipe narrativo onde emoção, som e beleza visual falam qualquer idioma.'
+        }
+      ],
+      biomes_kicker: 'EXPEDIÇÃO PLANETA TERRA',
+      biomes_heading: 'FAUNA, FLORA & BIOMAS ILUSTRADOS',
+      biomes_sub: 'Cenas originais do universo Turistinha Espacial explorando ecossistemas, animais e paisagens naturais.',
+      bible_kicker: 'DESIGN DE PERSONAGEM & ARTE 3D',
+      bible_heading: 'BÍBLIA VISUAL DO TURISTINHA',
+      bible_sub: 'Model sheet oficial, paleta de cores, nave espacial com cúpula articulada, sistema de propulsão por bolhas de sabão, mochila e câmera fotográfica.',
+      bible_tab1: 'MODEL SHEET — 4 VISTAS',
+      bible_tab2: 'BÍBLIA COMPLETA & NAVE',
+      bible_zoom: 'Clique na prancha para ampliar em tela cheia ↗',
+      horiz_kicker: 'EPISÓDIOS HORIZONTAIS • 16:9',
+      horiz_heading: 'EPISÓDIOS & CLIPES MUSICAIS',
+      horiz_sub: 'Selecione qualquer episódio para assistir aqui mesmo no player de cinema ou abra diretamente no YouTube.',
+      play_ep: 'ASSISTIR AGORA ▶',
+      open_yt: 'Abrir no YouTube ↗',
+      shorts_kicker: 'EPISÓDIOS VERTICAIS • 9:16',
+      shorts_heading: 'SHORTS DO TURISTINHA',
+      shorts_sub: 'Pílulas musicais e descobertas rápidas no formato vertical para assistir no celular.',
+      play_short: 'TOCAR SHORT ▶',
+      partner_kicker: 'MULTIPLATAFORMA • TV, STREAMING & EDITAIS',
+      partner_title: 'Um universo autoral pronto para TV, streaming, apps educativos e licenciamento.',
+      partner_desc: 'Criado na Beats and Frames Lab por Kiko Costato, Turistinha Espacial tem narrativa visual universal pensada para circulação internacional.',
+      partner_cta: 'CONVERSAR SOBRE PARCERIAS →'
+    },
+    en: {
+      eyebrow: 'BEATS AND FRAMES LAB ORIGINAL • 3D KIDS UNIVERSE',
+      title: 'TURISTINHA ESPACIAL',
+      lead: 'A friendly little humanoid alien traveling across the galaxy in his soap-bubble spaceship who discovered Earth — inviting children to learn alongside him about our planet’s fauna, flora and diverse biomes.',
+      cta_watch: 'WATCH EPISODES ↓',
+      cta_channel: 'YOUTUBE CHANNEL ↗',
+      stat1: ['AGES 0–5', 'Early childhood & family'],
+      stat2: ['3D ANIMATION', 'Cinematic visual craft'],
+      stat3: ['UNIVERSAL', 'Music & visual storytelling'],
+      story_heading: 'THE CHARACTER & THE CHANNEL MESSAGE',
+      cards: [
+        {
+          icon: '🛸',
+          kicker: 'THE CHARACTER',
+          title: 'A curious alien explorer in love with Earth',
+          body: 'Turistinha Espacial is a gentle light-green humanoid extraterrestrial wearing an explorer hat, backpack and chest camera. Journeying through the galaxy in his soap-bubble saucer, he discovered planet Earth and set out to explore its natural wonders.'
+        },
+        {
+          icon: '🌍',
+          kicker: 'EDUCATIONAL MISSION',
+          title: 'Discovering fauna, flora & biomes together',
+          body: 'Children learn side-by-side with Turistinha as he encounters animals, plants and real ecosystems — from coral reefs and rainforests to beaches, farms and polar regions — fostering curiosity, empathy and environmental care.'
+        },
+        {
+          icon: '🎵',
+          kicker: 'CHANNEL & LANGUAGE',
+          title: 'Calm pacing, original music & universal appeal',
+          body: 'Built as a contemplative audiovisual experience for ages 0–5, @turistinhaespacial combines soothing colors, cinematic 3D animation and original songs. With minimal dialogue, every episode travels effortlessly across languages and cultures.'
+        }
+      ],
+      biomes_kicker: 'PLANET EARTH EXPEDITION',
+      biomes_heading: 'ILLUSTRATED FAUNA, FLORA & BIOMES',
+      biomes_sub: 'Original scenes from the Turistinha Espacial universe exploring ecosystems, wildlife and natural landscapes.',
+      bible_kicker: 'CHARACTER DESIGN & 3D ART',
+      bible_heading: 'OFFICIAL VISUAL BIBLE',
+      bible_sub: 'Character turnaround sheet, color palette, articulated dome spaceship with bubble propulsion, backpack and camera.',
+      bible_tab1: 'MODEL SHEET — 4 VIEWS',
+      bible_tab2: 'FULL BIBLE & SPACESHIP',
+      bible_zoom: 'Click the artwork to inspect fullscreen ↗',
+      horiz_kicker: 'HORIZONTAL EPISODES • 16:9',
+      horiz_heading: 'EPISODES & MUSIC VIDEOS',
+      horiz_sub: 'Pick any episode to watch inline in the cinema player or open directly on YouTube.',
+      play_ep: 'WATCH NOW ▶',
+      open_yt: 'Open on YouTube ↗',
+      shorts_kicker: 'VERTICAL EPISODES • 9:16',
+      shorts_heading: 'TURISTINHA SHORTS',
+      shorts_sub: 'Quick musical moments and vertical discoveries crafted for mobile screens.',
+      play_short: 'PLAY SHORT ▶',
+      partner_kicker: 'MULTIPLATFORM • TV, STREAMING & LICENSING',
+      partner_title: 'An original kids IP built for broadcast TV, streaming, educational apps and licensing.',
+      partner_desc: 'Created at Beats and Frames Lab by Kiko Costato, Turistinha Espacial features universal non-verbal storytelling ready for global audiences.',
+      partner_cta: 'DISCUSS PARTNERSHIPS →'
+    },
+    es: {
+      eyebrow: 'SERIE ORIGINAL BEATS AND FRAMES LAB • UNIVERSO INFANTIL 3D',
+      title: 'TURISTINHA ESPACIAL',
+      lead: 'Un pequeño extraterrestre humanoide que viajaba por la galaxia en su nave de burbujas de jabón hasta descubrir la Tierra — e invita a los niños a aprender junto a él sobre la fauna, la flora y los diversos biomas del planeta.',
+      cta_watch: 'VER EPISODIOS ↓',
+      cta_channel: 'CANAL DE YOUTUBE ↗',
+      stat1: ['0 A 5 AÑOS', 'Primera infancia y familia'],
+      stat2: ['ANIMACIÓN 3D', 'Lenguaje cinematográfico'],
+      stat3: ['UNIVERSAL', 'Guiado por música e imagen'],
+      story_heading: 'QUIÉN ES EL PERSONAJE Y EL MENSAJE DEL CANAL',
+      cards: [
+        {
+          icon: '🛸',
+          kicker: 'EL PERSONAJE',
+          title: 'Un pequeño ET explorador enamorado de la Tierra',
+          body: 'Turistinha Espacial es un ser humanoide extraterrestre con sombrero de explorador, mochila y cámara al pecho. Viajando por la galaxia en su nave impulsada por burbujas de jabón, descubrió la Tierra y decidió recorrer toda su naturaleza.'
+        },
+        {
+          icon: '🌍',
+          kicker: 'PROPUESTA EDUCATIVA',
+          title: 'Aprender fauna, flora y biomas junto a él',
+          body: 'Con mirada curiosa y tierna, los niños descubren junto a Turistinha animales, plantas y biomas reales — desde arrecifes de coral y selvas hasta playas, granjas y polos — cultivando empatía y cuidado ambiental.'
+        },
+        {
+          icon: '🎵',
+          kicker: 'EL CANAL Y SU LENGUAJE',
+          title: 'Ritmo calmo, música original y alcance universal',
+          body: 'Pensado para niños de 0 a 5 años, @turistinhaespacial propone una experiencia audiovisual contemplativa y musical, con animación 3D cinematográfica y narrativas universales sin barreras de idioma.'
+        }
+      ],
+      biomes_kicker: 'EXPEDICIÓN PLANETA TIERRA',
+      biomes_heading: 'FAUNA, FLORA Y BIOMAS ILUSTRADOS',
+      biomes_sub: 'Escenas originales del universo Turistinha Espacial explorando ecosistemas, animales y paisajes.',
+      bible_kicker: 'DISEÑO DE PERSONAJE Y ARTE 3D',
+      bible_heading: 'BIBLIA VISUAL OFICIAL',
+      bible_sub: 'Hoja de personaje en 4 vistas, paleta de colores, nave con cúpula articulada, sistema de burbujas, mochila y cámara.',
+      bible_tab1: 'MODEL SHEET — 4 VISTAS',
+      bible_tab2: 'BIBLIA COMPLETA Y NAVE',
+      bible_zoom: 'Haz clic en la lámina para ampliar ↗',
+      horiz_kicker: 'EPISODIOS HORIZONTALES • 16:9',
+      horiz_heading: 'EPISODIOS Y VIDEOCLIPS',
+      horiz_sub: 'Selecciona cualquier episodio para verlo aquí mismo o abrirlo en YouTube.',
+      play_ep: 'VER AHORA ▶',
+      open_yt: 'Abrir en YouTube ↗',
+      shorts_kicker: 'EPISODIOS VERTICALES • 9:16',
+      shorts_heading: 'SHORTS DE TURISTINHA',
+      shorts_sub: 'Cápsulas musicales y descubrimientos verticales para ver en el móvil.',
+      play_short: 'VER SHORT ▶',
+      partner_kicker: 'MULTIPLATAFORMA • TV, STREAMING Y LICENCIAS',
+      partner_title: 'Un universo original listo para TV, streaming, apps educativas y licenciamiento.',
+      partner_desc: 'Creado en Beats and Frames Lab por Kiko Costato, Turistinha Espacial ofrece narrativa visual universal para mercados internacionales.',
+      partner_cta: 'HABLAR SOBRE ALIANZAS →'
+    }
+  }
+};
+
+function initTuristinha() {
+  const root = document.getElementById('turistinha');
+  if (!root) return null;
+
+  let activeHorizIdx = 0;
+  let playingHoriz = false;
+  let activeBible = 'model';
+  const playingShorts = new Set();
+
+  function render() {
+    const l = TURISTINHA_DATA.copy[currentLang] ? currentLang : 'pt';
+    const c = TURISTINHA_DATA.copy[l];
+    const feat = TURISTINHA_DATA.horizontal[activeHorizIdx] || TURISTINHA_DATA.horizontal[0];
+    const featLoc = feat[l] || feat.pt;
+    const bibleSrc = activeBible === 'bible'
+      ? 'assets/turistinha/character-bible.jpg'
+      : 'assets/turistinha/model-sheet.jpg';
+
+    root.innerHTML = `
+      <div class="turi-hero">
+        <div class="turi-bubbles" aria-hidden="true">
+          <span></span><span></span><span></span><span></span><span></span><span></span>
+        </div>
+        <div class="container turi-hero-grid">
+          <div class="turi-hero-copy">
+            <span class="turi-eyebrow">${c.eyebrow}</span>
+            <h1 class="turi-title">${c.title}</h1>
+            <p class="turi-lead">${c.lead}</p>
+            <div class="turi-cta-row">
+              <a href="#turi-episodes" class="turi-btn-primary" id="turi-jump-eps">${c.cta_watch}</a>
+              <a href="${TURISTINHA_DATA.channelUrl}" target="_blank" rel="noopener" class="turi-btn-secondary">${c.cta_channel}</a>
+            </div>
+            <div class="turi-stats">
+              <div><strong>${c.stat1[0]}</strong><span>${c.stat1[1]}</span></div>
+              <div><strong>${c.stat2[0]}</strong><span>${c.stat2[1]}</span></div>
+              <div><strong>${c.stat3[0]}</strong><span>${c.stat3[1]}</span></div>
+            </div>
+          </div>
+          <div class="turi-hero-visual">
+            <div class="turi-logo-badge">
+              <img src="assets/turistinha/logo-turistinha.jpg" alt="Turistinha Espacial Logo" />
+            </div>
+            <div class="turi-portrait-card">
+              <img src="assets/turistinha/turistinha-portrait.jpg" alt="Turistinha Espacial — Personagem 3D" />
+            </div>
+            <div class="turi-ship-card">
+              <img src="assets/turistinha/nave-hero.jpg" alt="Nave Espacial de Bolhas do Turistinha" />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="turi-band turi-story-band">
+        <div class="container">
+          <div class="turi-sec-head">
+            <span class="turi-kicker">01 // UNIVERSO &amp; MENSAGEM</span>
+            <h2>${c.story_heading}</h2>
+          </div>
+          <div class="turi-story-grid">
+            ${c.cards.map(card => `
+              <article class="turi-story-card">
+                <div class="turi-card-icon">${card.icon}</div>
+                <span class="turi-card-kicker">${card.kicker}</span>
+                <h3>${card.title}</h3>
+                <p>${card.body}</p>
+              </article>
+            `).join('')}
+          </div>
+        </div>
+      </div>
+
+      <div class="turi-band turi-biomes-band">
+        <div class="container">
+          <div class="turi-sec-head">
+            <span class="turi-kicker">02 // ${c.biomes_kicker}</span>
+            <h2>${c.biomes_heading}</h2>
+            <p class="turi-sec-sub">${c.biomes_sub}</p>
+          </div>
+          <div class="turi-biomes-grid">
+            ${TURISTINHA_DATA.biomes.map(b => `
+              <figure class="turi-biome-card">
+                <div class="turi-biome-img-wrap">
+                  <img src="${b.img}" alt="${b[l][0]}" loading="lazy" />
+                </div>
+                <figcaption>
+                  <strong>${b[l][0]}</strong>
+                  <span>${b[l][1]}</span>
+                </figcaption>
+              </figure>
+            `).join('')}
+          </div>
+        </div>
+      </div>
+
+      <div class="turi-band turi-bible-band">
+        <div class="container">
+          <div class="turi-sec-head turi-sec-head-row">
+            <div>
+              <span class="turi-kicker">03 // ${c.bible_kicker}</span>
+              <h2>${c.bible_heading}</h2>
+              <p class="turi-sec-sub">${c.bible_sub}</p>
+            </div>
+            <div class="turi-bible-tabs">
+              <button type="button" class="turi-tab-btn ${activeBible === 'model' ? 'active' : ''}" data-bible="model">${c.bible_tab1}</button>
+              <button type="button" class="turi-tab-btn ${activeBible === 'bible' ? 'active' : ''}" data-bible="bible">${c.bible_tab2}</button>
+            </div>
+          </div>
+          <div class="turi-bible-frame" id="turi-bible-zoom" role="button" tabindex="0" aria-label="${c.bible_zoom}">
+            <img src="${bibleSrc}" alt="${c.bible_heading}" loading="lazy" />
+            <span class="turi-zoom-hint">${c.bible_zoom}</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="turi-band turi-episodes-band" id="turi-episodes">
+        <div class="container">
+          <div class="turi-sec-head">
+            <span class="turi-kicker">04 // ${c.horiz_kicker}</span>
+            <h2>${c.horiz_heading}</h2>
+            <p class="turi-sec-sub">${c.horiz_sub}</p>
+          </div>
+
+          <div class="turi-cinema">
+            <div class="turi-cinema-screen">
+              ${playingHoriz
+                ? `<iframe src="https://www.youtube.com/embed/${feat.id}?autoplay=1&amp;rel=0" title="${featLoc.title}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>`
+                : `<button type="button" class="turi-poster-btn" id="turi-play-featured">
+                     <img src="${feat.thumb}" alt="${featLoc.title}" />
+                     <span class="turi-play-orb">▶</span>
+                   </button>`
+              }
+            </div>
+            <div class="turi-cinema-meta">
+              <span class="turi-ep-tag">${featLoc.tag}</span>
+              <h3>${featLoc.title}</h3>
+              <p>${featLoc.desc}</p>
+              <div class="turi-cinema-actions">
+                <button type="button" class="turi-btn-primary" id="turi-play-featured-btn">${c.play_ep}</button>
+                <a href="https://www.youtube.com/watch?v=${feat.id}" target="_blank" rel="noopener" class="turi-btn-secondary">${c.open_yt}</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="turi-ep-grid">
+            ${TURISTINHA_DATA.horizontal.map((ep, idx) => {
+              const loc = ep[l] || ep.pt;
+              return `
+                <article class="turi-ep-card ${idx === activeHorizIdx ? 'active' : ''}" data-ep-idx="${idx}">
+                  <div class="turi-ep-thumb">
+                    <img src="${ep.thumb}" alt="${loc.title}" loading="lazy" />
+                    <span class="turi-ep-num">${String(idx + 1).padStart(2, '0')}</span>
+                    <span class="turi-ep-play-mini">▶</span>
+                  </div>
+                  <div class="turi-ep-info">
+                    <span class="turi-ep-tag-sm">${loc.tag}</span>
+                    <h4>${loc.title}</h4>
+                  </div>
+                </article>
+              `;
+            }).join('')}
+          </div>
+        </div>
+      </div>
+
+      <div class="turi-band turi-shorts-band">
+        <div class="container">
+          <div class="turi-sec-head">
+            <span class="turi-kicker">05 // ${c.shorts_kicker}</span>
+            <h2>${c.shorts_heading}</h2>
+            <p class="turi-sec-sub">${c.shorts_sub}</p>
+          </div>
+          <div class="turi-shorts-grid">
+            ${TURISTINHA_DATA.shorts.map(sh => {
+              const loc = sh[l] || sh.pt;
+              const isPlaying = playingShorts.has(sh.id);
+              return `
+                <div class="phone-frame turi-short-phone">
+                  <div class="phone-notch" aria-hidden="true"></div>
+                  <div class="phone-screen turi-short-screen">
+                    ${isPlaying
+                      ? `<iframe src="https://www.youtube.com/embed/${sh.id}?autoplay=1&amp;rel=0" title="${loc.title}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>`
+                      : `<button type="button" class="turi-short-poster" data-short-play="${sh.id}">
+                           <img src="${sh.thumb}" alt="${loc.title}" loading="lazy" />
+                           <span class="turi-short-play-badge">${c.play_short}</span>
+                         </button>`
+                    }
+                  </div>
+                  <div class="phone-caption">
+                    <span class="turi-short-tag">${loc.tag}</span>
+                    <strong>${loc.title}</strong>
+                    <a href="${sh.url}" target="_blank" rel="noopener">${c.open_yt}</a>
+                  </div>
+                </div>
+              `;
+            }).join('')}
+          </div>
+        </div>
+      </div>
+
+      <div class="turi-band turi-partner-band">
+        <div class="container turi-partner-box">
+          <div>
+            <span class="turi-kicker">${c.partner_kicker}</span>
+            <h3>${c.partner_title}</h3>
+            <p>${c.partner_desc}</p>
+          </div>
+          <div class="turi-partner-actions">
+            <a href="#contato" data-page-link="contato" class="turi-btn-primary" id="turi-contact-cta">${c.partner_cta}</a>
+            <a href="${TURISTINHA_DATA.channelUrl}" target="_blank" rel="noopener" class="turi-btn-secondary">${c.cta_channel}</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="turi-lightbox" id="turi-lightbox" hidden>
+        <button type="button" class="turi-lightbox-close" id="turi-lightbox-close" aria-label="Fechar">✕</button>
+        <img src="${bibleSrc}" alt="${c.bible_heading}" />
+      </div>
+    `;
+
+    // Bind interactive controls
+    const jumpBtn = document.getElementById('turi-jump-eps');
+    if (jumpBtn) {
+      jumpBtn.onclick = e => {
+        e.preventDefault();
+        const target = document.getElementById('turi-episodes');
+        if (target) target.scrollIntoView({ behavior: 'smooth' });
+      };
+    }
+
+    const contactCta = document.getElementById('turi-contact-cta');
+    if (contactCta) {
+      contactCta.onclick = e => {
+        e.preventDefault();
+        navigateTo('contato');
+      };
+    }
+
+    root.querySelectorAll('[data-bible]').forEach(btn => {
+      btn.onclick = () => {
+        activeBible = btn.dataset.bible;
+        render();
+      };
+    });
+
+    const zoomEl = document.getElementById('turi-bible-zoom');
+    const lbEl = document.getElementById('turi-lightbox');
+    const lbClose = document.getElementById('turi-lightbox-close');
+    if (zoomEl && lbEl) {
+      const openLb = () => { lbEl.hidden = false; };
+      zoomEl.onclick = openLb;
+      zoomEl.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openLb(); } };
+      lbEl.onclick = e => { if (e.target === lbEl || e.target === lbClose) lbEl.hidden = true; };
+    }
+
+    const playFeat = () => { playingHoriz = true; render(); };
+    const pBtn1 = document.getElementById('turi-play-featured');
+    const pBtn2 = document.getElementById('turi-play-featured-btn');
+    if (pBtn1) pBtn1.onclick = playFeat;
+    if (pBtn2) pBtn2.onclick = playFeat;
+
+    root.querySelectorAll('[data-ep-idx]').forEach(card => {
+      card.onclick = () => {
+        activeHorizIdx = Number(card.dataset.epIdx);
+        playingHoriz = true;
+        render();
+        const epSec = document.getElementById('turi-episodes');
+        if (epSec) epSec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      };
+    });
+
+    root.querySelectorAll('[data-short-play]').forEach(btn => {
+      btn.onclick = () => {
+        playingShorts.add(btn.dataset.shortPlay);
+        render();
+      };
+    });
+  }
+
+  render();
+  return {
+    refreshLang() {
+      render();
     }
   };
 }
@@ -692,6 +1239,7 @@ function setLanguage(lang) {
   applyStaticTranslations();
   if (workApi) workApi.refreshLang();
   if (catalogApi) catalogApi.refreshLang();
+  if (turistinhaApi) turistinhaApi.refreshLang();
 }
 
 document.querySelectorAll('.lang-btn').forEach(btn => {
@@ -700,6 +1248,7 @@ document.querySelectorAll('.lang-btn').forEach(btn => {
 
 applyStaticTranslations();
 workApi = initWork();
+turistinhaApi = initTuristinha();
 initCatalog().then(api => {
   catalogApi = api;
   const initialHash = window.location.hash.replace('#', '') || 'home';

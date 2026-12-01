@@ -7,13 +7,27 @@ const ENV_I18N = {
     fullscreen_btn: 'TELA CHEIA ↗',
     voltagem_t1: {
       title: 'SYNTH STUDIO CONSOLE',
-      sub: 'Toque o teclado ou teste os sintetizadores clássicos citados nos episódios.',
+      sub: 'Toque no teclado (mouse, toque, teclado do computador ou controlador MIDI), grave sua performance e exporte em arquivo .MID.',
       patch_label: 'MOTOR SONORO',
       cutoff: 'CUTOFF',
       res: 'RESSONÂNCIA',
       delay: 'ECO / DELAY',
       demo_btn: 'SEQUÊNCIA DEMO ▶',
-      stop_btn: 'PARAR ■'
+      stop_btn: 'PARAR ■',
+      midi_title: 'GRAVADOR MIDI (.MID)',
+      rec_btn: '● GRAVAR MIDI',
+      rec_stop: '■ PARAR GRAVAÇÃO',
+      play_btn: '▶ OUVIR GRAVAÇÃO',
+      play_stop: '■ PARAR PLAYBACK',
+      download_btn: '↓ BAIXAR .MID',
+      clear_btn: 'LIMPAR',
+      midi_idle: 'Pronto para gravar — pressione GRAVAR MIDI e toque nas teclas.',
+      midi_recording: 'GRAVANDO',
+      midi_recorded: 'GRAVAÇÃO PRONTA',
+      midi_notes: 'notas',
+      midi_hint: 'Atalhos: teclas A–L (brancas) e W,E,T,Y,U,O,P (sustenidos) • Aceita controlador USB-MIDI',
+      midi_hw: 'MIDI EXTERNO CONECTADO',
+      oct_label: 'OITAVA'
     },
     voltagem_t2: {
       title: 'MASTERING & FORMAT ERA MACHINE',
@@ -46,13 +60,27 @@ const ENV_I18N = {
     fullscreen_btn: 'FULLSCREEN ↗',
     voltagem_t1: {
       title: 'SYNTH STUDIO CONSOLE',
-      sub: 'Play the keyboard or audition iconic synthesizers featured in the episodes.',
+      sub: 'Play the keyboard (mouse, touch, computer keys or MIDI controller), record your performance and export a .MID file.',
       patch_label: 'SOUND ENGINE',
       cutoff: 'CUTOFF',
       res: 'RESONANCE',
       delay: 'ECHO / DELAY',
       demo_btn: 'PLAY DEMO SEQUENCE ▶',
-      stop_btn: 'STOP ■'
+      stop_btn: 'STOP ■',
+      midi_title: 'MIDI RECORDER (.MID)',
+      rec_btn: '● RECORD MIDI',
+      rec_stop: '■ STOP RECORDING',
+      play_btn: '▶ PLAY TAKE',
+      play_stop: '■ STOP PLAYBACK',
+      download_btn: '↓ DOWNLOAD .MID',
+      clear_btn: 'CLEAR',
+      midi_idle: 'Ready to record — press RECORD MIDI and play the keys.',
+      midi_recording: 'RECORDING',
+      midi_recorded: 'TAKE READY',
+      midi_notes: 'notes',
+      midi_hint: 'Shortcuts: A–L (white keys) and W,E,T,Y,U,O,P (sharps) • Supports USB-MIDI controllers',
+      midi_hw: 'EXTERNAL MIDI CONNECTED',
+      oct_label: 'OCTAVE'
     },
     voltagem_t2: {
       title: 'MASTERING & FORMAT ERA MACHINE',
@@ -85,13 +113,27 @@ const ENV_I18N = {
     fullscreen_btn: 'PANTALLA COMPLETA ↗',
     voltagem_t1: {
       title: 'SYNTH STUDIO CONSOLE',
-      sub: 'Toca el teclado o prueba los sintetizadores icónicos de los episodios.',
+      sub: 'Toca el teclado (ratón, táctil, teclado del ordenador o controlador MIDI), graba tu interpretación y exporta en archivo .MID.',
       patch_label: 'MOTOR SONORO',
       cutoff: 'CUTOFF',
       res: 'RESONANCIA',
       delay: 'ECO / DELAY',
       demo_btn: 'SECUENCIA DEMO ▶',
-      stop_btn: 'DETENER ■'
+      stop_btn: 'DETENER ■',
+      midi_title: 'GRABADOR MIDI (.MID)',
+      rec_btn: '● GRABAR MIDI',
+      rec_stop: '■ DETENER GRABACIÓN',
+      play_btn: '▶ ESCUCHAR TOMA',
+      play_stop: '■ DETENER',
+      download_btn: '↓ DESCARGAR .MID',
+      clear_btn: 'LIMPIAR',
+      midi_idle: 'Listo para grabar — pulsa GRABAR MIDI y toca las teclas.',
+      midi_recording: 'GRABANDO',
+      midi_recorded: 'TOMA LISTA',
+      midi_notes: 'notas',
+      midi_hint: 'Atajos: A–L (blancas) y W,E,T,Y,U,O,P (sostenidos) • Compatible con USB-MIDI',
+      midi_hw: 'MIDI EXTERNO CONECTADO',
+      oct_label: 'OCTAVA'
     },
     voltagem_t2: {
       title: 'MASTERING & FORMAT ERA MACHINE',
@@ -125,6 +167,7 @@ let audioCtx = null;
 let analyserNode = null;
 let seqTimer = null;
 let droneNodes = null;
+let synthCleanupFns = [];
 
 function ensureAudio() {
   if (!audioCtx) {
@@ -147,6 +190,181 @@ function stopAllEnvAudio() {
     try { droneNodes.forEach(n => n.stop && n.stop()); } catch (_) {}
     droneNodes = null;
   }
+  if (synthCleanupFns.length) {
+    synthCleanupFns.forEach(fn => { try { fn(); } catch (_) {} });
+    synthCleanupFns = [];
+  }
+}
+
+function midiToFreq(midi) {
+  return 440 * Math.pow(2, (midi - 69) / 12);
+}
+
+function midiToName(midi) {
+  const names = ['C', 'C#', 'D', 'D#', 'E', 'F', 'F#', 'G', 'G#', 'A', 'A#', 'B'];
+  const oct = Math.floor(midi / 12) - 1;
+  return names[midi % 12] + oct;
+}
+
+function startSustainedSynthNote(freq, patch = 'moog', cutoff = 1800, res = 6, delayMix = 0.25, velocity = 100) {
+  const ctx = ensureAudio();
+  const now = ctx.currentTime;
+  const osc1 = ctx.createOscillator();
+  const osc2 = ctx.createOscillator();
+  const filter = ctx.createBiquadFilter();
+  const gain = ctx.createGain();
+  const velScale = Math.max(0.25, Math.min(1, velocity / 110));
+
+  filter.type = 'lowpass';
+  filter.frequency.setValueAtTime(cutoff, now);
+  filter.Q.setValueAtTime(res, now);
+
+  if (patch === 'theremin') {
+    osc1.type = 'sine';
+    osc2.type = 'triangle';
+    osc1.frequency.setValueAtTime(freq * 0.96, now);
+    osc1.frequency.exponentialRampToValueAtTime(freq, now + 0.14);
+    osc2.frequency.setValueAtTime(freq * 1.003, now);
+  } else if (patch === 'acid') {
+    osc1.type = 'sawtooth';
+    osc2.type = 'square';
+    osc1.frequency.setValueAtTime(freq, now);
+    osc2.frequency.setValueAtTime(freq * 0.5, now);
+    filter.frequency.setValueAtTime(Math.min(cutoff * 2.3, 7500), now);
+    filter.frequency.exponentialRampToValueAtTime(Math.max(cutoff * 0.35, 180), now + 0.24);
+  } else if (patch === 'dx7') {
+    osc1.type = 'sine';
+    osc2.type = 'sine';
+    osc1.frequency.setValueAtTime(freq, now);
+    osc2.frequency.setValueAtTime(freq * 2.0, now);
+  } else {
+    osc1.type = 'sawtooth';
+    osc2.type = 'sawtooth';
+    osc1.frequency.setValueAtTime(freq, now);
+    osc2.frequency.setValueAtTime(freq * 1.006, now);
+  }
+
+  gain.gain.setValueAtTime(0.0008, now);
+  gain.gain.linearRampToValueAtTime(0.22 * velScale, now + 0.015);
+  gain.gain.exponentialRampToValueAtTime(0.14 * velScale, now + 0.22);
+
+  osc1.connect(filter);
+  osc2.connect(filter);
+  filter.connect(gain);
+  gain.connect(analyserNode);
+
+  if (delayMix > 0.05) {
+    const delay = ctx.createDelay();
+    const fb = ctx.createGain();
+    delay.delayTime.value = 0.22;
+    fb.gain.value = Math.min(delayMix, 0.55);
+    gain.connect(delay);
+    delay.connect(fb);
+    fb.connect(delay);
+    delay.connect(analyserNode);
+  }
+
+  osc1.start(now);
+  osc2.start(now);
+
+  let stopped = false;
+  const safetyTimer = setTimeout(() => stop(), 5000);
+
+  function stop() {
+    if (stopped) return;
+    stopped = true;
+    clearTimeout(safetyTimer);
+    try {
+      const t = ctx.currentTime;
+      gain.gain.cancelScheduledValues(t);
+      gain.gain.setValueAtTime(Math.max(gain.gain.value, 0.001), t);
+      gain.gain.exponentialRampToValueAtTime(0.0008, t + 0.16);
+      osc1.stop(t + 0.19);
+      osc2.stop(t + 0.19);
+    } catch (_) {}
+  }
+
+  return { stop };
+}
+
+function encodeVlq(val) {
+  let v = Math.max(0, Math.floor(val));
+  const out = [v & 0x7f];
+  v >>= 7;
+  while (v > 0) {
+    out.push((v & 0x7f) | 0x80);
+    v >>= 7;
+  }
+  return out.reverse();
+}
+
+function buildStandardMidiFile(recordedNotes, options = {}) {
+  const tpqn = 480;
+  const bpm = options.bpm || 120;
+  const usPerBeat = Math.round(60000000 / bpm);
+  const msToTicks = ms => Math.max(0, Math.round((ms / 1000) * (bpm / 60) * tpqn));
+  const program = typeof options.program === 'number' ? options.program : 81;
+  const trackName = options.trackName || 'Beats and Frames Synth Studio';
+
+  // Normalize start offset so MIDI begins cleanly at tick 0
+  const minStart = recordedNotes.length
+    ? Math.min(...recordedNotes.map(n => n.startMs))
+    : 0;
+
+  const rawEvents = [];
+  recordedNotes.forEach(n => {
+    const startTick = msToTicks(n.startMs - minStart);
+    const durMs = Math.max(60, n.durationMs || 240);
+    const endTick = Math.max(startTick + 12, msToTicks(n.startMs - minStart + durMs));
+    const noteNum = Math.max(0, Math.min(127, Math.round(n.midi)));
+    const vel = Math.max(1, Math.min(127, Math.round(n.velocity || 100)));
+    rawEvents.push({ tick: startTick, order: 1, bytes: [0x90, noteNum, vel] });
+    rawEvents.push({ tick: endTick, order: 0, bytes: [0x80, noteNum, 0x00] });
+  });
+
+  rawEvents.sort((a, b) => (a.tick - b.tick) || (a.order - b.order));
+
+  const trackBytes = [];
+  // Track name meta-event (delta 0)
+  const nameBytes = Array.from(new TextEncoder().encode(trackName));
+  trackBytes.push(0x00, 0xff, 0x03, ...encodeVlq(nameBytes.length), ...nameBytes);
+  // Set Tempo meta-event (delta 0)
+  trackBytes.push(
+    0x00, 0xff, 0x51, 0x03,
+    (usPerBeat >> 16) & 0xff,
+    (usPerBeat >> 8) & 0xff,
+    usPerBeat & 0xff
+  );
+  // Program Change on channel 0 (delta 0)
+  trackBytes.push(0x00, 0xc0, program & 0x7f);
+
+  let lastTick = 0;
+  rawEvents.forEach(ev => {
+    const delta = Math.max(0, ev.tick - lastTick);
+    lastTick = ev.tick;
+    trackBytes.push(...encodeVlq(delta), ...ev.bytes);
+  });
+
+  // End of Track meta-event
+  trackBytes.push(0x00, 0xff, 0x2f, 0x00);
+
+  const trackLen = trackBytes.length;
+  const header = [
+    0x4d, 0x54, 0x68, 0x64, // MThd
+    0x00, 0x00, 0x00, 0x06, // header length 6
+    0x00, 0x00,             // format 0 (single track)
+    0x00, 0x01,             // 1 track
+    (tpqn >> 8) & 0xff, tpqn & 0xff
+  ];
+  const trackHeader = [
+    0x4d, 0x54, 0x72, 0x6b, // MTrk
+    (trackLen >> 24) & 0xff,
+    (trackLen >> 16) & 0xff,
+    (trackLen >> 8) & 0xff,
+    trackLen & 0xff
+  ];
+
+  return new Uint8Array([...header, ...trackHeader, ...trackBytes]);
 }
 
 function playSynthNote(freq, patch = 'moog', cutoff = 1800, res = 6, delayMix = 0.25) {
@@ -329,17 +547,49 @@ window.renderSeriesEnvironment = function renderSeriesEnvironment(container, ser
   const txt = t[seriesId] || t.voltagem_t1;
 
   if (seriesId === 'voltagem_t1') {
-    const notes = [
-      { n: 'C3', f: 130.81 }, { n: 'C#3', f: 138.59, blk: true },
-      { n: 'D3', f: 146.83 }, { n: 'D#3', f: 155.56, blk: true },
-      { n: 'E3', f: 164.81 }, { n: 'F3', f: 174.61 },
-      { n: 'F#3', f: 185.00, blk: true }, { n: 'G3', f: 196.00 },
-      { n: 'G#3', f: 207.65, blk: true }, { n: 'A3', f: 220.00 },
-      { n: 'A#3', f: 233.08, blk: true }, { n: 'B3', f: 246.94 },
-      { n: 'C4', f: 261.63 }
+    const PATCH_PROGRAMS = { moog: 81, theremin: 79, acid: 38, dx7: 4 };
+    const KEY_SHORTCUTS = [
+      'a', 'w', 's', 'e', 'd', 'f', 't', 'g', 'y', 'h', 'u', 'j',
+      'k', 'o', 'l', 'p', ';'
     ];
+    let baseOctave = 3; // C3..C5 (25 keys: MIDI 48..72)
+    let patch = 'moog';
+
+    // MIDI Recorder state
+    let isRecording = false;
+    let recStartTime = 0;
+    let recTimerInterval = null;
+    let recordedNotes = []; // [{ midi, startMs, durationMs, velocity, patch }]
+    const openRecNotes = new Map(); // midi -> { startMs, velocity, patch }
+    const activeVoices = new Map(); // midi -> voiceHandle
+
+    // Playback state
+    let isPlayingBack = false;
+    let playbackTimers = [];
+    let playbackRaf = null;
+    let playbackStartPerf = 0;
+    let playbackTotalMs = 0;
+
+    function buildKeyList() {
+      const startMidi = (baseOctave + 1) * 12; // C3 = 48
+      const list = [];
+      for (let i = 0; i <= 24; i++) {
+        const midi = startMidi + i;
+        const semi = midi % 12;
+        const blk = [1, 3, 6, 8, 10].includes(semi);
+        list.push({
+          midi,
+          n: midiToName(midi),
+          f: midiToFreq(midi),
+          blk,
+          keyHint: KEY_SHORTCUTS[i] ? KEY_SHORTCUTS[i].toUpperCase() : ''
+        });
+      }
+      return list;
+    }
+
     container.innerHTML = `
-      <div class="env-console">
+      <div class="env-console env-console-synth">
         <div class="env-head">
           <div>
             <span class="env-badge">${t.badge_env}</span>
@@ -348,6 +598,7 @@ window.renderSeriesEnvironment = function renderSeriesEnvironment(container, ser
           </div>
           <canvas id="env-scope" width="260" height="68"></canvas>
         </div>
+
         <div class="env-controls-row">
           <div class="env-group">
             <label>${txt.patch_label}</label>
@@ -363,21 +614,263 @@ window.renderSeriesEnvironment = function renderSeriesEnvironment(container, ser
             <label>${txt.res} <input id="env-res" type="range" min="1" max="18" value="6" /></label>
             <label>${txt.delay} <input id="env-delay" type="range" min="0" max="0.55" step="0.05" value="0.25" /></label>
           </div>
+          <div class="env-oct-group">
+            <span class="env-oct-label">${txt.oct_label}</span>
+            <div class="env-oct-btns">
+              <button type="button" class="env-pill" id="env-oct-down">−</button>
+              <span class="env-oct-val" id="env-oct-val">C3–C5</span>
+              <button type="button" class="env-pill" id="env-oct-up">+</button>
+            </div>
+          </div>
           <button type="button" class="env-action" id="env-seq-btn">${txt.demo_btn}</button>
         </div>
-        <div class="synth-keys" id="synth-keys">
-          ${notes.map(k => `<button type="button" class="s-key ${k.blk ? 'blk' : ''}" data-freq="${k.f}">${k.n}</button>`).join('')}
+
+        <div class="midi-bar">
+          <div class="midi-bar-top">
+            <div class="midi-bar-title">
+              <span class="midi-dot" id="midi-rec-dot"></span>
+              <strong>${txt.midi_title}</strong>
+              <span class="midi-status" id="midi-status">${txt.midi_idle}</span>
+              <span class="midi-hw-badge" id="midi-hw-badge" hidden>${txt.midi_hw}</span>
+            </div>
+            <div class="midi-actions">
+              <button type="button" class="midi-btn midi-btn-rec" id="midi-rec-btn">${txt.rec_btn}</button>
+              <button type="button" class="midi-btn" id="midi-play-btn" disabled>${txt.play_btn}</button>
+              <button type="button" class="midi-btn midi-btn-dl" id="midi-dl-btn" disabled>${txt.download_btn}</button>
+              <button type="button" class="midi-btn midi-btn-ghost" id="midi-clear-btn" disabled>${txt.clear_btn}</button>
+            </div>
+          </div>
+          <div class="midi-roll-wrap">
+            <canvas id="midi-roll-canvas" width="900" height="58"></canvas>
+          </div>
         </div>
+
+        <div class="synth-keys" id="synth-keys"></div>
+        <div class="synth-hint">${txt.midi_hint}</div>
       </div>
     `;
 
-    let patch = 'moog';
+    const keysEl = document.getElementById('synth-keys');
+    const recBtn = document.getElementById('midi-rec-btn');
+    const playBtn = document.getElementById('midi-play-btn');
+    const dlBtn = document.getElementById('midi-dl-btn');
+    const clearBtn = document.getElementById('midi-clear-btn');
+    const statusEl = document.getElementById('midi-status');
+    const recDotEl = document.getElementById('midi-rec-dot');
+    const hwBadgeEl = document.getElementById('midi-hw-badge');
+    const octValEl = document.getElementById('env-oct-val');
+    const rollCanvas = document.getElementById('midi-roll-canvas');
+
     const getParams = () => ({
       cutoff: Number(document.getElementById('env-cutoff').value),
       res: Number(document.getElementById('env-res').value),
       delay: Number(document.getElementById('env-delay').value)
     });
 
+    function fmtTime(ms) {
+      const s = Math.max(0, ms / 1000);
+      const mins = Math.floor(s / 60);
+      const rem = (s % 60).toFixed(1).padStart(4, '0');
+      return `${String(mins).padStart(2, '0')}:${rem}`;
+    }
+
+    function drawMidiRoll(playheadMs = null) {
+      if (!rollCanvas) return;
+      const c = rollCanvas.getContext('2d');
+      const W = rollCanvas.width;
+      const H = rollCanvas.height;
+      c.fillStyle = '#0a0d11';
+      c.fillRect(0, 0, W, H);
+
+      // Subtle grid lines
+      c.strokeStyle = 'rgba(255,255,255,0.05)';
+      c.lineWidth = 1;
+      for (let i = 1; i < 4; i++) {
+        const y = (H / 4) * i;
+        c.beginPath(); c.moveTo(0, y); c.lineTo(W, y); c.stroke();
+      }
+      for (let i = 1; i < 16; i++) {
+        const x = (W / 16) * i;
+        c.beginPath(); c.moveTo(x, 0); c.lineTo(x, H); c.stroke();
+      }
+
+      const nowMs = isRecording ? (performance.now() - recStartTime) : 0;
+      const allNotes = [...recordedNotes];
+      openRecNotes.forEach((v, midi) => {
+        allNotes.push({ midi, startMs: v.startMs, durationMs: Math.max(60, nowMs - v.startMs), live: true });
+      });
+
+      if (!allNotes.length) {
+        c.fillStyle = 'rgba(148,163,184,0.35)';
+        c.font = '11px "JetBrains Mono", monospace';
+        c.fillText('MIDI PIANO ROLL — 0 NOTAS', 14, H / 2 + 4);
+        return;
+      }
+
+      const minStart = Math.min(...allNotes.map(n => n.startMs));
+      const maxEnd = Math.max(
+        isRecording ? nowMs : 0,
+        ...allNotes.map(n => n.startMs + n.durationMs)
+      );
+      const spanMs = Math.max(2000, maxEnd - minStart + 250);
+      const minMidi = Math.min(48, ...allNotes.map(n => n.midi)) - 2;
+      const maxMidi = Math.max(72, ...allNotes.map(n => n.midi)) + 2;
+      const pitchSpan = Math.max(12, maxMidi - minMidi);
+
+      allNotes.forEach(n => {
+        const x = ((n.startMs - minStart) / spanMs) * (W - 24) + 12;
+        const w = Math.max(5, (n.durationMs / spanMs) * (W - 24));
+        const yNorm = 1 - (n.midi - minMidi) / pitchSpan;
+        const y = 6 + yNorm * (H - 16);
+        c.fillStyle = n.live ? '#38bdf8' : '#e61e6b';
+        c.fillRect(x, y, w, 5);
+      });
+
+      if (playheadMs !== null) {
+        const px = (playheadMs / spanMs) * (W - 24) + 12;
+        c.strokeStyle = '#38bdf8';
+        c.lineWidth = 2;
+        c.beginPath(); c.moveTo(px, 0); c.lineTo(px, H); c.stroke();
+      }
+    }
+
+    function updateMidiUI() {
+      const count = recordedNotes.length + openRecNotes.size;
+      const hasNotes = recordedNotes.length > 0 && !isRecording;
+      playBtn.disabled = !hasNotes;
+      dlBtn.disabled = !hasNotes;
+      clearBtn.disabled = (!recordedNotes.length && !isRecording);
+
+      recBtn.classList.toggle('is-recording', isRecording);
+      recBtn.textContent = isRecording ? txt.rec_stop : txt.rec_btn;
+      recDotEl.classList.toggle('active', isRecording);
+
+      playBtn.textContent = isPlayingBack ? txt.play_stop : txt.play_btn;
+
+      if (isRecording) {
+        const elapsed = performance.now() - recStartTime;
+        statusEl.textContent = `${txt.midi_recording} • ${fmtTime(elapsed)} • ${count} ${txt.midi_notes}`;
+      } else if (recordedNotes.length) {
+        const minS = Math.min(...recordedNotes.map(n => n.startMs));
+        const maxE = Math.max(...recordedNotes.map(n => n.startMs + n.durationMs));
+        statusEl.textContent = `${txt.midi_recorded} • ${recordedNotes.length} ${txt.midi_notes} • ${fmtTime(maxE - minS)}`;
+      } else {
+        statusEl.textContent = txt.midi_idle;
+      }
+      drawMidiRoll();
+    }
+
+    function setKeyVisual(midi, active) {
+      const btn = keysEl.querySelector(`.s-key[data-midi="${midi}"]`);
+      if (btn) btn.classList.toggle('is-pressed', active);
+    }
+
+    function noteOn(midi, velocity = 100, recordIt = true) {
+      if (activeVoices.has(midi)) {
+        try { activeVoices.get(midi).stop(); } catch (_) {}
+        activeVoices.delete(midi);
+      }
+      const p = getParams();
+      const voice = startSustainedSynthNote(midiToFreq(midi), patch, p.cutoff, p.res, p.delay, velocity);
+      activeVoices.set(midi, voice);
+      setKeyVisual(midi, true);
+      drawScope('env-scope');
+
+      if (isRecording && recordIt) {
+        const startMs = Math.max(0, performance.now() - recStartTime);
+        openRecNotes.set(midi, { startMs, velocity, patch });
+        updateMidiUI();
+      }
+    }
+
+    function noteOff(midi, recordIt = true) {
+      const voice = activeVoices.get(midi);
+      if (voice) {
+        voice.stop();
+        activeVoices.delete(midi);
+      }
+      setKeyVisual(midi, false);
+
+      if (isRecording && recordIt && openRecNotes.has(midi)) {
+        const entry = openRecNotes.get(midi);
+        openRecNotes.delete(midi);
+        const nowMs = Math.max(entry.startMs + 60, performance.now() - recStartTime);
+        recordedNotes.push({
+          midi,
+          startMs: entry.startMs,
+          durationMs: Math.max(60, nowMs - entry.startMs),
+          velocity: entry.velocity,
+          patch: entry.patch
+        });
+        updateMidiUI();
+      }
+    }
+
+    function stopAllActiveVoices() {
+      activeVoices.forEach((v, midi) => {
+        try { v.stop(); } catch (_) {}
+        setKeyVisual(midi, false);
+      });
+      activeVoices.clear();
+    }
+
+    function stopPlayback() {
+      playbackTimers.forEach(id => clearTimeout(id));
+      playbackTimers = [];
+      if (playbackRaf) {
+        cancelAnimationFrame(playbackRaf);
+        playbackRaf = null;
+      }
+      isPlayingBack = false;
+      stopAllActiveVoices();
+      updateMidiUI();
+    }
+
+    function stopRecording() {
+      if (!isRecording) return;
+      const nowMs = performance.now() - recStartTime;
+      openRecNotes.forEach((entry, midi) => {
+        recordedNotes.push({
+          midi,
+          startMs: entry.startMs,
+          durationMs: Math.max(80, nowMs - entry.startMs),
+          velocity: entry.velocity,
+          patch: entry.patch
+        });
+      });
+      openRecNotes.clear();
+      isRecording = false;
+      if (recTimerInterval) {
+        clearInterval(recTimerInterval);
+        recTimerInterval = null;
+      }
+      updateMidiUI();
+    }
+
+    function renderKeyboard() {
+      const keys = buildKeyList();
+      octValEl.textContent = `C${baseOctave}–C${baseOctave + 2}`;
+      keysEl.innerHTML = keys.map(k => `
+        <button type="button" class="s-key ${k.blk ? 'blk' : ''}" data-midi="${k.midi}" data-freq="${k.f}">
+          ${k.keyHint ? `<span class="s-key-kbd">${k.keyHint}</span>` : ''}
+          <span class="s-key-note">${k.n}</span>
+        </button>
+      `).join('');
+
+      keysEl.querySelectorAll('.s-key').forEach(btn => {
+        const midi = Number(btn.dataset.midi);
+        btn.addEventListener('pointerdown', e => {
+          e.preventDefault();
+          noteOn(midi, 104, true);
+        });
+        const rel = () => noteOff(midi, true);
+        btn.addEventListener('pointerup', rel);
+        btn.addEventListener('pointerleave', rel);
+        btn.addEventListener('pointercancel', rel);
+      });
+    }
+
+    // Patch selector
     container.querySelectorAll('[data-patch]').forEach(b => {
       b.onclick = () => {
         container.querySelectorAll('[data-patch]').forEach(x => x.classList.remove('active'));
@@ -386,20 +879,107 @@ window.renderSeriesEnvironment = function renderSeriesEnvironment(container, ser
       };
     });
 
-    container.querySelectorAll('.s-key').forEach(k => {
-      k.onclick = () => {
-        const p = getParams();
-        playSynthNote(Number(k.dataset.freq), patch, p.cutoff, p.res, p.delay);
-        drawScope('env-scope');
-      };
-    });
+    // Octave switcher
+    document.getElementById('env-oct-down').onclick = () => {
+      if (baseOctave > 1) {
+        stopAllActiveVoices();
+        baseOctave--;
+        renderKeyboard();
+      }
+    };
+    document.getElementById('env-oct-up').onclick = () => {
+      if (baseOctave < 5) {
+        stopAllActiveVoices();
+        baseOctave++;
+        renderKeyboard();
+      }
+    };
 
+    // MIDI Transport actions
+    recBtn.onclick = () => {
+      ensureAudio();
+      if (isPlayingBack) stopPlayback();
+      if (isRecording) {
+        stopRecording();
+        return;
+      }
+      recordedNotes = [];
+      openRecNotes.clear();
+      isRecording = true;
+      recStartTime = performance.now();
+      recTimerInterval = setInterval(() => updateMidiUI(), 100);
+      updateMidiUI();
+    };
+
+    playBtn.onclick = () => {
+      if (isPlayingBack) {
+        stopPlayback();
+        return;
+      }
+      if (!recordedNotes.length) return;
+      ensureAudio();
+      if (isRecording) stopRecording();
+
+      const minStart = Math.min(...recordedNotes.map(n => n.startMs));
+      const maxEnd = Math.max(...recordedNotes.map(n => n.startMs + n.durationMs));
+      playbackTotalMs = Math.max(200, maxEnd - minStart);
+      playbackStartPerf = performance.now();
+      isPlayingBack = true;
+      updateMidiUI();
+
+      recordedNotes.forEach(n => {
+        const offset = Math.max(0, n.startMs - minStart);
+        const dur = Math.max(60, n.durationMs);
+        playbackTimers.push(setTimeout(() => noteOn(n.midi, n.velocity, false), offset));
+        playbackTimers.push(setTimeout(() => noteOff(n.midi, false), offset + dur));
+      });
+      playbackTimers.push(setTimeout(() => stopPlayback(), playbackTotalMs + 220));
+
+      function tickPlayhead() {
+        if (!isPlayingBack) return;
+        const elapsed = performance.now() - playbackStartPerf;
+        drawMidiRoll(elapsed);
+        playbackRaf = requestAnimationFrame(tickPlayhead);
+      }
+      tickPlayhead();
+    };
+
+    dlBtn.onclick = () => {
+      if (!recordedNotes.length) return;
+      const bytes = buildStandardMidiFile(recordedNotes, {
+        bpm: 120,
+        program: PATCH_PROGRAMS[patch] || 81,
+        trackName: `Beats and Frames — ${patch.toUpperCase()}`
+      });
+      const blob = new Blob([bytes], { type: 'audio/midi' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      const stamp = new Date().toISOString().slice(0, 19).replace(/[:T]/g, '-');
+      a.href = url;
+      a.download = `beats-and-frames-synth-${patch}-${stamp}.mid`;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1500);
+    };
+
+    clearBtn.onclick = () => {
+      if (isRecording) stopRecording();
+      if (isPlayingBack) stopPlayback();
+      recordedNotes = [];
+      openRecNotes.clear();
+      updateMidiUI();
+    };
+
+    // Demo Sequence
     const seqBtn = document.getElementById('env-seq-btn');
-    const arp = [130.81, 164.81, 196.00, 261.63, 196.00, 155.56, 220.00, 146.83];
+    const arpMidi = [48, 52, 55, 60, 55, 51, 57, 50];
     let step = 0;
     seqBtn.onclick = () => {
       if (seqTimer) {
-        stopAllEnvAudio();
+        clearInterval(seqTimer);
+        seqTimer = null;
+        stopAllActiveVoices();
         seqBtn.textContent = txt.demo_btn;
         return;
       }
@@ -407,11 +987,82 @@ window.renderSeriesEnvironment = function renderSeriesEnvironment(container, ser
       drawScope('env-scope');
       seqBtn.textContent = txt.stop_btn;
       seqTimer = setInterval(() => {
-        const p = getParams();
-        playSynthNote(arp[step % arp.length], patch, p.cutoff, p.res, p.delay);
+        const midi = arpMidi[step % arpMidi.length] + (baseOctave - 3) * 12;
+        noteOn(midi, 96, isRecording);
+        setTimeout(() => noteOff(midi, isRecording), 165);
         step++;
       }, 210);
     };
+
+    // Computer Keyboard playing (only active while #audioseries is active & user is not typing in a form)
+    const heldComputerKeys = new Set();
+    const onKeyDown = e => {
+      const sec = document.getElementById('audioseries');
+      if (!sec || !sec.classList.contains('active')) return;
+      const tag = (e.target && e.target.tagName) || '';
+      if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+      if (e.metaKey || e.ctrlKey || e.altKey) return;
+      const k = e.key.toLowerCase();
+      const idx = KEY_SHORTCUTS.indexOf(k);
+      if (idx < 0 || heldComputerKeys.has(k)) return;
+      heldComputerKeys.add(k);
+      const midi = (baseOctave + 1) * 12 + idx;
+      noteOn(midi, 102, true);
+    };
+    const onKeyUp = e => {
+      const k = e.key.toLowerCase();
+      if (!heldComputerKeys.has(k)) return;
+      heldComputerKeys.delete(k);
+      const idx = KEY_SHORTCUTS.indexOf(k);
+      if (idx >= 0) {
+        const midi = (baseOctave + 1) * 12 + idx;
+        noteOff(midi, true);
+      }
+    };
+    window.addEventListener('keydown', onKeyDown);
+    window.addEventListener('keyup', onKeyUp);
+
+    // Optional Web MIDI hardware controller input
+    let midiAccessRef = null;
+    if (navigator.requestMIDIAccess) {
+      navigator.requestMIDIAccess().then(access => {
+        midiAccessRef = access;
+        const bindInputs = () => {
+          let connected = 0;
+          access.inputs.forEach(input => {
+            connected++;
+            input.onmidimessage = msg => {
+              const sec = document.getElementById('audioseries');
+              if (!sec || !sec.classList.contains('active')) return;
+              const [status, note, velocity] = msg.data;
+              const cmd = status & 0xf0;
+              if (cmd === 0x90 && velocity > 0) {
+                noteOn(note, velocity, true);
+              } else if (cmd === 0x80 || (cmd === 0x90 && velocity === 0)) {
+                noteOff(note, true);
+              }
+            };
+          });
+          if (hwBadgeEl) hwBadgeEl.hidden = connected === 0;
+        };
+        bindInputs();
+        access.onstatechange = bindInputs;
+      }).catch(() => {});
+    }
+
+    synthCleanupFns.push(() => {
+      window.removeEventListener('keydown', onKeyDown);
+      window.removeEventListener('keyup', onKeyUp);
+      if (recTimerInterval) clearInterval(recTimerInterval);
+      stopPlayback();
+      stopAllActiveVoices();
+      if (midiAccessRef) {
+        midiAccessRef.inputs.forEach(input => { input.onmidimessage = null; });
+      }
+    });
+
+    renderKeyboard();
+    updateMidiUI();
     return;
   }
 
