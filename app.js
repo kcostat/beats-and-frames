@@ -50,6 +50,23 @@ const I18N = {
     audio_soon_desc: 'Estamos finalizando os episódios de Voltagem — uma jornada sonora pela história dos sintetizadores, do Theremin e Moog aos clássicos digitais e pioneiros brasileiros. Enquanto a série não vai ao ar, toque no Synth Studio Console abaixo, grave sua performance e baixe seu arquivo MIDI (.mid).',
     mode_rss: 'Player HTML5 Direto / Feed RSS Aberto',
     mode_embed: 'Embed Mixcloud / YouTube (Royalties Licenciados)',
+    dossier_open: 'Abrir dossiê, fotos & vídeos ↗',
+    dossier_tab_script: 'Roteiro & Blocos',
+    dossier_tab_photos: 'Acervo Fotográfico',
+    dossier_tab_refs: 'YouTube & Archive.org',
+    dossier_tab_tracks: 'Trilha Sonora',
+    dossier_sec_blocks: 'Mapa de Blocos do Roteiro',
+    dossier_sec_examples: 'Exemplos Sonoros de Estúdio',
+    dossier_sec_videos: 'Vídeos de Embasamento (YouTube)',
+    dossier_sec_archive: 'Acervo Histórico & Documentos (Archive.org)',
+    dossier_tracks_word: 'faixas',
+    dossier_photos_word: 'fotos',
+    dossier_videos_word: 'vídeos',
+    dossier_docs_word: 'docs Archive.org',
+    dossier_badge_local: 'Pesquisa T1',
+    dossier_badge_archive: 'Archive.org',
+    dossier_badge_commons: 'Domínio Público / CC',
+    dossier_open_source: 'Ver fonte original ↗',
     contact_heading: 'VAMOS<br><span class="pink">CONVERSAR?</span>',
     contact_desc: 'Novos projetos, parcerias, ideias. Fale com a gente. Conteúdo customizado, direção de filmes, séries documentais e áudio-séries originais.',
     form_subject: 'Novo contato via Beats and Frames Lab',
@@ -111,6 +128,23 @@ const I18N = {
     audio_soon_desc: 'We are putting the finishing touches on Voltagem — a sonic journey through the history of synthesizers, from Theremin and Moog to digital icons and Brazilian pioneers. While the series prepares to go on air, play the Synth Studio Console below, record your performance and export your MIDI (.mid) file.',
     mode_rss: 'Direct HTML5 Player / Open RSS Feed',
     mode_embed: 'Mixcloud / YouTube Embed (Licensed Royalties)',
+    dossier_open: 'Open dossier, photos & videos ↗',
+    dossier_tab_script: 'Script & Chapters',
+    dossier_tab_photos: 'Photo Archive',
+    dossier_tab_refs: 'YouTube & Archive.org',
+    dossier_tab_tracks: 'Tracklist',
+    dossier_sec_blocks: 'Episode Script Structure',
+    dossier_sec_examples: 'Studio Sound Examples',
+    dossier_sec_videos: 'Reference Videos (YouTube)',
+    dossier_sec_archive: 'Historical Archive & Manuals (Archive.org)',
+    dossier_tracks_word: 'tracks',
+    dossier_photos_word: 'photos',
+    dossier_videos_word: 'videos',
+    dossier_docs_word: 'Archive.org docs',
+    dossier_badge_local: 'Series Research',
+    dossier_badge_archive: 'Archive.org',
+    dossier_badge_commons: 'Public Domain / CC',
+    dossier_open_source: 'View original source ↗',
     contact_heading: 'LET’S<br><span class="pink">TALK?</span>',
     contact_desc: 'New projects, partnerships, ideas. Reach out to us. Branded content, film directing, documentary series and original audio-series.',
     form_subject: 'New inquiry via Beats and Frames Lab',
@@ -172,6 +206,23 @@ const I18N = {
     audio_soon_desc: 'Estamos finalizando Voltagem — un viaje sonoro por la historia de los sintetizadores, del Theremin y Moog a los clásicos digitales y pioneros brasileños. Mientras se estrena, toca en el Synth Studio Console abajo, graba tu interpretación y descarga tu archivo MIDI (.mid).',
     mode_rss: 'Reproductor HTML5 Directo / Feed RSS Abierto',
     mode_embed: 'Embed Mixcloud / YouTube (Derechos Licenciados)',
+    dossier_open: 'Abrir dossier, fotos y videos ↗',
+    dossier_tab_script: 'Guion & Bloques',
+    dossier_tab_photos: 'Archivo Fotográfico',
+    dossier_tab_refs: 'YouTube & Archive.org',
+    dossier_tab_tracks: 'Banda Sonora',
+    dossier_sec_blocks: 'Mapa de Bloques del Guion',
+    dossier_sec_examples: 'Ejemplos Sonoros de Estudio',
+    dossier_sec_videos: 'Videos de Referencia (YouTube)',
+    dossier_sec_archive: 'Archivo Histórico y Manuales (Archive.org)',
+    dossier_tracks_word: 'temas',
+    dossier_photos_word: 'fotos',
+    dossier_videos_word: 'videos',
+    dossier_docs_word: 'docs Archive.org',
+    dossier_badge_local: 'Investigación T1',
+    dossier_badge_archive: 'Archive.org',
+    dossier_badge_commons: 'Dominio Público / CC',
+    dossier_open_source: 'Ver fuente original ↗',
     contact_heading: '¿VAMOS A<br><span class="pink">CONVERSAR?</span>',
     contact_desc: 'Nuevos proyectos, alianzas, ideas. Escríbenos. Contenido de marca, dirección de cine, series documentales y audio-series originales.',
     form_subject: 'Nuevo contacto vía Beats and Frames Lab',
@@ -569,12 +620,269 @@ function initWork() {
 const VISIBLE_SERIES_IDS = ['voltagem_t1'];
 
 async function initCatalog() {
-  const res = await fetch('data/catalogo.json');
+  const res = await fetch('data/catalogo.json?v=14');
   const fullCatalog = await res.json();
   const catalog = fullCatalog.filter(s => VISIBLE_SERIES_IDS.includes(s.id));
   const tabsEl = document.getElementById('series-tabs');
   const detailEl = document.getElementById('series-detail');
   let activeSeriesIdx = 0;
+
+  function escHtml(str) {
+    return String(str || '')
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+  }
+
+  function getEpTitle(ep) {
+    if (currentLang === 'en' && ep.title_en) return ep.title_en;
+    if (currentLang === 'es' && ep.title_es) return ep.title_es;
+    return ep.title;
+  }
+
+  function getEpSynopsis(ep) {
+    if (currentLang === 'en' && ep.synopsis_en) return ep.synopsis_en;
+    if (currentLang === 'es' && ep.synopsis_es) return ep.synopsis_es;
+    return ep.synopsis || '';
+  }
+
+  let dossierBackdrop = document.getElementById('ep-dossier-backdrop');
+  if (!dossierBackdrop) {
+    dossierBackdrop = document.createElement('div');
+    dossierBackdrop.id = 'ep-dossier-backdrop';
+    dossierBackdrop.className = 'dossier-backdrop';
+    dossierBackdrop.hidden = true;
+    dossierBackdrop.setAttribute('role', 'dialog');
+    dossierBackdrop.setAttribute('aria-modal', 'true');
+    dossierBackdrop.innerHTML = `<div class="dossier-modal" id="ep-dossier-modal"></div>`;
+    document.body.appendChild(dossierBackdrop);
+  }
+
+  let lightboxEl = document.getElementById('ep-dossier-lightbox');
+  if (!lightboxEl) {
+    lightboxEl = document.createElement('div');
+    lightboxEl.id = 'ep-dossier-lightbox';
+    lightboxEl.className = 'dossier-lightbox';
+    lightboxEl.hidden = true;
+    lightboxEl.innerHTML = `
+      <button type="button" class="dossier-lb-close" id="lb-close" aria-label="Fechar">×</button>
+      <button type="button" class="dossier-lb-nav prev" id="lb-prev" aria-label="Anterior">‹</button>
+      <img id="lb-img" src="" alt="" />
+      <div class="dossier-lb-caption" id="lb-caption"></div>
+      <button type="button" class="dossier-lb-nav next" id="lb-next" aria-label="Próxima">›</button>
+    `;
+    document.body.appendChild(lightboxEl);
+  }
+
+  let lbPhotos = [];
+  let lbIndex = 0;
+
+  function renderLightbox() {
+    const p = lbPhotos[lbIndex];
+    if (!p) return;
+    const t = I18N[currentLang];
+    document.getElementById('lb-img').src = p.src;
+    document.getElementById('lb-img').alt = p.title || '';
+    const link = p.source_url
+      ? ` · <a href="${escHtml(p.source_url)}" target="_blank" rel="noopener">${t.dossier_open_source}</a>`
+      : '';
+    document.getElementById('lb-caption').innerHTML = `
+      <strong>${escHtml(p.title)} (${lbIndex + 1}/${lbPhotos.length})</strong>
+      <span>${escHtml(p.caption || '')}</span><br>
+      <small>${escHtml(p.source || '')}${p.license ? ` • ${escHtml(p.license)}` : ''}${link}</small>
+    `;
+  }
+
+  function openLightbox(photos, idx) {
+    lbPhotos = photos || [];
+    lbIndex = Math.max(0, Math.min(idx || 0, lbPhotos.length - 1));
+    if (!lbPhotos.length) return;
+    renderLightbox();
+    lightboxEl.hidden = false;
+  }
+
+  function closeLightbox() { lightboxEl.hidden = true; }
+
+  document.getElementById('lb-close').onclick = closeLightbox;
+  document.getElementById('lb-prev').onclick = () => {
+    lbIndex = (lbIndex - 1 + lbPhotos.length) % lbPhotos.length;
+    renderLightbox();
+  };
+  document.getElementById('lb-next').onclick = () => {
+    lbIndex = (lbIndex + 1) % lbPhotos.length;
+    renderLightbox();
+  };
+  lightboxEl.addEventListener('click', e => {
+    if (e.target === lightboxEl) closeLightbox();
+  });
+
+  function closeDossier() {
+    dossierBackdrop.hidden = true;
+    document.body.style.overflow = '';
+    const modal = document.getElementById('ep-dossier-modal');
+    if (modal) modal.innerHTML = '';
+  }
+
+  dossierBackdrop.addEventListener('click', e => {
+    if (e.target === dossierBackdrop) closeDossier();
+  });
+
+  document.addEventListener('keydown', e => {
+    if (!lightboxEl.hidden) {
+      if (e.key === 'Escape') closeLightbox();
+      else if (e.key === 'ArrowLeft') document.getElementById('lb-prev').click();
+      else if (e.key === 'ArrowRight') document.getElementById('lb-next').click();
+      return;
+    }
+    if (!dossierBackdrop.hidden && e.key === 'Escape') closeDossier();
+  });
+
+  function openEpisodeDossier(series, ep, initialTab = 'script') {
+    const t = I18N[currentLang];
+    const modal = document.getElementById('ep-dossier-modal');
+    const epTitle = getEpTitle(ep);
+    const epSynopsis = getEpSynopsis(ep);
+    const photos = ep.photos || [];
+    const videos = ep.videos || [];
+    const refs = ep.archive_refs || [];
+    const chapters = ep.chapters || [];
+    const examples = ep.sound_examples || [];
+    const items = ep.items || [];
+    const synths = ep.synths || [];
+
+    function originBadge(origin) {
+      if (origin === 'archive') return `<span class="dossier-origin-badge archive">${t.dossier_badge_archive}</span>`;
+      if (origin === 'commons') return `<span class="dossier-origin-badge commons">${t.dossier_badge_commons}</span>`;
+      return `<span class="dossier-origin-badge">${t.dossier_badge_local}</span>`;
+    }
+
+    function renderTabContent(tabId) {
+      const body = modal.querySelector('#dossier-body');
+      if (!body) return;
+      modal.querySelectorAll('.dossier-tab').forEach(b => b.classList.toggle('active', b.dataset.tab === tabId));
+
+      if (tabId === 'script') {
+        const noteHtml = ep.note ? `<div class="dossier-note">${escHtml(ep.note)}</div>` : '';
+        const chHtml = chapters.map(ch => `
+          <div class="dossier-chapter">
+            <div class="dossier-ch-meta">${escHtml(ch.label)}<span>${escHtml(ch.time || '')}</span></div>
+            <div>
+              <div class="dossier-ch-title">${escHtml(ch.title)}</div>
+              ${ch.track ? `<div class="dossier-ch-track">♪ ${escHtml(ch.track)}</div>` : ''}
+            </div>
+          </div>
+        `).join('');
+        const exHtml = examples.length ? `
+          <h5 class="dossier-section-title">${t.dossier_sec_examples}</h5>
+          <ul class="dossier-examples">${examples.map(ex => `<li>${escHtml(ex)}</li>`).join('')}</ul>
+        ` : '';
+        body.innerHTML = `${noteHtml}<h5 class="dossier-section-title">${t.dossier_sec_blocks}</h5><div class="dossier-chapters">${chHtml}</div>${exHtml}`;
+      } else if (tabId === 'photos') {
+        body.innerHTML = `
+          <div class="dossier-gallery">
+            ${photos.map((p, i) => `
+              <figure class="dossier-photo-card" style="margin:0;">
+                <button type="button" class="dossier-photo-btn" data-lb-idx="${i}" aria-label="${escHtml(p.title)}">
+                  <img src="${escHtml(p.src)}" alt="${escHtml(p.title)}" loading="lazy" />
+                  ${originBadge(p.origin)}
+                </button>
+                <figcaption class="dossier-photo-info">
+                  <strong>${escHtml(p.title)}</strong>
+                  <p>${escHtml(p.caption || '')}</p>
+                  <div class="dossier-photo-credit">
+                    ${escHtml(p.source || '')}${p.license ? ` • ${escHtml(p.license)}` : ''}
+                    ${p.source_url ? ` · <a href="${escHtml(p.source_url)}" target="_blank" rel="noopener">${t.dossier_open_source}</a>` : ''}
+                  </div>
+                </figcaption>
+              </figure>
+            `).join('')}
+          </div>
+        `;
+        body.querySelectorAll('[data-lb-idx]').forEach(btn => {
+          btn.onclick = () => openLightbox(photos, Number(btn.dataset.lbIdx));
+        });
+      } else if (tabId === 'refs') {
+        const vidsHtml = videos.map(v => `
+          <article class="dossier-video-card">
+            <div class="dossier-video-stage" data-yt-id="${escHtml(v.id)}" data-yt-title="${escHtml(v.title)}">
+              <button type="button" class="dossier-video-poster" aria-label="Reproduzir ${escHtml(v.title)}">
+                <img src="https://i.ytimg.com/vi/${escHtml(v.id)}/hqdefault.jpg" alt="${escHtml(v.title)}" loading="lazy" />
+                <span class="dossier-play-icon">▶</span>
+              </button>
+            </div>
+            <div class="dossier-video-meta">
+              <div class="dossier-video-ch">YouTube • ${escHtml(v.channel || 'Arquivo')}</div>
+              <strong>${escHtml(v.title)}</strong>
+              <p>${escHtml(v.note || '')}</p>
+            </div>
+          </article>
+        `).join('');
+        const refsHtml = refs.map(r => `
+          <a class="dossier-archive-card" href="${escHtml(r.url)}" target="_blank" rel="noopener">
+            <span class="dossier-archive-type">${escHtml(r.type || 'Archive.org')} ↗</span>
+            <strong>${escHtml(r.title)}</strong>
+            <p>${escHtml(r.note || '')}</p>
+          </a>
+        `).join('');
+        body.innerHTML = `
+          ${videos.length ? `<h5 class="dossier-section-title">${t.dossier_sec_videos}</h5><div class="dossier-videos">${vidsHtml}</div>` : ''}
+          ${refs.length ? `<h5 class="dossier-section-title">${t.dossier_sec_archive}</h5><div class="dossier-archive-list">${refsHtml}</div>` : ''}
+        `;
+        body.querySelectorAll('.dossier-video-stage').forEach(stage => {
+          const poster = stage.querySelector('.dossier-video-poster');
+          if (!poster) return;
+          poster.onclick = () => {
+            const vid = stage.dataset.ytId;
+            const vtitle = stage.dataset.ytTitle;
+            stage.innerHTML = `<iframe src="https://www.youtube.com/embed/${encodeURIComponent(vid)}?autoplay=1" title="${escHtml(vtitle)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>`;
+          };
+        });
+      } else if (tabId === 'tracks') {
+        body.innerHTML = `
+          <div class="dossier-tracks-grid">
+            ${items.map((it, idx) => `
+              <div class="dossier-track-card">
+                ${it.cover ? `<img src="${escHtml(it.cover)}" alt="${escHtml(it.title)}" loading="lazy" />` : ''}
+                <div>
+                  <div class="dossier-track-num">FAIXA ${String(idx + 1).padStart(2, '0')}</div>
+                  <div class="dossier-track-name">${escHtml(it.title)}</div>
+                </div>
+              </div>
+            `).join('')}
+          </div>
+        `;
+      }
+    }
+
+    modal.innerHTML = `
+      <div class="dossier-header">
+        <div>
+          <div class="dossier-eyebrow">${escHtml(ep.code)} • ${escHtml(ep.period || '')}${ep.duration ? ` • ${escHtml(ep.duration)}` : ''} • ${escHtml(series.lang)}</div>
+          <h3>${escHtml(epTitle)}</h3>
+          <p class="dossier-synopsis">${escHtml(epSynopsis)}</p>
+          ${synths.length ? `<div class="ep-tags">${synths.map(x => `<span class="ep-tag">${escHtml(x)}</span>`).join('')}</div>` : ''}
+        </div>
+        <button type="button" class="dossier-close" id="dossier-close-btn" aria-label="Fechar">×</button>
+      </div>
+      <div class="dossier-tabs" role="tablist">
+        <button type="button" class="dossier-tab" data-tab="script">${t.dossier_tab_script} (${chapters.length})</button>
+        <button type="button" class="dossier-tab" data-tab="photos">${t.dossier_tab_photos} (${photos.length})</button>
+        <button type="button" class="dossier-tab" data-tab="refs">${t.dossier_tab_refs} (${videos.length + refs.length})</button>
+        <button type="button" class="dossier-tab" data-tab="tracks">${t.dossier_tab_tracks} (${items.length})</button>
+      </div>
+      <div class="dossier-body" id="dossier-body"></div>
+    `;
+
+    modal.querySelector('#dossier-close-btn').onclick = closeDossier;
+    modal.querySelectorAll('.dossier-tab').forEach(btn => {
+      btn.onclick = () => renderTabContent(btn.dataset.tab);
+    });
+
+    dossierBackdrop.hidden = false;
+    document.body.style.overflow = 'hidden';
+    renderTabContent(initialTab);
+  }
 
   function getSeriesText(s) {
     if (CATALOG_I18N[s.id] && CATALOG_I18N[s.id][currentLang]) {
@@ -595,27 +903,79 @@ async function initCatalog() {
     if (!s) return;
     const st = getSeriesText(s);
     const t = I18N[currentLang];
+    const modeLabel = s.legal_mode === 'rss_direct' ? t.mode_rss : t.mode_embed;
 
     const audioSection = document.getElementById('audioseries');
     if (audioSection) {
       audioSection.className = `audio-section page-view ${audioSection.classList.contains('active') ? 'active' : ''} theme-${s.id}`;
     }
 
+    const epsHtml = (s.episodes || []).map((ep, epIdx) => {
+      const photos = ep.photos || [];
+      const videos = ep.videos || [];
+      const refs = ep.archive_refs || [];
+      const synths = (ep.synths || []).slice(0, 4);
+      const stripPhotos = photos.slice(0, 4);
+      const remaining = photos.length - stripPhotos.length;
+      const epTitle = getEpTitle(ep);
+      const epSynopsis = getEpSynopsis(ep);
+      const itemsHtml = (ep.items || []).slice(0, 7).map(it => `<li>${escHtml(it.title)}</li>`).join('');
+      return `
+        <article class="ep-card has-dossier" data-ep-idx="${epIdx}">
+          <div class="ep-cover-wrap" data-open-dossier="${epIdx}" data-open-tab="script">
+            ${ep.cover ? `<img class="ep-cover" src="${escHtml(ep.cover)}" alt="${escHtml(epTitle)}" loading="lazy" />` : ''}
+            ${ep.period ? `<span class="ep-period-badge">${escHtml(ep.period)}${ep.duration ? ` • ${escHtml(ep.duration)}` : ''}</span>` : ''}
+            <span class="ep-media-pill">${photos.length} ${t.dossier_photos_word} • ${videos.length} YT</span>
+          </div>
+          <div class="ep-body">
+            <div class="ep-code">${escHtml(ep.code)} • ${escHtml(s.lang)}</div>
+            <h4 class="ep-title">${escHtml(epTitle)}</h4>
+            ${epSynopsis ? `<p class="ep-synopsis">${escHtml(epSynopsis)}</p>` : ''}
+            ${synths.length ? `<div class="ep-tags">${synths.map(x => `<span class="ep-tag">${escHtml(x)}</span>`).join('')}</div>` : ''}
+            ${stripPhotos.length ? `
+              <div class="ep-photo-strip">
+                ${stripPhotos.map((p, pi) => `
+                  <button type="button" class="ep-photo-mini" data-open-dossier="${epIdx}" data-open-tab="photos" title="${escHtml(p.title)}">
+                    <img src="${escHtml(p.src)}" alt="${escHtml(p.title)}" loading="lazy" />
+                    ${pi === stripPhotos.length - 1 && remaining > 0 ? `<span class="ep-photo-more">+${remaining}</span>` : ''}
+                  </button>
+                `).join('')}
+              </div>
+            ` : ''}
+            <ol class="ep-list">${itemsHtml}</ol>
+            <div class="ep-meta-counts">
+              <span>${(ep.items || []).length} ${t.dossier_tracks_word}</span>
+              <span>• ${photos.length} ${t.dossier_photos_word}</span>
+              <span>• ${videos.length} ${t.dossier_videos_word}</span>
+              <span>• ${refs.length} ${t.dossier_docs_word}</span>
+            </div>
+            <button type="button" class="ep-dossier-btn" data-open-dossier="${epIdx}" data-open-tab="script">${t.dossier_open}</button>
+            <div class="ep-footer">${modeLabel}</div>
+          </div>
+        </article>
+      `;
+    }).join('');
+
     detailEl.innerHTML = `
-      <div class="series-banner series-coming-soon">
+      <div class="series-banner">
         <div class="series-banner-head">
-          <span class="badge">${st.badge}</span>
+          <span class="badge">${st.badge} • ${s.lang}</span>
           <span class="soon-pill"><i></i> ${t.audio_soon_badge}</span>
         </div>
         <h3>${st.title}</h3>
         <div class="series-banner-sub">${st.subtitle}</div>
         <p>${st.description}</p>
-        <div class="soon-callout">
-          <strong>${t.audio_soon_title}</strong>
-          <p>${t.audio_soon_desc}</p>
-        </div>
       </div>
+      <div class="ep-grid">${epsHtml}</div>
     `;
+
+    detailEl.querySelectorAll('[data-open-dossier]').forEach(el => {
+      el.onclick = () => {
+        const ep = s.episodes[Number(el.dataset.openDossier)];
+        if (ep) openEpisodeDossier(s, ep, el.dataset.openTab || 'script');
+      };
+    });
+
     const envEl = document.getElementById('series-env');
     if (envEl && window.renderSeriesEnvironment) {
       window.renderSeriesEnvironment(envEl, s.id, currentLang);
@@ -928,14 +1288,49 @@ function initTuristinha() {
       : 'assets/turistinha/model-sheet.jpg';
 
     root.innerHTML = `
+      <div class="turi-cosmos-backdrop" aria-hidden="true">
+        <div class="turi-nebula-layer"></div>
+        <div class="turi-stars-layer"></div>
+        <div class="turi-planets-layer">
+          <div class="turi-planet turi-planet-saturn"><span class="turi-ring"></span></div>
+          <div class="turi-planet turi-planet-moon"></div>
+          <div class="turi-planet turi-planet-mint"></div>
+          <div class="turi-planet turi-planet-rose"><span class="turi-ring"></span></div>
+          <div class="turi-planet turi-planet-lilac"></div>
+        </div>
+        <div class="turi-comets-layer">
+          <span class="turi-comet c1"></span>
+          <span class="turi-comet c2"></span>
+          <span class="turi-comet c3"></span>
+          <span class="turi-comet c4"></span>
+        </div>
+        <div class="turi-soap-bubbles">
+          <span class="turi-bubble b1"></span>
+          <span class="turi-bubble b2"></span>
+          <span class="turi-bubble b3"></span>
+          <span class="turi-bubble b4"></span>
+          <span class="turi-bubble b5"></span>
+          <span class="turi-bubble b6"></span>
+          <span class="turi-bubble b7"></span>
+          <span class="turi-bubble b8"></span>
+          <span class="turi-bubble b9"></span>
+          <span class="turi-bubble b10"></span>
+          <span class="turi-bubble b11"></span>
+          <span class="turi-bubble b12"></span>
+        </div>
+      </div>
+
       <div class="turi-hero">
-        <div class="turi-bubbles" aria-hidden="true">
-          <span></span><span></span><span></span><span></span><span></span><span></span>
+        <div class="turi-hero-art" aria-hidden="true">
+          <img src="assets/turistinha/hero-universe.jpg" alt="" />
         </div>
         <div class="container turi-hero-grid">
           <div class="turi-hero-copy">
             <span class="turi-eyebrow">${c.eyebrow}</span>
-            <h1 class="turi-title">${c.title}</h1>
+            <h1 class="turi-title-logo">
+              <img src="assets/turistinha/logo-turistinha-transparent.png" alt="${c.title}" class="turi-hero-logo-img" />
+              <span class="sr-only">${c.title}</span>
+            </h1>
             <p class="turi-lead">${c.lead}</p>
             <div class="turi-cta-row">
               <a href="#turi-episodes" class="turi-btn-primary" id="turi-jump-eps">${c.cta_watch}</a>
@@ -947,78 +1342,10 @@ function initTuristinha() {
               <div><strong>${c.stat3[0]}</strong><span>${c.stat3[1]}</span></div>
             </div>
           </div>
-          <div class="turi-hero-visual">
-            <div class="turi-logo-badge">
-              <img src="assets/turistinha/logo-turistinha.jpg" alt="Turistinha Espacial Logo" />
+          <div class="turi-hero-visual turi-hero-showcase">
+            <div class="turi-hero-mobile-scene">
+              <img src="assets/turistinha/hero-universe.jpg" alt="Turistinha Espacial em sua nave de bolhas pelo universo" />
             </div>
-            <div class="turi-portrait-card">
-              <img src="assets/turistinha/turistinha-portrait.jpg" alt="Turistinha Espacial — Personagem 3D" />
-            </div>
-            <div class="turi-ship-card">
-              <img src="assets/turistinha/nave-hero.jpg" alt="Nave Espacial de Bolhas do Turistinha" />
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="turi-band turi-story-band">
-        <div class="container">
-          <div class="turi-sec-head">
-            <span class="turi-kicker">01 // UNIVERSO &amp; MENSAGEM</span>
-            <h2>${c.story_heading}</h2>
-          </div>
-          <div class="turi-story-grid">
-            ${c.cards.map(card => `
-              <article class="turi-story-card">
-                <div class="turi-card-icon">${card.icon}</div>
-                <span class="turi-card-kicker">${card.kicker}</span>
-                <h3>${card.title}</h3>
-                <p>${card.body}</p>
-              </article>
-            `).join('')}
-          </div>
-        </div>
-      </div>
-
-      <div class="turi-band turi-biomes-band">
-        <div class="container">
-          <div class="turi-sec-head">
-            <span class="turi-kicker">02 // ${c.biomes_kicker}</span>
-            <h2>${c.biomes_heading}</h2>
-            <p class="turi-sec-sub">${c.biomes_sub}</p>
-          </div>
-          <div class="turi-biomes-grid">
-            ${TURISTINHA_DATA.biomes.map(b => `
-              <figure class="turi-biome-card">
-                <div class="turi-biome-img-wrap">
-                  <img src="${b.img}" alt="${b[l][0]}" loading="lazy" />
-                </div>
-                <figcaption>
-                  <strong>${b[l][0]}</strong>
-                  <span>${b[l][1]}</span>
-                </figcaption>
-              </figure>
-            `).join('')}
-          </div>
-        </div>
-      </div>
-
-      <div class="turi-band turi-bible-band">
-        <div class="container">
-          <div class="turi-sec-head turi-sec-head-row">
-            <div>
-              <span class="turi-kicker">03 // ${c.bible_kicker}</span>
-              <h2>${c.bible_heading}</h2>
-              <p class="turi-sec-sub">${c.bible_sub}</p>
-            </div>
-            <div class="turi-bible-tabs">
-              <button type="button" class="turi-tab-btn ${activeBible === 'model' ? 'active' : ''}" data-bible="model">${c.bible_tab1}</button>
-              <button type="button" class="turi-tab-btn ${activeBible === 'bible' ? 'active' : ''}" data-bible="bible">${c.bible_tab2}</button>
-            </div>
-          </div>
-          <div class="turi-bible-frame" id="turi-bible-zoom" role="button" tabindex="0" aria-label="${c.bible_zoom}">
-            <img src="${bibleSrc}" alt="${c.bible_heading}" loading="lazy" />
-            <span class="turi-zoom-hint">${c.bible_zoom}</span>
           </div>
         </div>
       </div>
@@ -1026,7 +1353,7 @@ function initTuristinha() {
       <div class="turi-band turi-episodes-band" id="turi-episodes">
         <div class="container">
           <div class="turi-sec-head">
-            <span class="turi-kicker">04 // ${c.horiz_kicker}</span>
+            <span class="turi-kicker">01 // ${c.horiz_kicker}</span>
             <h2>${c.horiz_heading}</h2>
             <p class="turi-sec-sub">${c.horiz_sub}</p>
           </div>
@@ -1076,7 +1403,7 @@ function initTuristinha() {
       <div class="turi-band turi-shorts-band">
         <div class="container">
           <div class="turi-sec-head">
-            <span class="turi-kicker">05 // ${c.shorts_kicker}</span>
+            <span class="turi-kicker">02 // ${c.shorts_kicker}</span>
             <h2>${c.shorts_heading}</h2>
             <p class="turi-sec-sub">${c.shorts_sub}</p>
           </div>
@@ -1104,6 +1431,68 @@ function initTuristinha() {
                 </div>
               `;
             }).join('')}
+          </div>
+        </div>
+      </div>
+
+      <div class="turi-band turi-story-band">
+        <div class="container">
+          <div class="turi-sec-head">
+            <span class="turi-kicker">03 // UNIVERSO &amp; MENSAGEM</span>
+            <h2>${c.story_heading}</h2>
+          </div>
+          <div class="turi-story-grid">
+            ${c.cards.map(card => `
+              <article class="turi-story-card">
+                <div class="turi-card-icon">${card.icon}</div>
+                <span class="turi-card-kicker">${card.kicker}</span>
+                <h3>${card.title}</h3>
+                <p>${card.body}</p>
+              </article>
+            `).join('')}
+          </div>
+        </div>
+      </div>
+
+      <div class="turi-band turi-biomes-band">
+        <div class="container">
+          <div class="turi-sec-head">
+            <span class="turi-kicker">04 // ${c.biomes_kicker}</span>
+            <h2>${c.biomes_heading}</h2>
+            <p class="turi-sec-sub">${c.biomes_sub}</p>
+          </div>
+          <div class="turi-biomes-grid">
+            ${TURISTINHA_DATA.biomes.map(b => `
+              <figure class="turi-biome-card">
+                <div class="turi-biome-img-wrap">
+                  <img src="${b.img}" alt="${b[l][0]}" loading="lazy" />
+                </div>
+                <figcaption>
+                  <strong>${b[l][0]}</strong>
+                  <span>${b[l][1]}</span>
+                </figcaption>
+              </figure>
+            `).join('')}
+          </div>
+        </div>
+      </div>
+
+      <div class="turi-band turi-bible-band">
+        <div class="container">
+          <div class="turi-sec-head turi-sec-head-row">
+            <div>
+              <span class="turi-kicker">05 // ${c.bible_kicker}</span>
+              <h2>${c.bible_heading}</h2>
+              <p class="turi-sec-sub">${c.bible_sub}</p>
+            </div>
+            <div class="turi-bible-tabs">
+              <button type="button" class="turi-tab-btn ${activeBible === 'model' ? 'active' : ''}" data-bible="model">${c.bible_tab1}</button>
+              <button type="button" class="turi-tab-btn ${activeBible === 'bible' ? 'active' : ''}" data-bible="bible">${c.bible_tab2}</button>
+            </div>
+          </div>
+          <div class="turi-bible-frame" id="turi-bible-zoom" role="button" tabindex="0" aria-label="${c.bible_zoom}">
+            <img src="${bibleSrc}" alt="${c.bible_heading}" loading="lazy" />
+            <span class="turi-zoom-hint">${c.bible_zoom}</span>
           </div>
         </div>
       </div>
