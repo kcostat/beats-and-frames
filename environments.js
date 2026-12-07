@@ -1212,7 +1212,7 @@ const ENV_TIMELINES = {
     const heading = l === 'en' ? 'INTERACTIVE TIMELINE' : l === 'es' ? 'LÍNEA DE TIEMPO INTERACTIVA' : 'LINHA DO TEMPO INTERATIVA';
 
     const wrap = document.createElement('div');
-    wrap.className = 'env-timeline';
+    wrap.className = 'env-timeline env-timeline-standalone';
     wrap.innerHTML = `
       <div class="tl-label">${heading}</div>
       <div class="tl-track">
@@ -1223,8 +1223,8 @@ const ENV_TIMELINES = {
         <p>${list[0][l][1]}</p>
       </div>
     `;
-    box.querySelector('.env-timeline')?.remove();
-    box.appendChild(wrap);
+    container.querySelector('.env-timeline')?.remove();
+    container.insertBefore(wrap, box);
 
     wrap.querySelectorAll('.tl-node').forEach(node => {
       node.onclick = () => {

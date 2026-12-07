@@ -10,9 +10,11 @@ const I18N = {
     nav_about: 'Sobre',
     nav_audio: 'Áudio-Séries',
     nav_contact: 'Contato',
-    vf_left: 'IDEIAS<br>PESSOAS<br>LUGARES<br>HISTÓRIAS<br>&gt;&gt;',
-    vf_right: 'FILMES<br>MÚSICA<br>PESSOAS<br>IDEIAS<br>EM<br>MOVIMENTO',
-    vf_bottom_right: 'CAPTURAR<br>CRIAR<br>CONECTAR<br>TRANSFORMAR<br>&gt;&gt;',
+    hero_pod_badge: 'NO AR AGORA • PODCAST ORIGINAL',
+    hero_pod_free: 'SÉRIE INÉDITA E DE GRAÇA',
+    hero_pod_title: 'OUÇA A PRIMEIRA TEMPORADA DE VOLTAGEM',
+    hero_pod_sub: 'A história dos sintetizadores em 9 episódios — pesquisa, roteiro, trilha e locução por Kiko Costato.',
+    hero_pod_cta: '▶ OUÇA AGORA',
     hero_tagline: 'MÚSICA, IMAGEM E HISTÓRIAS EM MOVIMENTO.',
     hero_sub: 'DIREÇÃO / CONTEÚDO CUSTOMIZADO / DOCUMENTÁRIO / PUBLICIDADE / SÉRIES',
     cat_pub: 'PUBLICIDADE',
@@ -43,13 +45,16 @@ const I18N = {
     about_copy2: 'Sua trajetória combina apuração jornalística, olhar humano e linguagem cinematográfica para contar histórias que conectam.',
     about_cta: 'CONHEÇA A TRAJETÓRIA →',
     audio_heading: 'ÁUDIO-SÉRIES',
-    audio_sub: 'VOLTAGEM: A HISTÓRIA DOS SINTETIZADORES — EM BREVE NO AR.',
+    audio_sub: 'ESTREIA VOLTAGEM — OUÇA AGORA • SÉRIE INÉDITA E DE GRAÇA.',
     audio_desc: 'Pesquisa histórica, roteiro, trilha e locução por Kiko Costato.',
-    audio_soon_badge: 'EM BREVE NO AR',
-    audio_soon_title: 'A série sobre os sintetizadores estreia em breve.',
-    audio_soon_desc: 'Estamos finalizando os episódios de Voltagem — uma jornada sonora pela história dos sintetizadores, do Theremin e Moog aos clássicos digitais e pioneiros brasileiros. Enquanto a série não vai ao ar, toque no Synth Studio Console abaixo, grave sua performance e baixe seu arquivo MIDI (.mid).',
+    audio_soon_badge: 'NO AR AGORA • GRÁTIS',
+    audio_soon_title: 'Estreia Voltagem — Ouça agora a série inédita e de graça.',
+    audio_soon_desc: 'Voltagem já está no ar — uma jornada sonora inédita e gratuita pela história dos sintetizadores, do Theremin e Moog aos clássicos digitais e pioneiros brasileiros. Explore os dossiês completos abaixo e toque no Synth Studio Console para gravar sua performance em MIDI (.mid).',
     mode_rss: 'Player HTML5 Direto / Feed RSS Aberto',
-    mode_embed: 'Embed Mixcloud / YouTube (Royalties Licenciados)',
+    mode_embed: 'Mixcloud • Áudio Completo Gratuito (Royalties Licenciados)',
+    ep_play_audio: '▶ Ouvir episódio aqui',
+    ep_open_mixcloud: 'Mixcloud ↗',
+    series_open_mixcloud: '▶ Ouvir os 9 episódios no Mixcloud ↗',
     dossier_open: 'Abrir dossiê, fotos & vídeos ↗',
     dossier_tab_script: 'Roteiro & Blocos',
     dossier_tab_photos: 'Acervo Fotográfico',
@@ -67,6 +72,14 @@ const I18N = {
     dossier_badge_archive: 'Archive.org',
     dossier_badge_commons: 'Domínio Público / CC',
     dossier_open_source: 'Ver fonte original ↗',
+    fb_eyebrow: 'COMUNIDADE VOLTAGEM',
+    fb_title: 'COMENTÁRIOS & SUGESTÕES',
+    fb_desc: 'Ouvindo a temporada? Mande sua impressão sobre os episódios, indique sintetizadores, artistas ou temas para a próxima temporada.',
+    fb_ep_all: 'Geral / Toda a Temporada',
+    fb_name: 'Seu nome',
+    fb_email: 'Seu e-mail (opcional)',
+    fb_msg: 'Escreva seu comentário, lembrança musical ou sugestão de pauta...',
+    fb_btn: 'Enviar comentário &gt;&gt;',
     contact_heading: 'VAMOS<br><span class="pink">CONVERSAR?</span>',
     contact_desc: 'Novos projetos, parcerias, ideias. Fale com a gente. Conteúdo customizado, direção de filmes, séries documentais e áudio-séries originais.',
     form_subject: 'Novo contato via Beats and Frames Lab',
@@ -88,9 +101,11 @@ const I18N = {
     nav_about: 'About',
     nav_audio: 'Audio-Series',
     nav_contact: 'Contact',
-    vf_left: 'IDEAS<br>PEOPLE<br>PLACES<br>STORIES<br>&gt;&gt;',
-    vf_right: 'FILMS<br>MUSIC<br>PEOPLE<br>IDEAS<br>IN<br>MOTION',
-    vf_bottom_right: 'CAPTURE<br>CREATE<br>CONNECT<br>TRANSFORM<br>&gt;&gt;',
+    hero_pod_badge: 'ON AIR NOW • ORIGINAL PODCAST',
+    hero_pod_free: 'BRAND-NEW FREE SERIES',
+    hero_pod_title: 'LISTEN TO SEASON 1 OF VOLTAGEM',
+    hero_pod_sub: 'The history of synthesizers in 9 episodes — research, script, score and narration by Kiko Costato.',
+    hero_pod_cta: '▶ LISTEN NOW',
     hero_tagline: 'MUSIC, IMAGE AND STORIES IN MOTION.',
     hero_sub: 'DIRECTING / BRANDED CONTENT / DOCUMENTARY / ADVERTISING / SERIES',
     cat_pub: 'ADVERTISING',
@@ -121,13 +136,16 @@ const I18N = {
     about_copy2: 'His path blends journalistic depth, human perspective and cinematic language to tell stories that connect.',
     about_cta: 'EXPLORE THE WORK →',
     audio_heading: 'AUDIO-SERIES',
-    audio_sub: 'VOLTAGEM: THE HISTORY OF SYNTHESIZERS — COMING SOON.',
+    audio_sub: 'VOLTAGEM PREMIERE — LISTEN NOW • BRAND-NEW FREE SERIES.',
     audio_desc: 'Historical research, scriptwriting, score and narration by Kiko Costato.',
-    audio_soon_badge: 'COMING SOON',
-    audio_soon_title: 'The synthesizer documentary series is launching soon.',
-    audio_soon_desc: 'We are putting the finishing touches on Voltagem — a sonic journey through the history of synthesizers, from Theremin and Moog to digital icons and Brazilian pioneers. While the series prepares to go on air, play the Synth Studio Console below, record your performance and export your MIDI (.mid) file.',
+    audio_soon_badge: 'ON AIR NOW • FREE',
+    audio_soon_title: 'Voltagem Premiere — Listen now to the brand-new free series.',
+    audio_soon_desc: 'Voltagem is now on air — a brand-new, free sonic journey through the history of synthesizers, from Theremin and Moog to digital icons and Brazilian pioneers. Explore the full episode dossiers below and play the Synth Studio Console to export your MIDI (.mid) performance.',
     mode_rss: 'Direct HTML5 Player / Open RSS Feed',
-    mode_embed: 'Mixcloud / YouTube Embed (Licensed Royalties)',
+    mode_embed: 'Mixcloud • Free Full Audio (Licensed Royalties)',
+    ep_play_audio: '▶ Play episode here',
+    ep_open_mixcloud: 'Mixcloud ↗',
+    series_open_mixcloud: '▶ Listen to all 9 episodes on Mixcloud ↗',
     dossier_open: 'Open dossier, photos & videos ↗',
     dossier_tab_script: 'Script & Chapters',
     dossier_tab_photos: 'Photo Archive',
@@ -145,6 +163,14 @@ const I18N = {
     dossier_badge_archive: 'Archive.org',
     dossier_badge_commons: 'Public Domain / CC',
     dossier_open_source: 'View original source ↗',
+    fb_eyebrow: 'VOLTAGEM COMMUNITY',
+    fb_title: 'COMMENTS & SUGGESTIONS',
+    fb_desc: 'Listening to the season? Share your thoughts on the episodes or suggest synthesizers, artists and topics for Season 2.',
+    fb_ep_all: 'General / Full Season',
+    fb_name: 'Your name',
+    fb_email: 'Your email (optional)',
+    fb_msg: 'Write your comment, musical memory or episode suggestion...',
+    fb_btn: 'Send comment &gt;&gt;',
     contact_heading: 'LET’S<br><span class="pink">TALK?</span>',
     contact_desc: 'New projects, partnerships, ideas. Reach out to us. Branded content, film directing, documentary series and original audio-series.',
     form_subject: 'New inquiry via Beats and Frames Lab',
@@ -166,9 +192,11 @@ const I18N = {
     nav_about: 'Sobre',
     nav_audio: 'Audio-Series',
     nav_contact: 'Contacto',
-    vf_left: 'IDEAS<br>PERSONAS<br>LUGARES<br>HISTORIAS<br>&gt;&gt;',
-    vf_right: 'CINE<br>MÚSICA<br>PERSONAS<br>IDEAS<br>EN<br>MOVIMIENTO',
-    vf_bottom_right: 'CAPTURAR<br>CREAR<br>CONECTAR<br>TRANSFORMAR<br>&gt;&gt;',
+    hero_pod_badge: 'AL AIRE AHORA • PODCAST ORIGINAL',
+    hero_pod_free: 'SERIE INÉDITA Y GRATIS',
+    hero_pod_title: 'ESCUCHA LA PRIMERA TEMPORADA DE VOLTAGEM',
+    hero_pod_sub: 'La historia de los sintetizadores en 9 episodios — investigación, guion, música y locución por Kiko Costato.',
+    hero_pod_cta: '▶ ESCUCHA AHORA',
     hero_tagline: 'MÚSICA, IMAGEN E HISTORIAS EN MOVIMIENTO.',
     hero_sub: 'DIRECCIÓN / CONTENIDO DE MARCA / DOCUMENTAL / PUBLICIDAD / SERIES',
     cat_pub: 'PUBLICIDAD',
@@ -199,13 +227,16 @@ const I18N = {
     about_copy2: 'Su trayectoria combina rigor periodístico, mirada humana y lenguaje cinematográfico para contar historias que conectan.',
     about_cta: 'CONOCE LA TRAYECTORIA →',
     audio_heading: 'AUDIO-SERIES',
-    audio_sub: 'VOLTAGEM: LA HISTORIA DE LOS SINTETIZADORES — PRÓXIMAMENTE AL AIRE.',
+    audio_sub: 'ESTRENO VOLTAGEM — ESCUCHA AHORA • SERIE INÉDITA Y GRATIS.',
     audio_desc: 'Investigación histórica, guion, música original y locución por Kiko Costato.',
-    audio_soon_badge: 'PRÓXIMAMENTE AL AIRE',
-    audio_soon_title: 'La serie sobre los sintetizadores se estrena muy pronto.',
-    audio_soon_desc: 'Estamos finalizando Voltagem — un viaje sonoro por la historia de los sintetizadores, del Theremin y Moog a los clásicos digitales y pioneros brasileños. Mientras se estrena, toca en el Synth Studio Console abajo, graba tu interpretación y descarga tu archivo MIDI (.mid).',
+    audio_soon_badge: 'AL AIRE AHORA • GRATIS',
+    audio_soon_title: 'Estreno Voltagem — Escucha ahora la serie inédita y gratis.',
+    audio_soon_desc: 'Voltagem ya está al aire — un viaje sonoro inédito y gratuito por la historia de los sintetizadores, del Theremin y Moog a los clásicos digitales y pioneros brasileños. Explora los dossiers completos abajo y toca en el Synth Studio Console para grabar tu interpretación en MIDI (.mid).',
     mode_rss: 'Reproductor HTML5 Directo / Feed RSS Abierto',
-    mode_embed: 'Embed Mixcloud / YouTube (Derechos Licenciados)',
+    mode_embed: 'Mixcloud • Audio Completo Gratis (Derechos Licenciados)',
+    ep_play_audio: '▶ Escuchar episodio aquí',
+    ep_open_mixcloud: 'Mixcloud ↗',
+    series_open_mixcloud: '▶ Escuchar los 9 episodios en Mixcloud ↗',
     dossier_open: 'Abrir dossier, fotos y videos ↗',
     dossier_tab_script: 'Guion & Bloques',
     dossier_tab_photos: 'Archivo Fotográfico',
@@ -223,6 +254,14 @@ const I18N = {
     dossier_badge_archive: 'Archive.org',
     dossier_badge_commons: 'Dominio Público / CC',
     dossier_open_source: 'Ver fuente original ↗',
+    fb_eyebrow: 'COMUNIDAD VOLTAGEM',
+    fb_title: 'COMENTARIOS Y SUGERENCIAS',
+    fb_desc: '¿Escuchando la temporada? Envía tus impresiones sobre los episodios o sugiere sintetizadores, artistas y temas para la próxima temporada.',
+    fb_ep_all: 'General / Toda la Temporada',
+    fb_name: 'Tu nombre',
+    fb_email: 'Tu correo (opcional)',
+    fb_msg: 'Escribe tu comentario, recuerdo musical o sugerencia de tema...',
+    fb_btn: 'Enviar comentario &gt;&gt;',
     contact_heading: '¿VAMOS A<br><span class="pink">CONVERSAR?</span>',
     contact_desc: 'Nuevos proyectos, alianzas, ideas. Escríbenos. Contenido de marca, dirección de cine, series documentales y audio-series originales.',
     form_subject: 'Nuevo contacto vía Beats and Frames Lab',
@@ -620,7 +659,7 @@ function initWork() {
 const VISIBLE_SERIES_IDS = ['voltagem_t1'];
 
 async function initCatalog() {
-  const res = await fetch('data/catalogo.json?v=14');
+  const res = await fetch('data/catalogo.json?v=15');
   const fullCatalog = await res.json();
   const catalog = fullCatalog.filter(s => VISIBLE_SERIES_IDS.includes(s.id));
   const tabsEl = document.getElementById('series-tabs');
@@ -855,6 +894,13 @@ async function initCatalog() {
       }
     }
 
+    const mixcloudDossierHtml = ep.mixcloud_embed ? `
+      <div class="dossier-player">
+        <iframe width="100%" height="60" src="${escHtml(ep.mixcloud_embed)}" frameborder="0" allow="encrypted-media; fullscreen; autoplay; idle-detection; speaker-selection; web-share;" title="${escHtml(epTitle)} — Mixcloud"></iframe>
+        ${ep.mixcloud_url ? `<a class="dossier-mixcloud-link" href="${escHtml(ep.mixcloud_url)}" target="_blank" rel="noopener">${t.ep_open_mixcloud}</a>` : ''}
+      </div>
+    ` : '';
+
     modal.innerHTML = `
       <div class="dossier-header">
         <div>
@@ -862,6 +908,7 @@ async function initCatalog() {
           <h3>${escHtml(epTitle)}</h3>
           <p class="dossier-synopsis">${escHtml(epSynopsis)}</p>
           ${synths.length ? `<div class="ep-tags">${synths.map(x => `<span class="ep-tag">${escHtml(x)}</span>`).join('')}</div>` : ''}
+          ${mixcloudDossierHtml}
         </div>
         <button type="button" class="dossier-close" id="dossier-close-btn" aria-label="Fechar">×</button>
       </div>
@@ -949,6 +996,29 @@ async function initCatalog() {
               <span>• ${videos.length} ${t.dossier_videos_word}</span>
               <span>• ${refs.length} ${t.dossier_docs_word}</span>
             </div>
+            ${ep.mixcloud_embed ? `
+              <div class="k7-cassette">
+                <div class="k7-screw tl"></div><div class="k7-screw tr"></div>
+                <div class="k7-screw bl"></div><div class="k7-screw br"></div>
+                <div class="k7-label">
+                  <div class="k7-label-top">
+                    <span class="k7-side">SIDE A</span>
+                    <span class="k7-brand">VOLTAGEM • C-60 HI-BIAS</span>
+                    <span class="k7-code">${escHtml(ep.code)}</span>
+                  </div>
+                  <div class="k7-handwritten">${escHtml(epTitle.replace(/^Episódio\s+\d+\s*[—-]\s*/i, '').replace(/^Episode\s+\d+\s*[—-]\s*/i, '').replace(/^Episodio\s+\d+\s*[—-]\s*/i, ''))}</div>
+                  <div class="k7-window">
+                    <span class="k7-spool"><i class="k7-hub"></i></span>
+                    <span class="k7-tape-bar"><i></i></span>
+                    <span class="k7-spool"><i class="k7-hub"></i></span>
+                  </div>
+                </div>
+                <div class="k7-deck-slot">
+                  <iframe width="100%" height="60" loading="lazy" src="${escHtml(ep.mixcloud_embed)}" frameborder="0" allow="encrypted-media; fullscreen; autoplay; idle-detection; speaker-selection; web-share;" title="${escHtml(epTitle)} — Mixcloud"></iframe>
+                </div>
+              </div>
+              ${ep.mixcloud_url ? `<div class="ep-audio-actions"><a class="ep-mixcloud-link full" href="${escHtml(ep.mixcloud_url)}" target="_blank" rel="noopener">▶ ${t.ep_open_mixcloud}</a></div>` : ''}
+            ` : ''}
             <button type="button" class="ep-dossier-btn" data-open-dossier="${epIdx}" data-open-tab="script">${t.dossier_open}</button>
             <div class="ep-footer">${modeLabel}</div>
           </div>
@@ -957,14 +1027,24 @@ async function initCatalog() {
     }).join('');
 
     detailEl.innerHTML = `
-      <div class="series-banner">
-        <div class="series-banner-head">
+      <div class="series-banner voltagem-hero-banner">
+        <div class="voltagem-banner-top">
           <span class="badge">${st.badge} • ${s.lang}</span>
-          <span class="soon-pill"><i></i> ${t.audio_soon_badge}</span>
+          <span class="on-air-sign" aria-label="On Air"><i></i> ON AIR</span>
         </div>
-        <h3>${st.title}</h3>
-        <div class="series-banner-sub">${st.subtitle}</div>
-        <p>${st.description}</p>
+        <div class="voltagem-banner-body">
+          <div class="voltagem-logo-lockup">
+            <span class="voltagem-logo-word">VOLTAGEM</span>
+            <span class="voltagem-logo-bar"></span>
+          </div>
+          <h3>${st.title}</h3>
+          <div class="series-banner-sub">${st.subtitle}</div>
+          <p>${st.description}</p>
+          <div class="voltagem-banner-actions">
+            ${s.mixcloud_profile ? `<a class="series-mixcloud-cta" href="${escHtml(s.mixcloud_profile)}" target="_blank" rel="noopener">${t.series_open_mixcloud}</a>` : ''}
+            <span class="soon-pill"><i></i> ${t.audio_soon_badge}</span>
+          </div>
+        </div>
       </div>
       <div class="ep-grid">${epsHtml}</div>
     `;
