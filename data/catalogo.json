@@ -239,7 +239,9 @@
             "type": "Livro • Archive.org",
             "note": "Obra de referência de Trevor Pinch e Frank Trocco sobre Robert Moog e Don Buchla."
           }
-        ]
+        ],
+        "mixcloud_url": "https://www.mixcloud.com/voltagem/voltagem-t1-epis%C3%B3dio-1-antes-do-sintetizador-19201967/",
+        "mixcloud_embed": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fvoltagem%2Fvoltagem-t1-epis%C3%B3dio-1-antes-do-sintetizador-19201967%2F"
       },
       {
         "code": "EP02",
@@ -432,7 +434,9 @@
             "type": "Acervo • Archive.org",
             "note": "Entrevista histórica aprofundada sobre Switched-On Bach e Laranja Mecânica."
           }
-        ]
+        ],
+        "mixcloud_url": "https://www.mixcloud.com/voltagem/voltagem-t1-epis%C3%B3dio-2-o-moog-chega-%C3%A0s-paradas-19681973/",
+        "mixcloud_embed": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fvoltagem%2Fvoltagem-t1-epis%C3%B3dio-2-o-moog-chega-%C3%A0s-paradas-19681973%2F"
       },
       {
         "code": "EP03",
@@ -638,7 +642,9 @@
             "type": "Vídeo • Archive.org",
             "note": "Especial documental sobre o legado do Kling Klang Studio."
           }
-        ]
+        ],
+        "mixcloud_url": "https://www.mixcloud.com/voltagem/voltagem-t1-epis%C3%B3dio-3-alemanha-e-o-som-das-m%C3%A1quinas-19741978/",
+        "mixcloud_embed": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fvoltagem%2Fvoltagem-t1-epis%C3%B3dio-3-alemanha-e-o-som-das-m%C3%A1quinas-19741978%2F"
       },
       {
         "code": "EP04",
@@ -854,7 +860,9 @@
             "type": "Revista • Archive.org",
             "note": "Acervo de época retratando Gary Numan e o nascimento da cultura synth-pop."
           }
-        ]
+        ],
+        "mixcloud_url": "https://www.mixcloud.com/voltagem/voltagem-t1-epis%C3%B3dio-4-polifonia-e-synth-pop-19781984/",
+        "mixcloud_embed": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fvoltagem%2Fvoltagem-t1-epis%C3%B3dio-4-polifonia-e-synth-pop-19781984%2F"
       },
       {
         "code": "EP05",
@@ -1062,7 +1070,9 @@
             "type": "Manual • Archive.org",
             "note": "Documentação de programação de operadores e algoritmos FM do DX7."
           }
-        ]
+        ],
+        "mixcloud_url": "https://www.mixcloud.com/voltagem/voltagem-t1-epis%C3%B3dio-5-a-revolu%C3%A7%C3%A3o-digital-19791992/",
+        "mixcloud_embed": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fvoltagem%2Fvoltagem-t1-epis%C3%B3dio-5-a-revolu%C3%A7%C3%A3o-digital-19791992%2F"
       },
       {
         "code": "EP06",
@@ -1281,7 +1291,9 @@
             "type": "Livro • Archive.org",
             "note": "Clássico livro de programação rítmica de 1987 usado por produtores da era TR-808/909."
           }
-        ]
+        ],
+        "mixcloud_url": "https://www.mixcloud.com/voltagem/voltagem-t1-epis%C3%B3dio-6-caixas-de-ritmo-house-e-techno-19801989/",
+        "mixcloud_embed": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fvoltagem%2Fvoltagem-t1-epis%C3%B3dio-6-caixas-de-ritmo-house-e-techno-19801989%2F"
       },
       {
         "code": "EP07",
@@ -1551,7 +1563,9 @@
             "type": "Manual • Archive.org",
             "note": "Manual oficial do polifônico analógico que definiu o pop brasileiro de 1984–85."
           }
-        ]
+        ],
+        "mixcloud_url": "https://www.mixcloud.com/voltagem/voltagem-t1-epis%C3%B3dio-7-brasil-sintetizado-19751985/",
+        "mixcloud_embed": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fvoltagem%2Fvoltagem-t1-epis%C3%B3dio-7-brasil-sintetizado-19751985%2F"
       },
       {
         "code": "EP08",
@@ -1744,7 +1758,9 @@
             "type": "Livro • Archive.org",
             "note": "Panorama editorial da música eletrônica na virada para o século XXI."
           }
-        ]
+        ],
+        "mixcloud_url": "https://www.mixcloud.com/voltagem/voltagem-t1-epis%C3%B3dio-8-dos-anos-90-at%C3%A9-hoje-19952019/",
+        "mixcloud_embed": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fvoltagem%2Fvoltagem-t1-epis%C3%B3dio-8-dos-anos-90-at%C3%A9-hoje-19952019%2F"
       },
       {
         "code": "EP09_EXTRA_Brasil",
@@ -2072,9 +2088,12 @@
             "type": "Manual Técnico • Archive.org",
             "note": "Documentação do polifônico favorito de Guilherme Arantes, Lincoln Olivetti e Luiz Schiavon."
           }
-        ]
+        ],
+        "mixcloud_url": "https://www.mixcloud.com/voltagem/voltagem-t1-epis%C3%B3dio-09-extra-a-hist%C3%B3ria-completa-dos-sintetizadores-na-m%C3%BAsica-brasileira/",
+        "mixcloud_embed": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fvoltagem%2Fvoltagem-t1-epis%C3%B3dio-09-extra-a-hist%C3%B3ria-completa-dos-sintetizadores-na-m%C3%BAsica-brasileira%2F"
       }
-    ]
+    ],
+    "mixcloud_profile": "https://www.mixcloud.com/voltagem/"
   },
   {
     "id": "voltagem_t2",
