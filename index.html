@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>BEATS AND FRAMES LAB — Kiko Costato • Diretor, Criador &amp; DJ</title>
   <meta name="description" content="Beats and Frames Lab (beatsandframes.com.br): Música, imagem e histórias em movimento. Direção, conteúdo customizado, documentário, publicidade e séries." />
-  <link rel="stylesheet" href="styles.css?v=16" />
+  <link rel="stylesheet" href="styles.css?v=17" />
 </head>
 <body>
   <div class="inner-topbar">
@@ -29,6 +29,10 @@
         <button type="button" class="lang-btn" data-lang="en">EN</button>
         <span class="lang-sep">/</span>
         <button type="button" class="lang-btn" data-lang="es">ES</button>
+        <span class="lang-sep">/</span>
+        <button type="button" class="lang-btn" data-lang="fr">FR</button>
+        <span class="lang-sep">/</span>
+        <button type="button" class="lang-btn" data-lang="ja">JP</button>
       </div>
       <span class="rec-badge">REC <i></i></span>
     </div>
@@ -56,6 +60,10 @@
           <button type="button" class="lang-btn" data-lang="en">EN</button>
           <span class="lang-sep">/</span>
           <button type="button" class="lang-btn" data-lang="es">ES</button>
+          <span class="lang-sep">/</span>
+          <button type="button" class="lang-btn" data-lang="fr">FR</button>
+          <span class="lang-sep">/</span>
+          <button type="button" class="lang-btn" data-lang="ja">JP</button>
         </div>
         <span class="rec-badge">REC <i></i></span>
       </div>
@@ -69,19 +77,26 @@
               <img src="assets/brand/logo_transparent.png" alt="BEATS AND FRAMES LAB" class="brand-logo-img" />
             </div>
 
-            <a href="#audioseries" data-page-link="audioseries" class="hero-podcast-card">
-              <div class="hero-podcast-meta">
-                <span class="hero-podcast-live"><i></i> <span data-i18n="hero_pod_badge">NO AR AGORA • PODCAST ORIGINAL</span></span>
-                <span class="hero-podcast-free" data-i18n="hero_pod_free">SÉRIE INÉDITA E DE GRAÇA</span>
-              </div>
-              <div class="hero-podcast-main">
-                <div>
-                  <h1 class="hero-podcast-title" data-i18n="hero_pod_title">OUÇA A PRIMEIRA TEMPORADA DE VOLTAGEM</h1>
-                  <p class="hero-podcast-sub" data-i18n="hero_pod_sub">A história dos sintetizadores em 9 episódios — pesquisa, roteiro, trilha e locução por Kiko Costato.</p>
+            <div class="hero-carousel" id="hero-carousel">
+              <a href="#audioseries" id="hero-slide-link" class="hero-podcast-card">
+                <div class="hero-podcast-meta">
+                  <span class="hero-podcast-live"><i></i> <span id="hero-slide-badge">NO AR AGORA • PODCAST ORIGINAL</span></span>
+                  <span class="hero-podcast-free" id="hero-slide-tag">SÉRIE INÉDITA E DE GRAÇA</span>
                 </div>
-                <span class="hero-podcast-cta" data-i18n="hero_pod_cta">▶ OUÇA AGORA</span>
+                <div class="hero-podcast-main">
+                  <div>
+                    <h1 class="hero-podcast-title" id="hero-slide-title">OUÇA A PRIMEIRA TEMPORADA DE VOLTAGEM</h1>
+                    <p class="hero-podcast-sub" id="hero-slide-sub">A história dos sintetizadores em 9 episódios — pesquisa, roteiro, trilha e locução por Kiko Costato.</p>
+                  </div>
+                  <span class="hero-podcast-cta" id="hero-slide-cta">▶ OUÇA AGORA</span>
+                </div>
+              </a>
+              <div class="hero-carousel-controls">
+                <button type="button" class="hero-car-arrow" id="hero-car-prev" aria-label="Slide anterior">‹</button>
+                <div class="hero-car-dots" id="hero-car-dots"></div>
+                <button type="button" class="hero-car-arrow" id="hero-car-next" aria-label="Próximo slide">›</button>
               </div>
-            </a>
+            </div>
 
             <div class="hero-tagline">
               <strong data-i18n="hero_tagline">MÚSICA, IMAGEM E HISTÓRIAS EM MOVIMENTO.</strong>
@@ -90,29 +105,6 @@
           </div>
         </div>
       </div>
-    </div>
-
-    <div class="cat-strip">
-      <a class="cat-tile" data-cat="publicidade" href="#work" data-page-link="work">
-        <img src="https://i.ytimg.com/vi/_sOtOC1IOZw/hqdefault.jpg" alt="Publicidade" data-i18n-alt="cat_pub" />
-        <span data-i18n="cat_pub">PUBLICIDADE</span><span>&gt;&gt;</span>
-      </a>
-      <a class="cat-tile" data-cat="documentario" href="#work" data-page-link="work">
-        <img src="https://i.ytimg.com/vi/7wOhthRJRkI/hqdefault.jpg" alt="Documentário" data-i18n-alt="cat_doc" />
-        <span data-i18n="cat_doc">DOCUMENTÁRIO</span><span>&gt;&gt;</span>
-      </a>
-      <a class="cat-tile" data-cat="musica" href="#work" data-page-link="work">
-        <img src="https://i.ytimg.com/vi/DtLi-rz_s7s/hqdefault.jpg" alt="Música" data-i18n-alt="cat_mus" />
-        <span data-i18n="cat_mus">MÚSICA</span><span>&gt;&gt;</span>
-      </a>
-      <a class="cat-tile" data-cat="conteudo" href="#work" data-page-link="work">
-        <img src="https://i.ytimg.com/vi/MU_pSA7fd24/hqdefault.jpg" alt="Conteúdo Customizado" data-i18n-alt="cat_cont" />
-        <span data-i18n="cat_cont">CONTEÚDO</span><span>&gt;&gt;</span>
-      </a>
-      <a class="cat-tile" data-cat="series" href="#work" data-page-link="work">
-        <img src="https://i.ytimg.com/vi/MU-wvdVBrzg/hqdefault.jpg" alt="Séries" data-i18n-alt="cat_ser" />
-        <span data-i18n="cat_ser">SÉRIES</span><span>&gt;&gt;</span>
-      </a>
     </div>
   </header>
 
@@ -297,7 +289,7 @@
     <a href="#contato" data-page-link="contato" data-i18n-html="footer_cta">TEM UMA HISTÓRIA? VAMOS CONVERSAR. &gt;&gt;</a>
   </footer>
 
-  <script src="environments.js?v=12"></script>
-  <script src="app.js?v=12"></script>
+  <script src="environments.js?v=13"></script>
+  <script src="app.js?v=13"></script>
 </body>
 </html>

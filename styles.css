@@ -441,7 +441,7 @@ a { color: inherit; text-decoration: none; }
 .series-banner .badge { display: inline-block; background: var(--ink); color: #fff; padding: 3px 10px; font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; font-weight: 700; margin-bottom: 8px; }
 .series-banner h3 { margin: 0 0 4px; font-size: 1.5rem; font-family: 'Oswald', sans-serif; }
 .series-banner p { margin: 6px 0 0; color: var(--ink-muted); font-size: 0.92rem; }
-.ep-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(350px, 1fr)); gap: 24px; }
+.ep-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px; }
 .ep-card { background: #fff; border: 1px solid var(--border-light); display: flex; flex-direction: column; }
 .ep-cover { width: 100%; height: 170px; object-fit: cover; }
 .ep-body { padding: 16px; flex: 1; display: flex; flex-direction: column; }
@@ -3213,6 +3213,135 @@ body.is-inner .inner-topbar { display: flex; }
   border: 1px solid rgba(255, 255, 255, 0.14);
   border-left: 4px solid var(--theme-accent, var(--pink));
 }
+
+@media (max-width: 768px) {
+  .audio-section .container {
+    padding: 0 14px;
+  }
+  .audio-section .series-banner.voltagem-hero-banner {
+    min-height: 300px;
+    padding: 20px 18px 22px;
+    background-position: 62% 18%;
+  }
+  .ep-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    scroll-snap-type: y proximity;
+  }
+  .ep-card {
+    width: 100%;
+    scroll-snap-align: start;
+    scroll-margin-top: 76px;
+  }
+  .ep-cover {
+    height: 210px;
+  }
+  .ep-body {
+    padding: 18px 16px;
+  }
+  .ep-title {
+    font-size: 1.2rem;
+  }
+  .k7-cassette {
+    padding: 12px 10px 10px;
+  }
+  .k7-handwritten {
+    font-size: 1rem;
+  }
+  .voltagem-feedback-box {
+    padding: 22px 16px;
+  }
+}
+
+.k7-cassette.k7-cassette-dossier {
+  max-width: 560px;
+  margin-top: 16px;
+}
+
+/* Home Hero Carousel Controls */
+.hero-carousel {
+  width: 100%;
+}
+.hero-carousel-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 12px;
+}
+.hero-car-arrow {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  background: rgba(10, 12, 16, 0.65);
+  color: #fff;
+  font-size: 1.1rem;
+  line-height: 1;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+.hero-car-arrow:hover {
+  background: var(--pink);
+  border-color: var(--pink);
+}
+.hero-car-dots {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.hero-car-dot {
+  width: 24px;
+  height: 4px;
+  border: 0;
+  padding: 0;
+  background: rgba(255, 255, 255, 0.3);
+  cursor: pointer;
+  transition: background 0.2s ease, width 0.2s ease;
+}
+.hero-car-dot.active {
+  width: 42px;
+  background: var(--pink);
+  box-shadow: 0 0 10px rgba(230, 30, 107, 0.75);
+}
+
+/* Circular Play Button Overlay on K7 Cassette Window */
+.k7-window {
+  position: relative;
+}
+.k7-play-overlay {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 4;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 2px solid #fff;
+  background: var(--pink);
+  color: #fff;
+  font-size: 0.82rem;
+  line-height: 1;
+  padding-left: 3px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(230, 30, 107, 0.65), 0 0 0 3px rgba(0, 0, 0, 0.5);
+  transition: transform 0.15s ease, background 0.15s ease, box-shadow 0.15s ease;
+}
+.k7-play-overlay:hover {
+  transform: translate(-50%, -50%) scale(1.12);
+  background: var(--pink-hover);
+  box-shadow: 0 6px 20px rgba(230, 30, 107, 0.9), 0 0 0 3px rgba(0, 0, 0, 0.65);
+}
+
+
+
 
 
 

@@ -1208,8 +1208,13 @@ const ENV_TIMELINES = {
     const box = container.querySelector('.env-console');
     if (!list || !box) return;
 
-    const l = lang === 'en' || lang === 'es' ? lang : 'pt';
-    const heading = l === 'en' ? 'INTERACTIVE TIMELINE' : l === 'es' ? 'LÍNEA DE TIEMPO INTERACTIVA' : 'LINHA DO TEMPO INTERATIVA';
+    const l = lang === 'en' || lang === 'es' ? lang : (lang === 'fr' || lang === 'ja' ? 'en' : 'pt');
+    const heading =
+      lang === 'en' ? 'INTERACTIVE TIMELINE' :
+      lang === 'es' ? 'LÍNEA DE TIEMPO INTERACTIVA' :
+      lang === 'fr' ? 'CHRONOLOGIE INTERACTIVE' :
+      lang === 'ja' ? 'インタラクティブ年表' :
+      'LINHA DO TEMPO INTERATIVA';
 
     const wrap = document.createElement('div');
     wrap.className = 'env-timeline env-timeline-standalone';

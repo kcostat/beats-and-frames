@@ -271,6 +271,188 @@ const I18N = {
     form_btn: 'Enviar mensaje &gt;&gt;',
     footer_loc: 'SÃO PAULO / BRASIL / MUNDO',
     footer_cta: '¿TIENES UNA HISTORIA? HABLEMOS. &gt;&gt;'
+  },
+  fr: {
+    html_lang: 'fr',
+    meta_title: 'BEATS AND FRAMES LAB — Kiko Costato • Réalisateur, Créateur & DJ',
+    meta_desc: 'Beats and Frames Lab (beatsandframes.com.br) : Musique, image et histoires en mouvement. Réalisation, brand content, documentaire, publicité et séries.',
+    nav_work: 'Work',
+    nav_vertical: 'Vertical 9:16',
+    nav_turistinha: 'Turistinha',
+    nav_prod: 'Production',
+    nav_about: 'À propos',
+    nav_audio: 'Audio-Séries',
+    nav_contact: 'Contact',
+    hero_pod_badge: 'À L’ANTENNE • PODCAST ORIGINAL',
+    hero_pod_free: 'SÉRIE INÉDITE ET GRATUITE',
+    hero_pod_title: 'ÉCOUTEZ LA SAISON 1 DE VOLTAGEM',
+    hero_pod_sub: 'L’histoire des synthétiseurs en 9 épisodes — recherche, scénario, musique et narration par Kiko Costato.',
+    hero_pod_cta: '▶ ÉCOUTER MAINTENANT',
+    hero_tagline: 'MUSIQUE, IMAGE ET HISTOIRES EN MOUVEMENT.',
+    hero_sub: 'RÉALISATION / BRAND CONTENT / DOCUMENTAIRE / PUBLICITÉ / SÉRIES',
+    cat_pub: 'PUBLICITÉ',
+    cat_doc: 'DOCUMENTAIRE',
+    cat_mus: 'MUSIQUE',
+    cat_cont: 'CONTENU',
+    cat_ser: 'SÉRIES',
+    work_heading: 'WORK',
+    work_sub: 'DES PROJETS QUI METTENT LES IDÉES EN MOUVEMENT.',
+    work_desc: 'De la publicité au documentaire. De la musique au contenu de marque. Histoires vraies et fiction. Toujours avec du sens.',
+    play_film: 'VOIR LE FILM &gt;&gt;',
+    prev_label: 'Précédent',
+    next_label: 'Suivant',
+    vert_heading: 'VERTICAL 9:16',
+    vert_sub: 'NARRATION NATIVE POUR ÉCRAN MOBILE.',
+    vert_desc: 'Formats verticaux pensés pour TikTok, Reels et Shorts avec un rythme et une réalisation propres.',
+    vert_cap1: '@baratapiseira • Vidéo 01',
+    vert_cap2: '@baratapiseira • Vidéo 02',
+    vert_open: 'Ouvrir sur TikTok ↗',
+    split_beats: 'SON<br>CULTURE<br>PISTES<br>GENS<br>&gt;&gt;',
+    split_frames: 'IMAGE<br>CINÉMA<br>HISTOIRES<br>RÉALITÉ<br>&gt;&gt;',
+    split_end: 'DES HISTOIRES<br>EN MOUVEMENT<br>TOUJOURS.',
+    prod_title: 'PRODUIRE<br>C’EST CRÉER<br><span class="pink">ENSEMBLE.</span>',
+    prod_copy: 'Beats and Frames Lab est une maison de production audiovisuelle indépendante. Nous unissons direction artistique, production et savoir-faire technique pour créer films, séries et projets spéciaux.',
+    prod_meta: 'IDÉES / PERSONNES<br>PROCESSUS / RÉSULTATS<br>&gt;&gt;',
+    about_role: 'RÉALISATEUR / JOURNALISTE / DOCUMENTARISTE',
+    about_copy1: 'Kiko Costato travaille dans l’audiovisuel depuis plus de vingt ans, entre télévision, cinéma, publicité et digital.',
+    about_copy2: 'Son parcours mêle rigueur journalistique, regard humain et langage cinématographique pour raconter des histoires qui relient.',
+    about_cta: 'DÉCOUVRIR LE PARCOURS →',
+    audio_heading: 'AUDIO-SÉRIES',
+    audio_sub: 'PREMIÈRE VOLTAGEM — ÉCOUTEZ MAINTENANT • SÉRIE INÉDITE ET GRATUITE.',
+    audio_desc: 'Recherche historique, scénario, bande-son et narration par Kiko Costato.',
+    audio_soon_badge: 'À L’ANTENNE • GRATUIT',
+    audio_soon_title: 'Voltagem Saison 1 — Écoutez gratuitement la série inédite.',
+    audio_soon_desc: 'Voltagem est en ligne — un voyage sonore inédit et gratuit à travers l’histoire des synthétiseurs, du Thérémine et du Moog aux classiques numériques et pionniers brésiliens.',
+    mode_rss: 'Lecteur HTML5 Direct / Flux RSS Ouvert',
+    mode_embed: 'Audio Complet Gratuit • Lecture sur Beats and Frames',
+    ep_play_audio: '▶ Écouter l’épisode ici',
+    ep_open_mixcloud: 'Mixcloud ↗',
+    series_open_mixcloud: '▶ Écouter les 9 épisodes',
+    dossier_open: 'Ouvrir le dossier, photos & vidéos ↗',
+    dossier_tab_script: 'Scénario & Blocs',
+    dossier_tab_photos: 'Archives Photo',
+    dossier_tab_refs: 'YouTube & Archive.org',
+    dossier_tab_tracks: 'Tracklist',
+    dossier_sec_blocks: 'Structure du Scénario',
+    dossier_sec_examples: 'Exemples Sonores de Studio',
+    dossier_sec_videos: 'Vidéos de Référence (YouTube)',
+    dossier_sec_archive: 'Archives Historiques & Manuels (Archive.org)',
+    dossier_tracks_word: 'titres',
+    dossier_photos_word: 'photos',
+    dossier_videos_word: 'vidéos',
+    dossier_docs_word: 'docs Archive.org',
+    dossier_badge_local: 'Recherche S1',
+    dossier_badge_archive: 'Archive.org',
+    dossier_badge_commons: 'Domaine Public / CC',
+    dossier_open_source: 'Voir la source originale ↗',
+    fb_eyebrow: 'COMMUNAUTÉ VOLTAGEM',
+    fb_title: 'COMMENTAIRES & SUGGESTIONS',
+    fb_desc: 'Vous écoutez la saison ? Partagez vos impressions sur les épisodes ou proposez des synthétiseurs, artistes et thèmes pour la saison 2.',
+    fb_ep_all: 'Général / Toute la Saison',
+    fb_name: 'Votre nom',
+    fb_email: 'Votre e-mail (optionnel)',
+    fb_msg: 'Écrivez votre commentaire, souvenir musical ou suggestion...',
+    fb_btn: 'Envoyer le commentaire &gt;&gt;',
+    contact_heading: 'PARLONS<br><span class="pink">ENSEMBLE ?</span>',
+    contact_desc: 'Nouveaux projets, partenariats, idées. Écrivez-nous. Brand content, réalisation, séries documentaires et audio-séries originales.',
+    form_subject: 'Nouveau contact via Beats and Frames Lab',
+    form_name: 'Votre nom',
+    form_email: 'Votre e-mail',
+    form_msg: 'Parlez-nous de votre projet ou envoyez un message...',
+    form_btn: 'Envoyer un message &gt;&gt;',
+    footer_loc: 'SÃO PAULO / BRÉSIL / MONDE',
+    footer_cta: 'VOUS AVEZ UNE HISTOIRE ? PARLONS-EN. &gt;&gt;'
+  },
+  ja: {
+    html_lang: 'ja',
+    meta_title: 'BEATS AND FRAMES LAB — Kiko Costato • ディレクター・クリエイター・DJ',
+    meta_desc: 'Beats and Frames Lab (beatsandframes.com.br): 音楽、映像、そして動き出す物語。監督、ブランデッドコンテンツ、ドキュメンタリー、広告、シリーズ制作。',
+    nav_work: 'Work',
+    nav_vertical: '縦型 9:16',
+    nav_turistinha: 'Turistinha',
+    nav_prod: '制作会社',
+    nav_about: 'プロフィール',
+    nav_audio: 'オーディオシリーズ',
+    nav_contact: 'お問い合わせ',
+    hero_pod_badge: '配信中 • オリジナルポッドキャスト',
+    hero_pod_free: '完全新作・無料配信',
+    hero_pod_title: 'VOLTAGEM シーズン1 を今すぐ聴く',
+    hero_pod_sub: 'シンセサイザーの歴史を辿る全9話 — リサーチ・脚本・音楽・ナレーション：Kiko Costato',
+    hero_pod_cta: '▶ 今すぐ聴く',
+    hero_tagline: '音楽、映像、そして動き出す物語。',
+    hero_sub: '監督 / ブランデッドコンテンツ / ドキュメンタリー / 広告 / シリーズ',
+    cat_pub: '広告',
+    cat_doc: 'ドキュメンタリー',
+    cat_mus: '音楽',
+    cat_cont: 'コンテンツ',
+    cat_ser: 'シリーズ',
+    work_heading: 'WORK',
+    work_sub: 'アイデアを動かすプロジェクト。',
+    work_desc: '広告からドキュメンタリー、音楽からブランデッドコンテンツまで。実話もフィクションも、常に目的を持って。',
+    play_film: '再生する &gt;&gt;',
+    prev_label: '前へ',
+    next_label: '次へ',
+    vert_heading: '縦型 9:16',
+    vert_sub: 'モバイル画面のためのネイティブ演出。',
+    vert_desc: 'TikTok・Reels・Shortsのために独自のリズムと演出で設計された縦型映像。',
+    vert_cap1: '@baratapiseira • 動画 01',
+    vert_cap2: '@baratapiseira • 動画 02',
+    vert_open: 'TikTokで開く ↗',
+    split_beats: '音<br>カルチャー<br>ダンスフロア<br>人々<br>&gt;&gt;',
+    split_frames: '映像<br>シネマ<br>物語<br>リアル<br>&gt;&gt;',
+    split_end: '動き続ける<br>物語を<br>いつも。',
+    prod_title: '制作とは<br>共に創り上げる<br><span class="pink">こと。</span>',
+    prod_copy: 'Beats and Frames Labは独立系映像制作スタジオです。クリエイティブディレクション、制作、技術力を融合し、映画・シリーズ・ブランド映像を生み出します。',
+    prod_meta: 'アイデア / 人々<br>プロセス / 成果<br>&gt;&gt;',
+    about_role: '監督 / ジャーナリスト / ドキュメンタリー作家',
+    about_copy1: 'Kiko Costatoは20年以上にわたり、テレビ、映画、広告、デジタル映像の現場で作品を監督してきました。',
+    about_copy2: 'ジャーナリズムの取材力、人間味あふれる視点、映画的表現を融合させ、心をつなぐ物語を紡ぎます。',
+    about_cta: '作品を見る →',
+    audio_heading: 'オーディオシリーズ',
+    audio_sub: 'VOLTAGEM 配信開始 — 完全新作・無料で今すぐ聴く。',
+    audio_desc: '歴史リサーチ・脚本・音楽・ナレーション：Kiko Costato',
+    audio_soon_badge: '配信中 • 無料',
+    audio_soon_title: 'Voltagem シーズン1 — 無料オリジナルシリーズ配信中。',
+    audio_soon_desc: 'テルミンやMoogからデジタル名機、ブラジルの先駆者たちまで——シンセサイザーの歴史を辿る全9話の音の旅。',
+    mode_rss: 'HTML5プレーヤー / RSSフィード',
+    mode_embed: '無料フル音声 • Beats and Frames内再生',
+    ep_play_audio: '▶ ここで聴く',
+    ep_open_mixcloud: 'Mixcloud ↗',
+    series_open_mixcloud: '▶ 全9話を聴く',
+    dossier_open: '資料・写真・映像を開く ↗',
+    dossier_tab_script: '脚本・チャプター',
+    dossier_tab_photos: '写真アーカイブ',
+    dossier_tab_refs: 'YouTube & Archive.org',
+    dossier_tab_tracks: 'トラックリスト',
+    dossier_sec_blocks: 'エピソード構成',
+    dossier_sec_examples: 'スタジオ音源サンプル',
+    dossier_sec_videos: '参考映像 (YouTube)',
+    dossier_sec_archive: '歴史資料・マニュアル (Archive.org)',
+    dossier_tracks_word: '曲',
+    dossier_photos_word: '写真',
+    dossier_videos_word: '動画',
+    dossier_docs_word: 'Archive資料',
+    dossier_badge_local: 'S1リサーチ',
+    dossier_badge_archive: 'Archive.org',
+    dossier_badge_commons: 'パブリックドメイン / CC',
+    dossier_open_source: '出典を見る ↗',
+    fb_eyebrow: 'VOLTAGEM コミュニティ',
+    fb_title: 'コメント＆リクエスト',
+    fb_desc: '番組の感想や、シーズン2で取り上げてほしいシンセサイザー・アーティスト・テーマをぜひお送りください。',
+    fb_ep_all: '全般 / シーズン全体',
+    fb_name: 'お名前',
+    fb_email: 'メールアドレス（任意）',
+    fb_msg: 'コメントやリクエストをご記入ください...',
+    fb_btn: 'コメントを送信 &gt;&gt;',
+    contact_heading: '一緒に<br><span class="pink">話しませんか？</span>',
+    contact_desc: '新規プロジェクト、パートナーシップ、アイデアのご相談はこちらから。ブランド映像、監督、ドキュメンタリー、オリジナル音声シリーズ。',
+    form_subject: 'Beats and Frames Labからのお問い合わせ',
+    form_name: 'お名前',
+    form_email: 'メールアドレス',
+    form_msg: 'プロジェクトの内容やメッセージをご記入ください...',
+    form_btn: 'メッセージを送信 &gt;&gt;',
+    footer_loc: 'サンパウロ / ブラジル / 世界へ',
+    footer_cta: '伝えたい物語がありますか？話しましょう。 &gt;&gt;'
   }
 };
 
@@ -298,6 +480,22 @@ const FILTERS = {
     { id: 'musica', label: 'MÚSICA' },
     { id: 'conteudo', label: 'CONTENIDO' },
     { id: 'series', label: 'SERIES' }
+  ],
+  fr: [
+    { id: 'all', label: 'TOUS' },
+    { id: 'publicidade', label: 'PUBLICITÉ' },
+    { id: 'documentario', label: 'DOCUMENTAIRE' },
+    { id: 'musica', label: 'MUSIQUE' },
+    { id: 'conteudo', label: 'CONTENU' },
+    { id: 'series', label: 'SÉRIES' }
+  ],
+  ja: [
+    { id: 'all', label: 'すべて' },
+    { id: 'publicidade', label: '広告' },
+    { id: 'documentario', label: 'ドキュメンタリー' },
+    { id: 'musica', label: '音楽' },
+    { id: 'conteudo', label: 'コンテンツ' },
+    { id: 'series', label: 'シリーズ' }
   ]
 };
 
@@ -375,10 +573,12 @@ const WORKS = [
     es: { label: 'CONTENIDO', title: 'MAKING OF MASTERCHEF 2024', client: 'BAND / ENDEMOL SHINE', specs: ['DIRECCIÓN', 'MAKING OF', '2024', 'DETRÁS DE CÁMARAS'] }
   },
   {
-    id: 'lUcKHVAhNgA', cat: 'conteudo',
-    pt: { label: 'CONTEÚDO', title: 'VEMPROCENTRO', client: 'ATLETA / CENTRO SP', specs: ['DIREÇÃO', 'CONTEÚDO', 'CIDADE', 'CULTURA'] },
-    en: { label: 'CONTENT', title: 'VEMPROCENTRO', client: 'ATHLETE / DOWNTOWN SP', specs: ['DIRECTION', 'CONTENT', 'CITY', 'CULTURE'] },
-    es: { label: 'CONTENIDO', title: 'VEMPROCENTRO', client: 'ATLETA / CENTRO SP', specs: ['DIRECCIÓN', 'CONTENIDO', 'CIUDAD', 'CULTURA'] }
+    id: 'lUcKHVAhNgA', cat: 'documentario',
+    pt: { label: 'DOCUMENTÁRIO', title: 'VEMPROCENTRO', client: 'ATLETA / CENTRO SP', specs: ['DIREÇÃO', 'DOCUMENTÁRIO', 'CIDADE', 'CULTURA'] },
+    en: { label: 'DOCUMENTARY', title: 'VEMPROCENTRO', client: 'ATHLETE / DOWNTOWN SP', specs: ['DIRECTION', 'DOCUMENTARY', 'CITY', 'CULTURE'] },
+    es: { label: 'DOCUMENTAL', title: 'VEMPROCENTRO', client: 'ATLETA / CENTRO SP', specs: ['DIRECCIÓN', 'DOCUMENTAL', 'CIUDAD', 'CULTURA'] },
+    fr: { label: 'DOCUMENTAIRE', title: 'VEMPROCENTRO', client: 'ATLETA / CENTRO SP', specs: ['RÉALISATION', 'DOCUMENTAIRE', 'VILLE', 'CULTURE'] },
+    ja: { label: 'ドキュメンタリー', title: 'VEMPROCENTRO', client: 'ATLETA / CENTRO SP', specs: ['監督', 'ドキュメンタリー', '都市', 'カルチャー'] }
   },
   {
     id: 'wm2gcUkSnUg', cat: 'musica',
@@ -410,6 +610,20 @@ const CATALOG_I18N = {
       title: 'Voltagem — La Historia de los Sintetizadores',
       subtitle: 'Del Theremin a los Modulares, Clásicos Digitales & Pioneros Brasileños',
       description: 'Cómo la electricidad se convirtió en sonido: un viaje documental por los instrumentos, inventores y discos que transformaron la música.'
+    },
+    fr: {
+      tab: 'Voltagem — Synthétiseurs',
+      badge: 'Audio-Série Documentaire & Musicale',
+      title: 'Voltagem — L’Histoire des Synthétiseurs',
+      subtitle: 'Du Thérémine aux Modulaires, Classiques Numériques & Pionniers Brésiliens',
+      description: 'Comment l’électricité est devenue musique : un voyage documentaire à travers les instruments, inventeurs et disques qui ont réinventé le son moderne.'
+    },
+    ja: {
+      tab: 'Voltagem — シンセサイザー',
+      badge: '音楽ドキュメンタリー・オーディオシリーズ',
+      title: 'Voltagem — シンセサイザーの歴史',
+      subtitle: 'テルミンからモジュラー、デジタル名機＆ブラジルの先駆者たちまで',
+      description: 'いかにして電気が音楽になったのか——現代のサウンドを塗り替えた楽器、発明家、名盤を辿る全9話の音の旅。'
     }
   },
   voltagem_t2: {
@@ -648,6 +862,7 @@ function initWork() {
   renderThumbs();
 
   return {
+    setFilter,
     refreshLang() {
       renderFilters();
       renderStage(isPlaying);
@@ -894,10 +1109,31 @@ async function initCatalog() {
       }
     }
 
+    const epShortTitle = epTitle
+      .replace(/^Episódio\s+\d+\s*[—-]\s*/i, '')
+      .replace(/^Episode\s+\d+\s*[—-]\s*/i, '')
+      .replace(/^Episodio\s+\d+\s*[—-]\s*/i, '');
+
     const mixcloudDossierHtml = ep.mixcloud_embed ? `
-      <div class="dossier-player">
-        <iframe width="100%" height="60" src="${escHtml(ep.mixcloud_embed)}" frameborder="0" allow="encrypted-media; fullscreen; autoplay; idle-detection; speaker-selection; web-share;" title="${escHtml(epTitle)} — Mixcloud"></iframe>
-        ${ep.mixcloud_url ? `<a class="dossier-mixcloud-link" href="${escHtml(ep.mixcloud_url)}" target="_blank" rel="noopener">${t.ep_open_mixcloud}</a>` : ''}
+      <div class="k7-cassette k7-cassette-dossier">
+        <div class="k7-screw tl"></div><div class="k7-screw tr"></div>
+        <div class="k7-screw bl"></div><div class="k7-screw br"></div>
+        <div class="k7-label">
+          <div class="k7-label-top">
+            <span class="k7-side">SIDE A</span>
+            <span class="k7-brand">VOLTAGEM • C-60 HI-BIAS</span>
+            <span class="k7-code">${escHtml(ep.code)}</span>
+          </div>
+          <div class="k7-handwritten">${escHtml(epShortTitle)}</div>
+          <div class="k7-window">
+            <span class="k7-spool"><i class="k7-hub"></i></span>
+            <span class="k7-tape-bar"><i></i></span>
+            <span class="k7-spool"><i class="k7-hub"></i></span>
+          </div>
+        </div>
+        <div class="k7-deck-slot">
+          <iframe width="100%" height="60" src="${escHtml(ep.mixcloud_embed)}" frameborder="0" allow="encrypted-media; fullscreen; autoplay; idle-detection; speaker-selection; web-share;" title="${escHtml(epTitle)} — Player"></iframe>
+        </div>
       </div>
     ` : '';
 
@@ -1009,15 +1245,15 @@ async function initCatalog() {
                   <div class="k7-handwritten">${escHtml(epTitle.replace(/^Episódio\s+\d+\s*[—-]\s*/i, '').replace(/^Episode\s+\d+\s*[—-]\s*/i, '').replace(/^Episodio\s+\d+\s*[—-]\s*/i, ''))}</div>
                   <div class="k7-window">
                     <span class="k7-spool"><i class="k7-hub"></i></span>
+                    <button type="button" class="k7-play-overlay" data-open-dossier="${epIdx}" data-open-tab="script" aria-label="Abrir episódio ${escHtml(epTitle)}" title="${t.dossier_open}">▶</button>
                     <span class="k7-tape-bar"><i></i></span>
                     <span class="k7-spool"><i class="k7-hub"></i></span>
                   </div>
                 </div>
                 <div class="k7-deck-slot">
-                  <iframe width="100%" height="60" loading="lazy" src="${escHtml(ep.mixcloud_embed)}" frameborder="0" allow="encrypted-media; fullscreen; autoplay; idle-detection; speaker-selection; web-share;" title="${escHtml(epTitle)} — Mixcloud"></iframe>
+                  <iframe width="100%" height="60" loading="lazy" src="${escHtml(ep.mixcloud_embed)}" frameborder="0" allow="encrypted-media; fullscreen; autoplay; idle-detection; speaker-selection; web-share;" title="${escHtml(epTitle)} — Player"></iframe>
                 </div>
               </div>
-              ${ep.mixcloud_url ? `<div class="ep-audio-actions"><a class="ep-mixcloud-link full" href="${escHtml(ep.mixcloud_url)}" target="_blank" rel="noopener">▶ ${t.ep_open_mixcloud}</a></div>` : ''}
             ` : ''}
             <button type="button" class="ep-dossier-btn" data-open-dossier="${epIdx}" data-open-tab="script">${t.dossier_open}</button>
             <div class="ep-footer">${modeLabel}</div>
@@ -1041,13 +1277,21 @@ async function initCatalog() {
           <div class="series-banner-sub">${st.subtitle}</div>
           <p>${st.description}</p>
           <div class="voltagem-banner-actions">
-            ${s.mixcloud_profile ? `<a class="series-mixcloud-cta" href="${escHtml(s.mixcloud_profile)}" target="_blank" rel="noopener">${t.series_open_mixcloud}</a>` : ''}
+            <button type="button" class="series-mixcloud-cta" id="voltagem-scroll-eps">${t.hero_pod_cta}</button>
             <span class="soon-pill"><i></i> ${t.audio_soon_badge}</span>
           </div>
         </div>
       </div>
-      <div class="ep-grid">${epsHtml}</div>
+      <div class="ep-grid" id="voltagem-ep-grid">${epsHtml}</div>
     `;
+
+    const scrollEpsBtn = detailEl.querySelector('#voltagem-scroll-eps');
+    if (scrollEpsBtn) {
+      scrollEpsBtn.onclick = () => {
+        const grid = document.getElementById('voltagem-ep-grid');
+        if (grid) grid.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      };
+    }
 
     detailEl.querySelectorAll('[data-open-dossier]').forEach(el => {
       el.onclick = () => {
@@ -1701,6 +1945,171 @@ window.addEventListener('hashchange', () => {
   navigateTo(h, false);
 });
 
+const HERO_SLIDES = [
+  {
+    duration: 15000,
+    page: 'audioseries',
+    cat: null,
+    bg: "url('assets/brand/hero_kiko_studio.png?v=1') center 32%/cover no-repeat",
+    pt: { badge: 'NO AR AGORA • PODCAST ORIGINAL', tag: 'SÉRIE INÉDITA E DE GRAÇA', title: 'OUÇA A PRIMEIRA TEMPORADA DE VOLTAGEM', sub: 'A história dos sintetizadores em 9 episódios — pesquisa, roteiro, trilha e locução por Kiko Costato.', cta: '▶ OUÇA AGORA' },
+    en: { badge: 'ON AIR NOW • ORIGINAL PODCAST', tag: 'BRAND-NEW FREE SERIES', title: 'LISTEN TO SEASON 1 OF VOLTAGEM', sub: 'The history of synthesizers in 9 episodes — research, script, score and narration by Kiko Costato.', cta: '▶ LISTEN NOW' },
+    es: { badge: 'AL AIRE AHORA • PODCAST ORIGINAL', tag: 'SERIE INÉDITA Y GRATIS', title: 'ESCUCHA LA PRIMERA TEMPORADA DE VOLTAGEM', sub: 'La historia de los sintetizadores en 9 episodios — investigación, guion, música y locución por Kiko Costato.', cta: '▶ ESCUCHA AHORA' },
+    fr: { badge: 'À L’ANTENNE • PODCAST ORIGINAL', tag: 'SÉRIE INÉDITE ET GRATUITE', title: 'ÉCOUTEZ LA SAISON 1 DE VOLTAGEM', sub: 'L’histoire des synthétiseurs en 9 épisodes — recherche, scénario, musique et narration par Kiko Costato.', cta: '▶ ÉCOUTER MAINTENANT' },
+    ja: { badge: '配信中 • オリジナルポッドキャスト', tag: '完全新作・無料配信', title: 'VOLTAGEM シーズン1 を今すぐ聴く', sub: 'シンセサイザーの歴史を辿る全9話 — リサーチ・脚本・音楽・ナレーション：Kiko Costato', cta: '▶ 今すぐ聴く' }
+  },
+  {
+    duration: 7000,
+    page: 'work',
+    cat: 'all',
+    bg: "url('assets/brand/hero_real_set.jpg?v=2') center 45%/cover no-repeat",
+    pt: { badge: 'REEL • DIREÇÃO', tag: 'DIRETOR DE CENA', title: 'REEL DE DIREÇÃO — KIKO COSTATO', sub: 'Publicidade, música, narrativa cinematográfica e projetos especiais.', cta: '▶ VER REEL' },
+    en: { badge: 'REEL • DIRECTING', tag: 'FILM DIRECTOR', title: 'DIRECTING REEL — KIKO COSTATO', sub: 'Advertising, music, cinematic storytelling and special projects.', cta: '▶ WATCH REEL' },
+    es: { badge: 'REEL • DIRECCIÓN', tag: 'DIRECTOR', title: 'REEL DE DIRECCIÓN — KIKO COSTATO', sub: 'Publicidad, música, narrativa cinematográfica y proyectos especiales.', cta: '▶ VER REEL' },
+    fr: { badge: 'REEL • RÉALISATION', tag: 'RÉALISATEUR', title: 'REEL DE RÉALISATION — KIKO COSTATO', sub: 'Publicité, musique, narration cinématographique et projets spéciaux.', cta: '▶ VOIR LE REEL' },
+    ja: { badge: 'REEL • 監督作品', tag: 'フィルムディレクター', title: 'ディレクション・リール — KIKO COSTATO', sub: '広告、音楽、シネマティックな映像表現とスペシャルプロジェクト。', cta: '▶ リールを見る' }
+  },
+  {
+    duration: 7000,
+    page: 'work',
+    cat: 'all',
+    bg: "url('assets/brand/frames_set_real.jpg') center 40%/cover no-repeat",
+    pt: { badge: 'LAB • INTELIGÊNCIA ARTIFICIAL', tag: 'NOVAS LINGUAGENS', title: 'REEL DE IAs & CRIAÇÃO AUDIOVISUAL', sub: 'Direção criativa híbrida unindo cinema, música e ferramentas generativas.', cta: '▶ EXPLORAR LAB' },
+    en: { badge: 'LAB • ARTIFICIAL INTELLIGENCE', tag: 'NEW LANGUAGES', title: 'AI & CREATIVE FILMMAKING REEL', sub: 'Hybrid creative direction blending cinema, music and generative tools.', cta: '▶ EXPLORE LAB' },
+    es: { badge: 'LAB • INTELIGENCIA ARTIFICIAL', tag: 'NUEVOS LENGUAJES', title: 'REEL DE IA & CREACIÓN AUDIOVISUAL', sub: 'Dirección creativa híbrida uniendo cine, música y herramientas generativas.', cta: '▶ EXPLORAR LAB' },
+    fr: { badge: 'LAB • INTELLIGENCE ARTIFICIELLE', tag: 'NOUVEAUX LANGAGES', title: 'REEL IA & CRÉATION AUDIOVISUELLE', sub: 'Direction créative hybride mêlant cinéma, musique et outils génératifs.', cta: '▶ EXPLORER LE LAB' },
+    ja: { badge: 'LAB • AIクリエイティブ', tag: '新しい映像言語', title: 'AI＆映像クリエイティブ・リール', sub: '映画・音楽・生成AIを融合させたハイブリッドなクリエイティブ演出。', cta: '▶ LABを見る' }
+  },
+  {
+    duration: 7000,
+    page: 'work',
+    cat: 'series',
+    bg: "url('https://i.ytimg.com/vi/iRX4hQe8Kf8/maxresdefault.jpg') center center/cover no-repeat",
+    pt: { badge: 'TV & STREAMING • BAND / ENDEMOL', tag: 'ABERTURAS OFICIAIS', title: 'REEL — ABERTURAS DO MASTERCHEF BRASIL', sub: 'Direção das aberturas e peças icônicas de um dos maiores programas da TV.', cta: '▶ VER ABERTURAS' },
+    en: { badge: 'TV & STREAMING • BAND / ENDEMOL', tag: 'OPENING TITLES', title: 'REEL — MASTERCHEF BRAZIL OPENINGS', sub: 'Direction of opening sequences and signature pieces for MasterChef Brazil.', cta: '▶ WATCH OPENINGS' },
+    es: { badge: 'TV & STREAMING • BAND / ENDEMOL', tag: 'CABECERAS OFICIALES', title: 'REEL — CABECERAS DE MASTERCHEF BRASIL', sub: 'Dirección de las aperturas y piezas icónicas de MasterChef Brasil.', cta: '▶ VER CABECERAS' },
+    fr: { badge: 'TV & STREAMING • BAND / ENDEMOL', tag: 'GÉNÉRIQUES OFFICIELS', title: 'REEL — GÉNÉRIQUES MASTERCHEF BRÉSIL', sub: 'Réalisation des génériques et séquences emblématiques de MasterChef.', cta: '▶ VOIR LES GÉNÉRIQUES' },
+    ja: { badge: 'TV & STREAMING • BAND / ENDEMOL', tag: 'オープニング映像', title: 'REEL — マスターシェフ・ブラジル OP集', sub: '人気TV番組『マスターシェフ・ブラジル』のオープニング映像演出。', cta: '▶ OP映像を見る' }
+  },
+  {
+    duration: 7000,
+    page: 'work',
+    cat: 'series',
+    bg: "url('https://i.ytimg.com/vi/MU-wvdVBrzg/hqdefault.jpg') center center/cover no-repeat",
+    pt: { badge: 'REEL • TELEVISÃO & SÉRIES', tag: 'DISCOVERY / COMBATE / TV', title: 'REEL CURTO DE PROGRAMAS & SÉRIES', sub: 'Anjos da Estrada, Laboratório da Luta e formatos originais para TV e streaming.', cta: '▶ VER PROGRAMAS' },
+    en: { badge: 'REEL • TELEVISION & SERIES', tag: 'DISCOVERY / COMBATE / TV', title: 'SHORT REEL — TV SHOWS & SERIES', sub: 'Highway Angels, Fight Lab and original formats for television and streaming.', cta: '▶ WATCH SHOWS' },
+    es: { badge: 'REEL • TELEVISIÓN Y SERIES', tag: 'DISCOVERY / COMBATE / TV', title: 'REEL CORTO DE PROGRAMAS Y SERIES', sub: 'Ángeles del Camino, Fight Lab y formatos originales para TV y streaming.', cta: '▶ VER PROGRAMAS' },
+    fr: { badge: 'REEL • TÉLÉVISION & SÉRIES', tag: 'DISCOVERY / COMBATE / TV', title: 'REEL COURT — ÉMISSIONS & SÉRIES', sub: 'Highway Angels, Fight Lab et formats originaux pour la TV et le streaming.', cta: '▶ VOIR LES SÉRIES' },
+    ja: { badge: 'REEL • TV番組＆シリーズ', tag: 'DISCOVERY / COMBATE / TV', title: 'TV番組＆シリーズ・ショートリール', sub: 'Discovery Channelや配信向けのオリジナル番組・シリーズ監督作品。', cta: '▶ 番組を見る' }
+  },
+  {
+    duration: 7000,
+    page: 'work',
+    cat: 'documentario',
+    bg: "url('https://i.ytimg.com/vi/lUcKHVAhNgA/hqdefault.jpg') center center/cover no-repeat",
+    pt: { badge: 'REEL • NÃO-FICÇÃO & MARCAS', tag: 'HISTÓRIAS REAIS', title: 'BRANDED CONTENT & DOCUMENTÁRIOS', sub: 'VemproCentro, filmes documentais e narrativas reais com propósito.', cta: '▶ VER DOCUMENTÁRIOS' },
+    en: { badge: 'REEL • NON-FICTION & BRANDS', tag: 'TRUE STORIES', title: 'BRANDED CONTENT & DOCUMENTARIES', sub: 'VemproCentro, documentary films and purpose-driven real stories.', cta: '▶ WATCH DOCS' },
+    es: { badge: 'REEL • NO FICCIÓN Y MARCAS', tag: 'HISTORIAS REALES', title: 'BRANDED CONTENT Y DOCUMENTALES', sub: 'VemproCentro, películas documentales e historias reales con propósito.', cta: '▶ VER DOCUMENTALES' },
+    fr: { badge: 'REEL • NON-FICTION & MARQUES', tag: 'HISTOIRES VRAIES', title: 'BRANDED CONTENT & DOCUMENTAIRES', sub: 'VemproCentro, films documentaires et récits authentiques engagés.', cta: '▶ VOIR LES DOCS' },
+    ja: { badge: 'REEL • ノンフィクション＆ブランド', tag: '実話ストーリー', title: 'ブランデッドコンテンツ＆ドキュメンタリー', sub: 'VemproCentroをはじめとする、リアルな物語とドキュメンタリー作品群。', cta: '▶ ドキュメンタリーを見る' }
+  }
+];
+
+let heroCarouselApi = null;
+function initHeroCarousel() {
+  const heroEl = document.getElementById('home');
+  const carEl = document.getElementById('hero-carousel');
+  const linkEl = document.getElementById('hero-slide-link');
+  const badgeEl = document.getElementById('hero-slide-badge');
+  const tagEl = document.getElementById('hero-slide-tag');
+  const titleEl = document.getElementById('hero-slide-title');
+  const subEl = document.getElementById('hero-slide-sub');
+  const ctaEl = document.getElementById('hero-slide-cta');
+  const dotsEl = document.getElementById('hero-car-dots');
+  const prevBtn = document.getElementById('hero-car-prev');
+  const nextBtn = document.getElementById('hero-car-next');
+  if (!heroEl || !carEl || !linkEl) return null;
+
+  let idx = 0;
+  let timer = null;
+  let paused = false;
+
+  function renderDots() {
+    if (!dotsEl) return;
+    dotsEl.innerHTML = HERO_SLIDES.map((_, i) =>
+      `<button type="button" class="hero-car-dot ${i === idx ? 'active' : ''}" data-slide="${i}" aria-label="Slide ${i + 1}"></button>`
+    ).join('');
+    dotsEl.querySelectorAll('.hero-car-dot').forEach(btn => {
+      btn.onclick = () => {
+        idx = Number(btn.dataset.slide);
+        renderSlide();
+        schedule();
+      };
+    });
+  }
+
+  function renderSlide() {
+    const slide = HERO_SLIDES[idx] || HERO_SLIDES[0];
+    const loc = slide[currentLang] || slide.pt;
+    if (badgeEl) badgeEl.textContent = loc.badge;
+    if (tagEl) tagEl.textContent = loc.tag;
+    if (titleEl) titleEl.textContent = loc.title;
+    if (subEl) subEl.textContent = loc.sub;
+    if (ctaEl) ctaEl.textContent = loc.cta;
+    linkEl.href = `#${slide.page}`;
+    heroEl.style.background = `linear-gradient(180deg, rgba(10, 12, 16, 0.72) 0%, rgba(10, 12, 16, 0.14) 30%, rgba(10, 12, 16, 0.28) 58%, rgba(10, 12, 16, 0.90) 100%), ${slide.bg}`;
+    renderDots();
+  }
+
+  function schedule() {
+    clearTimeout(timer);
+    if (paused) return;
+    const dur = (HERO_SLIDES[idx] && HERO_SLIDES[idx].duration) || 7000;
+    timer = setTimeout(() => {
+      if (heroEl.classList.contains('active')) {
+        idx = (idx + 1) % HERO_SLIDES.length;
+        renderSlide();
+      }
+      schedule();
+    }, dur);
+  }
+
+  linkEl.addEventListener('click', e => {
+    e.preventDefault();
+    const slide = HERO_SLIDES[idx] || HERO_SLIDES[0];
+    if (slide.cat && workApi && workApi.setFilter) {
+      workApi.setFilter(slide.cat);
+    }
+    navigateTo(slide.page);
+  });
+
+  if (prevBtn) {
+    prevBtn.onclick = () => {
+      idx = (idx - 1 + HERO_SLIDES.length) % HERO_SLIDES.length;
+      renderSlide();
+      schedule();
+    };
+  }
+  if (nextBtn) {
+    nextBtn.onclick = () => {
+      idx = (idx + 1) % HERO_SLIDES.length;
+      renderSlide();
+      schedule();
+    };
+  }
+
+  carEl.addEventListener('mouseenter', () => { paused = true; clearTimeout(timer); });
+  carEl.addEventListener('mouseleave', () => { paused = false; schedule(); });
+
+  renderSlide();
+  schedule();
+
+  return {
+    refreshLang() {
+      renderSlide();
+    }
+  };
+}
+
 function setLanguage(lang) {
   if (!I18N[lang]) return;
   currentLang = lang;
@@ -1709,6 +2118,7 @@ function setLanguage(lang) {
   if (workApi) workApi.refreshLang();
   if (catalogApi) catalogApi.refreshLang();
   if (turistinhaApi) turistinhaApi.refreshLang();
+  if (heroCarouselApi) heroCarouselApi.refreshLang();
 }
 
 document.querySelectorAll('.lang-btn').forEach(btn => {
@@ -1718,6 +2128,7 @@ document.querySelectorAll('.lang-btn').forEach(btn => {
 applyStaticTranslations();
 workApi = initWork();
 turistinhaApi = initTuristinha();
+heroCarouselApi = initHeroCarousel();
 initCatalog().then(api => {
   catalogApi = api;
   const initialHash = window.location.hash.replace('#', '') || 'home';
