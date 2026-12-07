@@ -1,0 +1,3586 @@
+[
+  {
+    "id": "voltagem_t1",
+    "title": "Voltagem — Temporada 1: A História dos Sintetizadores",
+    "subtitle": "Do Teremim aos Modulares + Especial Brasil (9 Episódios • Roteiros, Acervo Fotográfico & Referências)",
+    "lang": "PT-BR & EN",
+    "legal_mode": "mixcloud_youtube",
+    "badge": "Áudio-Série Documental & Musical",
+    "description": "Como a eletricidade virou emoção na música moderna: 9 episódios documentais com pesquisa histórica, capas originais, acervo fotográfico (pesquisa própria + Archive.org e domínio público) e vídeos de embasamento.",
+    "episodes": [
+      {
+        "code": "EP01",
+        "title": "Episódio 1 — Antes do sintetizador (1920–1967)",
+        "title_en": "Episode 1 — Before the Synthesizer (1920–1967)",
+        "title_es": "Episodio 1 — Antes del sintetizador (1920–1967)",
+        "period": "1920–1967",
+        "duration": "~40 min",
+        "cover": "assets/covers/voltagem_t1_EP01_01_The_Beach_Boys_Good_Vibrations.jpg",
+        "synopsis": "Antes de existir um teclado eletrônico nas vitrines, pioneiros tiravam som do ar sem encostar no instrumento, fatiavam fita magnética com lâmina de barbear na BBC e ligavam cabos de voltagem nos laboratórios de Robert Moog e Don Buchla até o choque histórico do Festival de Monterey (1967).",
+        "synopsis_en": "Before electronic keyboards existed in music shops, pioneers pulled sound from thin air, spliced tape with razor blades at the BBC, and patched control voltages in Robert Moog and Don Buchla’s labs all the way to Monterey Pop (1967).",
+        "synopsis_es": "Antes de que existieran teclados electrónicos en las tiendas, pioneros sacaban sonido del aire, cortaban cinta magnética con cuchilla en la BBC y conectaban voltajes en los laboratorios de Robert Moog y Don Buchla hasta el Festival de Monterey (1967).",
+        "synths": [
+          "Teremim (1920)",
+          "Ondas Martenot (1928)",
+          "Clavioline (1947)",
+          "Mellotron (1963)",
+          "Moog Modular (1964)",
+          "Buchla 100 (1964)"
+        ],
+        "note": "",
+        "chapters": [
+          {
+            "label": "Abertura",
+            "time": "1:30",
+            "title": "Como válvulas, transistores e fios desencapados viraram emoção pura",
+            "track": ""
+          },
+          {
+            "label": "História 1",
+            "time": "2:30",
+            "title": "Teremim (1920), Ondas Martenot (1928) e o Electro-Theremin de Paul Tanner",
+            "track": "The Beach Boys — Good Vibrations (1966)"
+          },
+          {
+            "label": "História 2",
+            "time": "2:00",
+            "title": "Fita magnética, BBC Radiophonic Workshop (Delia Derbyshire) e Clavioline",
+            "track": "The Tornados — Telstar (1962) • Delia Derbyshire — Doctor Who Theme (1963)"
+          },
+          {
+            "label": "História 3",
+            "time": "2:00",
+            "title": "Mellotron (1963): uma fita magnética sob cada tecla",
+            "track": "The Beatles — Strawberry Fields Forever (1967)"
+          },
+          {
+            "label": "História 4",
+            "time": "2:00",
+            "title": "1964: Robert Moog, Don Buchla e o Controle por Voltagem (East vs. West Coast)",
+            "track": "Perrey & Kingsley — Baroque Hoedown (1967) • The Monkees — Daily Nightly (1967)"
+          },
+          {
+            "label": "História 5",
+            "time": "1:30",
+            "title": "Monterey Pop (1967): Paul Beaver, Bernie Krause e o Moog encontra o rock",
+            "track": "The Doors — Strange Days (1967)"
+          }
+        ],
+        "sound_examples": [
+          "1A — Glissando de teremim",
+          "1B — Mesma nota nas Ondas Martenot",
+          "2A — Oscilador senoidal puro (BBC)",
+          "2B — Timbre do Clavioline",
+          "3 — Flauta e cordas do Mellotron",
+          "4A/4B — Onda dente de serra crua vs. filtro ladder abrindo e fechando",
+          "5 — Moog modular processando voz"
+        ],
+        "items": [
+          {
+            "title": "The Beach Boys — Good Vibrations (1966)",
+            "cover": "assets/covers/voltagem_t1_EP01_01_The_Beach_Boys_Good_Vibrations.jpg"
+          },
+          {
+            "title": "The Tornados — Telstar (1962)",
+            "cover": "assets/covers/voltagem_t1_EP01_02_The_Tornados_Telstar.jpg"
+          },
+          {
+            "title": "Delia Derbyshire — Doctor Who Theme (1963)",
+            "cover": "assets/covers/voltagem_t1_EP01_03_Delia_Derbyshire_Doctor_Who_Theme.jpg"
+          },
+          {
+            "title": "The Beatles — Strawberry Fields Forever (1967)",
+            "cover": "assets/covers/voltagem_t1_EP01_04_The_Beatles_Strawberry_Fields_Forever.jpg"
+          },
+          {
+            "title": "Perrey & Kingsley — Baroque Hoedown (1967)",
+            "cover": "assets/covers/voltagem_t1_EP01_05_Perrey_and_Kingsley_Baroque_Hoedown.jpg"
+          },
+          {
+            "title": "The Monkees — Daily Nightly (1967)",
+            "cover": "assets/covers/voltagem_t1_EP01_06_The_Monkees_Daily_Nightly.jpg"
+          },
+          {
+            "title": "The Doors — Strange Days (1967)",
+            "cover": "assets/covers/voltagem_t1_EP01_07_The_Doors_Strange_Days.jpg"
+          }
+        ],
+        "photos": [
+          {
+            "src": "assets/voltagem_t1/EP01/Delia_Derbyshire.jpg",
+            "title": "Delia Derbyshire",
+            "caption": "Pioneira da música eletrônica no BBC Radiophonic Workshop (tema de Doctor Who, 1963).",
+            "source": "Acervo Pesquisa Voltagem T1",
+            "source_url": "",
+            "license": "Pesquisa Editorial",
+            "origin": "local"
+          },
+          {
+            "src": "assets/voltagem_t1/EP01/L_on_Theremin.jpg",
+            "title": "Léon Theremin",
+            "caption": "Inventor russo do teremim (1920), primeiro instrumento eletrônico tocado sem contato físico.",
+            "source": "Acervo Pesquisa Voltagem T1",
+            "source_url": "",
+            "license": "Pesquisa Editorial",
+            "origin": "local"
+          },
+          {
+            "src": "assets/voltagem_t1/EP01/Monterey_Pop_Festival.jpg",
+            "title": "Monterey Pop Festival (1967)",
+            "caption": "Palco histórico onde o Moog modular encontrou o rock pela primeira vez com Paul Beaver e Bernie Krause.",
+            "source": "Acervo Pesquisa Voltagem T1",
+            "source_url": "",
+            "license": "Pesquisa Editorial",
+            "origin": "local"
+          },
+          {
+            "src": "assets/voltagem_t1/EP01/Moog_synthesizer.jpg",
+            "title": "Moog Modular Synthesizer",
+            "caption": "Sistema modular controlado por voltagem criado por Robert Moog em 1964.",
+            "source": "Acervo Pesquisa Voltagem T1",
+            "source_url": "",
+            "license": "Pesquisa Editorial",
+            "origin": "local"
+          },
+          {
+            "src": "assets/voltagem_t1/EP01/pd_Robert_Moog.jpg",
+            "title": "Dr. Robert Moog",
+            "caption": "Engenheiro e inventor do sintetizador controlado por voltagem e do célebre filtro ladder.",
+            "source": "Wikimedia Commons",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Bob_Moog3.jpg",
+            "license": "Public domain",
+            "origin": "commons"
+          },
+          {
+            "src": "assets/voltagem_t1/EP01/pd_Mellotron_M400.jpg",
+            "title": "Mellotron M400 (Mecanismo de Fitas)",
+            "caption": "Teclado eletromecânico de 1963 que aciona fitas magnéticas individuais sob cada tecla (usado em 'Strawberry Fields Forever').",
+            "source": "Wikimedia Commons",
+            "source_url": "https://commons.wikimedia.org/wiki/File:M400_Mellotron_Tape_Frame.jpg",
+            "license": "CC BY-SA 4.0",
+            "origin": "commons"
+          },
+          {
+            "src": "assets/voltagem_t1/EP01/pd_Ondes_Martenot.jpg",
+            "title": "Ondes Martenot (1928)",
+            "caption": "Instrumento eletrônico francês criado por Maurice Martenot, famoso pelo anel de glissando expressivo.",
+            "source": "Wikimedia Commons",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ondes_Martenot_(1960).jpg",
+            "license": "CC BY-SA 2.0",
+            "origin": "commons"
+          },
+          {
+            "src": "assets/voltagem_t1/EP01/archive_buchla_100_manual.jpg",
+            "title": "Manual Original Buchla 100",
+            "caption": "Capa do manual original do sistema modular Buchla 100 (West Coast Synthesis). Acervo Archive.org.",
+            "source": "Archive.org",
+            "source_url": "https://archive.org/details/synthmanual-buchla-100-owners-manual",
+            "license": "Acervo Histórico / Archive.org",
+            "origin": "archive"
+          },
+          {
+            "src": "assets/voltagem_t1/EP01/archive_scanimate_moog_1971.jpg",
+            "title": "Scanimate & Moog Modular (1971)",
+            "caption": "Sistema analógico Moog Modular integrado a equipamento de vídeo Scanimate (1971). Acervo Archive.org.",
+            "source": "Archive.org",
+            "source_url": "https://archive.org/details/cic1083",
+            "license": "CC BY-NC-SA 4.0",
+            "origin": "archive"
+          }
+        ],
+        "videos": [
+          {
+            "id": "w5qf9O6c20o",
+            "title": "Léon Theremin tocando seu próprio instrumento (arquivo histórico)",
+            "channel": "Arquivo Histórico",
+            "note": "Demonstração rara do inventor russo controlando altura e volume sem toque físico."
+          },
+          {
+            "id": "xkIEkLww3lg",
+            "title": "Creating the Theme — BBC Radiophonic Workshop & Delia Derbyshire",
+            "channel": "Doctor Who (Oficial)",
+            "note": "Os bastidores da montagem em fita magnética do tema de Doctor Who em 1963."
+          },
+          {
+            "id": "HdkixaxjZCM",
+            "title": "The Mellotron: A Keyboard with the Power of an Orchestra (1965)",
+            "channel": "British Pathé",
+            "note": "Cinejornal original de 1965 demonstrando as fitas sob cada tecla do Mellotron."
+          },
+          {
+            "id": "RpuV-kpXZRI",
+            "title": "1969: Introducing the Moog Synthesiser — BBC Tomorrow's World",
+            "channel": "BBC Archive",
+            "note": "Apresentação histórica do Moog modular na televisão britânica."
+          }
+        ],
+        "archive_refs": [
+          {
+            "title": "Discovering Electronic Music (1970 — Filme Documental)",
+            "url": "https://archive.org/details/DiscoveringElectronicMusic",
+            "type": "Filme • Archive.org",
+            "note": "Documentário educacional de 1970 com Paul Beaver demonstrando o Moog Modular."
+          },
+          {
+            "title": "Scanimate & Moog Modular (1971)",
+            "url": "https://archive.org/details/cic1083",
+            "type": "Foto CC • Archive.org",
+            "note": "Registro fotográfico histórico de 1971 de um sistema modular Moog."
+          },
+          {
+            "title": "Buchla 100 Owner's Manual",
+            "url": "https://archive.org/details/synthmanual-buchla-100-owners-manual",
+            "type": "Manual • Archive.org",
+            "note": "Documentação original do sistema modular Costa Oeste criado por Don Buchla."
+          },
+          {
+            "title": "Analog Days: The Invention and Impact of the Moog Synthesizer",
+            "url": "https://archive.org/details/analogdaysinvent00trev",
+            "type": "Livro • Archive.org",
+            "note": "Obra de referência de Trevor Pinch e Frank Trocco sobre Robert Moog e Don Buchla."
+          }
+        ],
+        "mixcloud_url": "https://www.mixcloud.com/voltagem/voltagem-t1-epis%C3%B3dio-1-antes-do-sintetizador-19201967/",
+        "mixcloud_embed": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fvoltagem%2Fvoltagem-t1-epis%C3%B3dio-1-antes-do-sintetizador-19201967%2F"
+      },
+      {
+        "code": "EP02",
+        "title": "Episódio 2 — O Moog chega às paradas (1968–1973)",
+        "title_en": "Episode 2 — Moog Hits the Charts (1968–1973)",
+        "title_es": "Episodio 2 — El Moog llega a las listas (1968–1973)",
+        "period": "1968–1973",
+        "duration": "~40 min",
+        "cover": "assets/covers/voltagem_t1_EP02_01_Wendy_Carlos_Brandenburg_Concerto_No_3.jpg",
+        "synopsis": "O momento exato em que o sintetizador deixa de ser excentricidade de laboratório e vira máquina de hits: do milhão de cópias de Wendy Carlos em Switched-On Bach (1968) à revolução portátil do Minimoog Model D (1970), passando pelo rock progressivo, o EMS VCS3 do Pink Floyd e o swing do TONTO com Stevie Wonder.",
+        "synopsis_en": "The exact moment synthesizers left the lab for the charts: Wendy Carlos’s million-selling Switched-On Bach (1968), the portable Minimoog Model D (1970), progressive rock giants, Pink Floyd’s EMS VCS3, and Stevie Wonder’s TONTO.",
+        "synopsis_es": "El momento exacto en que el sintetizador salió del laboratorio hacia las listas: el millón de copias de Wendy Carlos con Switched-On Bach (1968), el Minimoog Model D (1970), el rock progresivo, el EMS VCS3 de Pink Floyd y Stevie Wonder con el TONTO.",
+        "synths": [
+          "Moog Modular",
+          "Minimoog Model D (1970)",
+          "EMS VCS3 / Synthi AKS",
+          "TONTO (Cecil & Margouleff)",
+          "ARP 2600"
+        ],
+        "note": "Nota de produção: o catálogo de Wendy Carlos (Switched-On Bach, 1968) não está disponível em plataformas de streaming; na edição de rádio FM/licenciada usa-se o fonograma original, e em versões digitais entra análise didática com referência alternativa.",
+        "chapters": [
+          {
+            "label": "Abertura",
+            "time": "1:30",
+            "title": "Do laboratório para o disco de ouro: três Grammys com cabos e osciladores",
+            "track": ""
+          },
+          {
+            "label": "História 1",
+            "time": "2:30",
+            "title": "Wendy Carlos e Switched-On Bach (1968) gravado linha por linha",
+            "track": "Wendy Carlos — Brandenburg Concerto No. 3 (Allegro) (1968)"
+          },
+          {
+            "label": "História 2",
+            "time": "2:00",
+            "title": "O nascimento do Minimoog Model D (1970): tirando os cabos e indo ao palco",
+            "track": "The Beatles — Here Comes the Sun (1969) • Emerson, Lake & Palmer — Lucky Man (1970)"
+          },
+          {
+            "label": "História 3",
+            "time": "2:00",
+            "title": "O rock progressivo abraça a máquina (Keith Emerson e Rick Wakeman)",
+            "track": "Yes — Roundabout (1971)"
+          },
+          {
+            "label": "História 4",
+            "time": "2:00",
+            "title": "Pink Floyd, EMS VCS3 e a textura espacial em The Dark Side of the Moon",
+            "track": "Pink Floyd — On the Run (1973)"
+          },
+          {
+            "label": "História 5",
+            "time": "1:30",
+            "title": "Stevie Wonder e o TONTO: o sintetizador ganha swing negro",
+            "track": "Stevie Wonder — Living for the City (1973)"
+          }
+        ],
+        "sound_examples": [
+          "1 — Timbre barroco no Moog (onda pulso/quadrada com envelope rápido)",
+          "2 — Solo de Minimoog com portamento (glide) e pitch bend",
+          "3 — 1 oscilador vs. 3 osciladores desafinados (unison gordo) no Minimoog",
+          "4 — Sequência analógica de 8 notas no EMS VCS3 com varredura de filtro",
+          "5 — Baixo de funk sintetizado (estilo Moog/ARP) com filtro percussivo"
+        ],
+        "items": [
+          {
+            "title": "Wendy Carlos — Brandenburg Concerto No. 3 (Allegro) (1968)",
+            "cover": "assets/covers/voltagem_t1_EP02_01_Wendy_Carlos_Brandenburg_Concerto_No_3.jpg"
+          },
+          {
+            "title": "The Beatles — Here Comes the Sun (1969)",
+            "cover": "assets/covers/voltagem_t1_EP02_02_The_Beatles_Here_Comes_the_Sun.jpg"
+          },
+          {
+            "title": "Emerson, Lake & Palmer — Lucky Man (1970)",
+            "cover": "assets/covers/voltagem_t1_EP02_03_Emerson_Lake_and_Palmer_Lucky_Man.jpg"
+          },
+          {
+            "title": "Yes — Roundabout (1971)",
+            "cover": "assets/covers/voltagem_t1_EP02_04_Yes_Roundabout.jpg"
+          },
+          {
+            "title": "Pink Floyd — On the Run (1973)",
+            "cover": "assets/covers/voltagem_t1_EP02_05_Pink_Floyd_On_the_Run.jpg"
+          },
+          {
+            "title": "Stevie Wonder — Living for the City (1973)",
+            "cover": "assets/covers/voltagem_t1_EP02_06_Stevie_Wonder_Living_for_the_City.jpg"
+          }
+        ],
+        "photos": [
+          {
+            "src": "assets/voltagem_t1/EP02/Pink_Floyd.jpg",
+            "title": "Pink Floyd",
+            "caption": "Banda britânica que usou o EMS VCS3 / Synthi AKS para criar a sequência de 'On the Run' (1973).",
+            "source": "Acervo Pesquisa Voltagem T1",
+            "source_url": "",
+            "license": "Pesquisa Editorial",
+            "origin": "local"
+          },
+          {
+            "src": "assets/voltagem_t1/EP02/pd_EMS_VCS3.jpg",
+            "title": "EMS Synthi VCS3",
+            "caption": "Sintetizador britânico com matriz de pinos usado pelo Pink Floyd e pela BBC Radiophonic Workshop.",
+            "source": "Wikimedia Commons",
+            "source_url": "https://commons.wikimedia.org/wiki/File:EMS_Synthi_VCS3_II.jpg",
+            "license": "CC BY-SA 2.0",
+            "origin": "commons"
+          },
+          {
+            "src": "assets/voltagem_t1/EP02/pd_Keith_Emerson_Moog.jpg",
+            "title": "Keith Emerson e seu Moog Modular",
+            "caption": "O virtuosismo do rock progressivo com o gigantesco sistema modular Moog no palco.",
+            "source": "Wikimedia Commons",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Keith_Emerson_Moog_Modular_System_(x4,_hide_fg).jpg",
+            "license": "Public domain",
+            "origin": "commons"
+          },
+          {
+            "src": "assets/voltagem_t1/EP02/pd_Minimoog_Model_D.jpg",
+            "title": "Minimoog Model D",
+            "caption": "Lançado em 1970, eliminou os cabos de patch para levar a síntese subtrativa aos palcos.",
+            "source": "Wikimedia Commons",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Minimoog_@_Moogseum,_NAMM_2010.jpg",
+            "license": "CC BY 2.0",
+            "origin": "commons"
+          },
+          {
+            "src": "assets/voltagem_t1/EP02/pd_Stevie_Wonder_1973.jpg",
+            "title": "Stevie Wonder (1973)",
+            "caption": "Pioneiro ao trazer swing negro e emoção soul aos sintetizadores com Malcolm Cecil e o TONTO.",
+            "source": "Wikimedia Commons",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Stevie_Wonder_1973.JPG",
+            "license": "Public domain",
+            "origin": "commons"
+          },
+          {
+            "src": "assets/voltagem_t1/EP02/archive_minimoog_manual.jpg",
+            "title": "Manual Original Moog Minimoog Model D",
+            "caption": "Manual do proprietário do Minimoog Model D, o sintetizador portátil que levou o Moog aos palcos em 1970.",
+            "source": "Archive.org",
+            "source_url": "https://archive.org/details/synthmanual-moog-minimoog-owners-manual",
+            "license": "Acervo Histórico / Archive.org",
+            "origin": "archive"
+          }
+        ],
+        "videos": [
+          {
+            "id": "UsW2EDGbDqg",
+            "title": "1970: Wendy Carlos and her Moog Synthesiser — BBC Music Now",
+            "channel": "BBC Archive",
+            "note": "Wendy Carlos explicando e demonstrando como gravou Bach nota por nota no Moog."
+          },
+          {
+            "id": "A0NwoOAWz0w",
+            "title": "The Sound That Shaped Music — Minimoog Model D",
+            "channel": "Moog Music",
+            "note": "A criação do primeiro sintetizador portátil de palco que mudou o rock e o soul."
+          },
+          {
+            "id": "3rU_ei_x0Ag",
+            "title": "David Gilmour demonstrando o EMS Synthi AKS em 'On the Run'",
+            "channel": "Arquivo Pink Floyd",
+            "note": "Como a sequência de 8 passos do Synthi virou um dos trechos mais famosos do rock."
+          },
+          {
+            "id": "wuaSzFf7yq0",
+            "title": "TONTO & Stevie Wonder — Malcolm Cecil e Robert Margouleff",
+            "channel": "Analog Archives",
+            "note": "O colossal sintetizador modular TONTO nos álbuns clássicos de Stevie Wonder."
+          }
+        ],
+        "archive_refs": [
+          {
+            "title": "Moog Minimoog Owner's Manual (Original)",
+            "url": "https://archive.org/details/synthmanual-moog-minimoog-owners-manual",
+            "type": "Manual • Archive.org",
+            "note": "Manual oficial de operação e patch charts do Minimoog Model D."
+          },
+          {
+            "title": "The Synthesizer Sound Machine — The Fantastic Pikes (1972)",
+            "url": "https://archive.org/details/The_Synthesizer_Sound_Machine_-_The_Fantastic_Pikes_1972",
+            "type": "Filme • Archive.org",
+            "note": "Curta documental de 1972 mostrando sintetizadores Moog em ação."
+          },
+          {
+            "title": "Playboy Interview: Wendy Carlos (1979)",
+            "url": "https://archive.org/details/wendycarlos_202107",
+            "type": "Acervo • Archive.org",
+            "note": "Entrevista histórica aprofundada sobre Switched-On Bach e Laranja Mecânica."
+          }
+        ],
+        "mixcloud_url": "https://www.mixcloud.com/voltagem/voltagem-t1-epis%C3%B3dio-2-o-moog-chega-%C3%A0s-paradas-19681973/",
+        "mixcloud_embed": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fvoltagem%2Fvoltagem-t1-epis%C3%B3dio-2-o-moog-chega-%C3%A0s-paradas-19681973%2F"
+      },
+      {
+        "code": "EP03",
+        "title": "Episódio 3 — Alemanha e o som das máquinas (1974–1978)",
+        "title_en": "Episode 3 — Germany & the Sound of Machines (1974–1978)",
+        "title_es": "Episodio 3 — Alemania y el sonido de las máquinas (1974–1978)",
+        "period": "1974–1978",
+        "duration": "~40 min",
+        "cover": "assets/covers/voltagem_t1_EP03_01_Kraftwerk_Autobahn.jpg",
+        "synopsis": "Na Alemanha pós-guerra, uma geração rejeita o blues americano e abraça a hipnose das estradas e das fábricas: o Kling Klang Studio do Kraftwerk, os sequenciadores Moog 960 do Tangerine Dream, o romantismo cósmico de Jarre e Vangelis, Bowie & Eno em Berlim e o pulso de 16 semicolcheias de Giorgio Moroder e Donna Summer em Munique.",
+        "synopsis_en": "In post-war Germany, a new generation leaves American blues behind for hypnotic repetition: Kraftwerk’s Kling Klang Studio, Tangerine Dream’s Moog 960 sequencers, Jarre & Vangelis, Bowie & Eno in Berlin, and Giorgio Moroder’s 16th-note disco revolution.",
+        "synopsis_es": "En la Alemania de posguerra, una generación abandona el blues estadounidense por la hipnosis mecánica: el estudio Kling Klang de Kraftwerk, Tangerine Dream, Jarre y Vangelis, Bowie y Eno en Berlín y la revolución electrónica de Giorgio Moroder y Donna Summer.",
+        "synths": [
+          "Moog 960 Sequencer",
+          "Minimoog",
+          "Eminent 310 / Solina",
+          "Yamaha CS-80",
+          "Vocoder",
+          "EMS VCS3"
+        ],
+        "note": "",
+        "chapters": [
+          {
+            "label": "Abertura",
+            "time": "1:30",
+            "title": "A estrada europeia e o som sem blues: engatando a quarta marcha na Autobahn",
+            "track": ""
+          },
+          {
+            "label": "História 1",
+            "time": "2:30",
+            "title": "Kling Klang Studio: Kraftwerk e 'Autobahn' (1974)",
+            "track": "Kraftwerk — Autobahn (1974)"
+          },
+          {
+            "label": "História 2",
+            "time": "2:00",
+            "title": "Tangerine Dream e a Escola de Berlim (sequenciador Moog 960)",
+            "track": "Tangerine Dream — Phaedra (1974)"
+          },
+          {
+            "label": "História 3",
+            "time": "2:00",
+            "title": "O romantismo cósmico: Jean-Michel Jarre e Vangelis",
+            "track": "Jean-Michel Jarre — Oxygène (Part IV) (1976)"
+          },
+          {
+            "label": "História 4",
+            "time": "2:00",
+            "title": "Berlim, 1977: Kraftwerk robótico, David Bowie e Brian Eno",
+            "track": "Kraftwerk — Trans-Europe Express (1977) • David Bowie — Sound and Vision (1977)"
+          },
+          {
+            "label": "História 5",
+            "time": "1:30",
+            "title": "Munique, 1977: Giorgio Moroder, Donna Summer e 'I Feel Love'",
+            "track": "Donna Summer — I Feel Love (1977)"
+          }
+        ],
+        "sound_examples": [
+          "1 — Efeito de carro passando (ruído branco + filtro) e baixo motorik",
+          "2 — Sequenciador analógico de 8 passos (Moog 960) com modulação de filtro",
+          "3 — Cordas analógicas (Eminent/Solina) com Phaser lento",
+          "4 — Vocoder robótico estilo Kraftwerk",
+          "5 — Linha de baixo pulsante em semicolcheias com delay sincronizado ('I Feel Love')"
+        ],
+        "items": [
+          {
+            "title": "Kraftwerk — Autobahn (1974)",
+            "cover": "assets/covers/voltagem_t1_EP03_01_Kraftwerk_Autobahn.jpg"
+          },
+          {
+            "title": "Tangerine Dream — Phaedra (1974)",
+            "cover": "assets/covers/voltagem_t1_EP03_02_Tangerine_Dream_Phaedra.jpg"
+          },
+          {
+            "title": "Jean-Michel Jarre — Oxygène (Part IV) (1976)",
+            "cover": "assets/covers/voltagem_t1_EP03_03_Jean_Michel_Jarre_Oxygene_Part_IV.jpg"
+          },
+          {
+            "title": "Kraftwerk — Trans-Europe Express (1977)",
+            "cover": "assets/covers/voltagem_t1_EP03_04_Kraftwerk_Trans_Europe_Express.jpg"
+          },
+          {
+            "title": "David Bowie — Sound and Vision (1977)",
+            "cover": "assets/covers/voltagem_t1_EP03_05_David_Bowie_Sound_and_Vision.jpg"
+          },
+          {
+            "title": "Donna Summer — I Feel Love (1977)",
+            "cover": "assets/covers/voltagem_t1_EP03_06_Donna_Summer_I_Feel_Love.jpg"
+          }
+        ],
+        "photos": [
+          {
+            "src": "assets/voltagem_t1/EP03/Brian_Eno.jpg",
+            "title": "Brian Eno",
+            "caption": "Produtor e músico que transformou o sintetizador em instrumento de textura e música ambiente em Berlim.",
+            "source": "Acervo Pesquisa Voltagem T1",
+            "source_url": "",
+            "license": "Pesquisa Editorial",
+            "origin": "local"
+          },
+          {
+            "src": "assets/voltagem_t1/EP03/David_Bowie.jpg",
+            "title": "David Bowie",
+            "caption": "Na Trilogia de Berlim (1977), Bowie integrou sintetizadores analógicos e estética eletrônica ao art-rock.",
+            "source": "Acervo Pesquisa Voltagem T1",
+            "source_url": "",
+            "license": "Pesquisa Editorial",
+            "origin": "local"
+          },
+          {
+            "src": "assets/voltagem_t1/EP03/Jean-Michel_Jarre.jpg",
+            "title": "Jean-Michel Jarre",
+            "caption": "Criador de 'Oxygène' (1976), marco do romantismo cósmico europeu com Eminent 310 e VCS3.",
+            "source": "Acervo Pesquisa Voltagem T1",
+            "source_url": "",
+            "license": "Pesquisa Editorial",
+            "origin": "local"
+          },
+          {
+            "src": "assets/voltagem_t1/EP03/Tangerine_Dream.jpg",
+            "title": "Tangerine Dream",
+            "caption": "Pioneiros da Escola de Berlim que hipnotizaram a Europa com o sequenciador analógico Moog 960.",
+            "source": "Acervo Pesquisa Voltagem T1",
+            "source_url": "",
+            "license": "Pesquisa Editorial",
+            "origin": "local"
+          },
+          {
+            "src": "assets/voltagem_t1/EP03/Vangelis.jpg",
+            "title": "Vangelis",
+            "caption": "Mestre grego do Yamaha CS-80 e das paisagens sonoras cinematográficas.",
+            "source": "Acervo Pesquisa Voltagem T1",
+            "source_url": "",
+            "license": "Pesquisa Editorial",
+            "origin": "local"
+          },
+          {
+            "src": "assets/voltagem_t1/EP03/pd_Kraftwerk_live.jpg",
+            "title": "Kraftwerk (1975)",
+            "caption": "Estética homem-máquina nascida no Kling Klang Studio, em Düsseldorf.",
+            "source": "Wikimedia Commons",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Kraftwerk_1975.jpg",
+            "license": "Public domain",
+            "origin": "commons"
+          },
+          {
+            "src": "assets/voltagem_t1/EP03/pd_Moog_Modular_System.jpg",
+            "title": "Sistema Moog Modular (1973)",
+            "caption": "Paredão de osciladores, filtros e sequenciadores que moldou a Escola de Berlim e a música eletrônica.",
+            "source": "Wikimedia Commons",
+            "source_url": "https://commons.wikimedia.org/wiki/File:1973_Moog_modular_synthesizer.jpg",
+            "license": "CC BY-SA 4.0",
+            "origin": "commons"
+          },
+          {
+            "src": "assets/voltagem_t1/EP03/archive_moog_modular_service.jpg",
+            "title": "Moog Modular System — Notas Técnicas",
+            "caption": "Documentação técnica dos sistemas modulares Moog usados na Escola de Berlim e por Giorgio Moroder.",
+            "source": "Archive.org",
+            "source_url": "https://archive.org/details/synthmanual-moog-modular-system-service-notes",
+            "license": "Acervo Histórico / Archive.org",
+            "origin": "archive"
+          }
+        ],
+        "videos": [
+          {
+            "id": "ZwQyUVqtIW8",
+            "title": "Kraftwerk na BBC Tomorrow's World (1975)",
+            "channel": "The Kraftwerk Database",
+            "note": "Reportagem de 1975 dentro do universo eletrônico de Düsseldorf e 'Autobahn'."
+          },
+          {
+            "id": "FeZi-T20Uoc",
+            "title": "Giorgio Moroder explica a criação de 'I Feel Love' (1977)",
+            "channel": "Arquivo Disco/Synth",
+            "note": "Como o clique sincronizado no Moog Modular inventou o futuro da dance music."
+          },
+          {
+            "id": "67b2BIlxU14",
+            "title": "Oxygène: decodificando os sintetizadores de Jean-Michel Jarre",
+            "channel": "Doctor Mix",
+            "note": "Análise técnica do Eminent 310, Small Stone phaser e VCS3 usados em 'Oxygène'."
+          }
+        ],
+        "archive_refs": [
+          {
+            "title": "Moog Modular System Service Notes",
+            "url": "https://archive.org/details/synthmanual-moog-modular-system-service-notes",
+            "type": "Manual Técnico • Archive.org",
+            "note": "Diagramas dos módulos e sequenciadores Moog da era Escola de Berlim."
+          },
+          {
+            "title": "Krautrocksampler (Julian Cope, 1995)",
+            "url": "https://archive.org/details/Krautrocksampler",
+            "type": "Livro • Archive.org",
+            "note": "Guia clássico sobre Kraftwerk, Tangerine Dream e a cena eletrônica alemã."
+          },
+          {
+            "title": "Kraftwerk — Special MTV2 Archive",
+            "url": "https://archive.org/details/kraftwerkspecialmtv2",
+            "type": "Vídeo • Archive.org",
+            "note": "Especial documental sobre o legado do Kling Klang Studio."
+          }
+        ],
+        "mixcloud_url": "https://www.mixcloud.com/voltagem/voltagem-t1-epis%C3%B3dio-3-alemanha-e-o-som-das-m%C3%A1quinas-19741978/",
+        "mixcloud_embed": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fvoltagem%2Fvoltagem-t1-epis%C3%B3dio-3-alemanha-e-o-som-das-m%C3%A1quinas-19741978%2F"
+      },
+      {
+        "code": "EP04",
+        "title": "Episódio 4 — Polifonia e synth-pop (1978–1984)",
+        "title_en": "Episode 4 — Polyphony & Synth-Pop (1978–1984)",
+        "title_es": "Episodio 4 — Polifonía y synth-pop (1978–1984)",
+        "period": "1978–1984",
+        "duration": "~40 min",
+        "cover": "assets/covers/voltagem_t1_EP04_01_The_Cars_Just_What_I_Needed.jpg",
+        "synopsis": "O fim da era de uma nota por vez: em 1978, o Sequential Circuits Prophet-5 une polifonia real e microprocessador para salvar timbres com um clique. O baixo de Moog de Bernie Worrell no funk, o Polymoog de Gary Numan, o futurismo de Tóquio com a Yellow Magic Orchestra e a explosão global do synth-pop britânico.",
+        "synopsis_en": "The end of playing one note at a time: in 1978, the Sequential Circuits Prophet-5 united true polyphony with patch memory. Bernie Worrell’s funk Moog bass, Gary Numan’s Polymoog, Tokyo’s Yellow Magic Orchestra, and the British synth-pop wave.",
+        "synopsis_es": "El fin de tocar una sola nota a la vez: en 1978 el Sequential Circuits Prophet-5 unió polifonía real y memoria de presets. El bajo Moog de Bernie Worrell, el Polymoog de Gary Numan, Yellow Magic Orchestra en Tokio y el estallido del synth-pop.",
+        "synths": [
+          "Sequential Circuits Prophet-5 (1978)",
+          "Oberheim OB-X / OB-Xa",
+          "Minimoog (Funk Bass)",
+          "Polymoog (Vox Humana)",
+          "Yamaha CS-80",
+          "Roland Jupiter-8"
+        ],
+        "note": "",
+        "chapters": [
+          {
+            "label": "Abertura",
+            "time": "1:30",
+            "title": "O fim da era de uma nota por vez: acordes com as duas mãos e presets na memória",
+            "track": ""
+          },
+          {
+            "label": "História 1",
+            "time": "2:30",
+            "title": "1978: Sequential Circuits Prophet-5, Oberheim e o microprocessador",
+            "track": "The Cars — Just What I Needed (1978)"
+          },
+          {
+            "label": "História 2",
+            "time": "2:00",
+            "title": "Funk e groove analógico: Bernie Worrell ('Mago de Woo') no Minimoog",
+            "track": "Parliament — Flash Light (1977/78)"
+          },
+          {
+            "label": "História 3",
+            "time": "2:00",
+            "title": "Gary Numan e o Polymoog: a solidão elétrica chega ao nº 1",
+            "track": "Gary Numan — Cars (1979)"
+          },
+          {
+            "label": "História 4",
+            "time": "2:00",
+            "title": "Tóquio, 1978: Yellow Magic Orchestra e o pop britânico",
+            "track": "Yellow Magic Orchestra — Behind the Mask (1979) • The Human League — Don't You Want Me (1981)"
+          },
+          {
+            "label": "História 5",
+            "time": "1:30",
+            "title": "1983: Eurythmics e New Order dominam o mundo",
+            "track": "Eurythmics — Sweet Dreams (1983) • New Order — Blue Monday (1983)"
+          }
+        ],
+        "sound_examples": [
+          "1 — Acorde gordo polifônico no Prophet-5 (brass/pad analógico)",
+          "2 — Baixo de funk estilo Bernie Worrell ('Flash Light') no Minimoog",
+          "3 — Preset 'Vox Humana' estilo Polymoog (Gary Numan)",
+          "4 — Arpejo rápido polifônico + percussão eletrônica estilo YMO",
+          "5 — Baixo em oitavas sequenciado estilo synth-pop 1983"
+        ],
+        "items": [
+          {
+            "title": "The Cars — Just What I Needed (1978)",
+            "cover": "assets/covers/voltagem_t1_EP04_01_The_Cars_Just_What_I_Needed.jpg"
+          },
+          {
+            "title": "Parliament — Flash Light (1978)",
+            "cover": "assets/covers/voltagem_t1_EP04_02_Parliament_Flash_Light.jpg"
+          },
+          {
+            "title": "Gary Numan — Cars (1979)",
+            "cover": "assets/covers/voltagem_t1_EP04_03_Gary_Numan_Cars.jpg"
+          },
+          {
+            "title": "Yellow Magic Orchestra — Behind the Mask (1979)",
+            "cover": "assets/covers/voltagem_t1_EP04_04_Yellow_Magic_Orchestra_Behind_the_Mask.jpg"
+          },
+          {
+            "title": "The Human League — Don't You Want Me (1981)",
+            "cover": "assets/covers/voltagem_t1_EP04_05_The_Human_League_Dont_You_Want_Me.jpg"
+          },
+          {
+            "title": "Eurythmics — Sweet Dreams (Are Made of This) (1983)",
+            "cover": "assets/covers/voltagem_t1_EP04_06_Eurythmics_Sweet_Dreams.jpg"
+          },
+          {
+            "title": "New Order — Blue Monday (1983)",
+            "cover": "assets/covers/voltagem_t1_EP04_07_New_Order_Blue_Monday.jpg"
+          }
+        ],
+        "photos": [
+          {
+            "src": "assets/voltagem_t1/EP04/Sequential_Circuits_Prophet-5.jpg",
+            "title": "Sequential Circuits Prophet-5",
+            "caption": "Primeiro sintetizador analógico polifônico programável com memória de patches (1978).",
+            "source": "Acervo Pesquisa Voltagem T1",
+            "source_url": "",
+            "license": "Pesquisa Editorial",
+            "origin": "local"
+          },
+          {
+            "src": "assets/voltagem_t1/EP04/Yamaha_CS-80.jpg",
+            "title": "Yamaha CS-80",
+            "caption": "Lendário sintetizador polifônico expressivo com aftertouch polifônico (1977).",
+            "source": "Acervo Pesquisa Voltagem T1",
+            "source_url": "",
+            "license": "Pesquisa Editorial",
+            "origin": "local"
+          },
+          {
+            "src": "assets/voltagem_t1/EP04/pd_Gary_Numan.jpg",
+            "title": "Gary Numan",
+            "caption": "Pioneiro do synth-pop britânico que levou a alienação eletrônica ao topo das paradas em 1979.",
+            "source": "Wikimedia Commons",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Gary_Numan_2011.jpg",
+            "license": "CC BY 2.0",
+            "origin": "commons"
+          },
+          {
+            "src": "assets/voltagem_t1/EP04/pd_Polymoog.jpg",
+            "title": "Moog Polymoog",
+            "caption": "Sintetizador polifônico imortalizado pelo preset 'Vox Humana' de Gary Numan em 'Cars' (1979).",
+            "source": "Wikimedia Commons",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Moog_Polymoog_Synthesizer.jpg",
+            "license": "CC BY 2.0",
+            "origin": "commons"
+          },
+          {
+            "src": "assets/voltagem_t1/EP04/pd_Oberheim_OB-Xa.jpg",
+            "title": "Oberheim OB-Xa",
+            "caption": "Clássico polifônico analógico famoso pelos timbres encorpados de brass e pads.",
+            "source": "Wikimedia Commons",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Oberheim_OB-Xa_Internals.jpg",
+            "license": "CC BY-SA 4.0",
+            "origin": "commons"
+          },
+          {
+            "src": "assets/voltagem_t1/EP04/pd_Yellow_Magic_Orchestra.jpg",
+            "title": "Yellow Magic Orchestra (1981)",
+            "caption": "Ryuichi Sakamoto, Haruomi Hosono e Yukihiro Takahashi anteciparam o pop eletrônico global desde Tóquio.",
+            "source": "Wikimedia Commons",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Yellow_Magic_Orchestra_YMO_(1981_Press_Photo).jpg",
+            "license": "Public domain",
+            "origin": "commons"
+          },
+          {
+            "src": "assets/voltagem_t1/EP04/archive_oberheim_xpander_manual.jpg",
+            "title": "Manual Original Oberheim",
+            "caption": "Documentação histórica da linha polifônica analógica Oberheim. Acervo Archive.org.",
+            "source": "Archive.org",
+            "source_url": "https://archive.org/details/synthmanual-oberheim-xpander-owners-manual",
+            "license": "Acervo Histórico / Archive.org",
+            "origin": "archive"
+          },
+          {
+            "src": "assets/voltagem_t1/EP04/archive_prophet5_manual.jpg",
+            "title": "Manual Original Sequential Circuits Prophet-5 (1978)",
+            "caption": "Manual do primeiro sintetizador polifônico programável com memória de patches. Acervo Archive.org.",
+            "source": "Archive.org",
+            "source_url": "https://archive.org/details/synthmanual-sequential-circuits-prophet-5-owners-manual",
+            "license": "Acervo Histórico / Archive.org",
+            "origin": "archive"
+          }
+        ],
+        "videos": [
+          {
+            "id": "1acVKBsctrw",
+            "title": "Sequential Prophet-5: a história da revolução polifônica",
+            "channel": "Sequential (Oficial)",
+            "note": "Dave Smith e músicos contando como o Prophet-5 mudou o estúdio e o palco em 1978."
+          },
+          {
+            "id": "IeiTd5QWO7E",
+            "title": "Os timbres de sintetizador de Bernie Worrell no Parliament-Funkadelic",
+            "channel": "Reverb",
+            "note": "Recriação detalhada do baixo de Minimoog que substituiu o baixo elétrico em 'Flash Light'."
+          },
+          {
+            "id": "piyvI1EoBHI",
+            "title": "Yellow Magic Orchestra — Live at the Greek Theatre (1979)",
+            "channel": "ALFA MUSIC (Oficial)",
+            "note": "Registro histórico de 1979 da YMO ao vivo com parede de sintetizadores analógicos."
+          },
+          {
+            "id": "Bxe4hqYk1mc",
+            "title": "That Gary Numan Synth — a história do Polymoog e 'Vox Humana'",
+            "channel": "Alex Ball",
+            "note": "Como o preset Vox Humana moldou a sonoridade fria e icônica de 'Cars'."
+          }
+        ],
+        "archive_refs": [
+          {
+            "title": "Sequential Circuits Prophet-5 Owner's Manual",
+            "url": "https://archive.org/details/synthmanual-sequential-circuits-prophet-5-owners-manual",
+            "type": "Manual • Archive.org",
+            "note": "Manual original completo do lendário polifônico de 5 vozes da Sequential Circuits."
+          },
+          {
+            "title": "Oberheim Xpander Owner's Manual",
+            "url": "https://archive.org/details/synthmanual-oberheim-xpander-owners-manual",
+            "type": "Manual • Archive.org",
+            "note": "Documentação original da engenharia analógica polifônica de Tom Oberheim."
+          },
+          {
+            "title": "Smash Hits (1980) — A explosão synth-pop nas revistas",
+            "url": "https://archive.org/details/smash-hits-1980-10-16",
+            "type": "Revista • Archive.org",
+            "note": "Acervo de época retratando Gary Numan e o nascimento da cultura synth-pop."
+          }
+        ],
+        "mixcloud_url": "https://www.mixcloud.com/voltagem/voltagem-t1-epis%C3%B3dio-4-polifonia-e-synth-pop-19781984/",
+        "mixcloud_embed": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fvoltagem%2Fvoltagem-t1-epis%C3%B3dio-4-polifonia-e-synth-pop-19781984%2F"
+      },
+      {
+        "code": "EP05",
+        "title": "Episódio 5 — A revolução digital (1979–1992)",
+        "title_en": "Episode 5 — The Digital Revolution (1979–1992)",
+        "title_es": "Episodio 5 — La revolución digital (1979–1992)",
+        "period": "1979–1992",
+        "duration": "~40 min",
+        "cover": "assets/covers/voltagem_t1_EP05_01_Kate_Bush_Running_Up_That_Hill.jpg",
+        "synopsis": "A corrente elétrica contínua dá lugar aos zeros e uns: samplers milionários como Fairlight CMI e Synclavier, as baterias eletrônicas LinnDrum e TR-808, a febre mundial da síntese FM com o Yamaha DX7 (1983) e o milagre diplomático do protocolo MIDI que conectou marcas rivais na NAMM de 1983.",
+        "synopsis_en": "Continuous voltage gives way to binary silicon: $25,000 Fairlight CMI samplers, LinnDrum and TR-808 drum machines, the 200,000-unit Yamaha DX7 FM boom (1983), and the diplomatic miracle of MIDI linking rival brands.",
+        "synopsis_es": "El voltaje continuo da paso al silicio binario: samplers Fairlight CMI, cajas de ritmos LinnDrum y TR-808, el fenómeno global del Yamaha DX7 (1983) y el milagro diplomático del protocolo MIDI uniendo marcas competidoras.",
+        "synths": [
+          "Fairlight CMI (1979)",
+          "Synclavier",
+          "LinnDrum (1982)",
+          "Roland TR-808 (1980)",
+          "Yamaha DX7 (1983)",
+          "Protocolo MIDI 1.0 (1983)"
+        ],
+        "note": "",
+        "chapters": [
+          {
+            "label": "Abertura",
+            "time": "1:30",
+            "title": "1983: vidro, silício e a virada do analógico para o chip digital",
+            "track": ""
+          },
+          {
+            "label": "História 1",
+            "time": "2:30",
+            "title": "Fairlight CMI (1979) e Synclavier: o sonho do sampler em disquete",
+            "track": "Kate Bush — Running Up That Hill (1985)"
+          },
+          {
+            "label": "História 2",
+            "time": "2:00",
+            "title": "Roland TR-808 (1980) e LinnDrum (1982): a bateria sem baterista",
+            "track": "Marvin Gaye — Sexual Healing (1982)"
+          },
+          {
+            "label": "História 3",
+            "time": "2:00",
+            "title": "Yamaha DX7 (1983): a febre da síntese FM de John Chowning",
+            "track": "a-ha — Take On Me (1985) • Eurythmics — Sweet Dreams (1983)"
+          },
+          {
+            "label": "História 4",
+            "time": "2:00",
+            "title": "NAMM 1983: Dave Smith, Ikutaro Kakehashi e o protocolo MIDI",
+            "track": "New Order — Blue Monday (1983)"
+          },
+          {
+            "label": "História 5",
+            "time": "1:30",
+            "title": "Do synth-pop às workstations digitais (1987–1992)",
+            "track": "Depeche Mode — Enjoy the Silence (1990)"
+          }
+        ],
+        "sound_examples": [
+          "5A — Orchestra Hit estilo Fairlight CMI (8-bit)",
+          "5B — Comparação rápida LinnDrum vs. Roland TR-808",
+          "5C — Piano elétrico FM (E.PIANO 1) e baixo metálico do Yamaha DX7",
+          "5D — Sequência de baixo, arpejo e bateria sincronizados via MIDI em tempo real"
+        ],
+        "items": [
+          {
+            "title": "Kate Bush — Running Up That Hill (1985)",
+            "cover": "assets/covers/voltagem_t1_EP05_01_Kate_Bush_Running_Up_That_Hill.jpg"
+          },
+          {
+            "title": "Marvin Gaye — Sexual Healing (1982)",
+            "cover": "assets/covers/voltagem_t1_EP05_02_Marvin_Gaye_Sexual_Healing.jpg"
+          },
+          {
+            "title": "a-ha — Take On Me (1985)",
+            "cover": "assets/covers/voltagem_t1_EP05_03_a_ha_Take_On_Me.jpg"
+          },
+          {
+            "title": "Eurythmics — Sweet Dreams (Are Made of This) (1983)",
+            "cover": "assets/covers/voltagem_t1_EP05_04_Eurythmics_Sweet_Dreams.jpg"
+          },
+          {
+            "title": "New Order — Blue Monday (1983)",
+            "cover": "assets/covers/voltagem_t1_EP05_05_New_Order_Blue_Monday.jpg"
+          },
+          {
+            "title": "Depeche Mode — Enjoy the Silence (1990)",
+            "cover": "assets/covers/voltagem_t1_EP05_06_Depeche_Mode_Enjoy_the_Silence.jpg"
+          }
+        ],
+        "photos": [
+          {
+            "src": "assets/voltagem_t1/EP05/pd_MIDI_5pin.jpg",
+            "title": "Conector MIDI 5 Pinos",
+            "caption": "O padrão universal de 1983 que permitiu a sintetizadores de marcas rivais conversarem entre si.",
+            "source": "Wikimedia Commons",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Gameport_midi_cable.jpg",
+            "license": "Public domain",
+            "origin": "commons"
+          },
+          {
+            "src": "assets/voltagem_t1/EP05/pd_Fairlight_CMI.jpg",
+            "title": "Fairlight CMI-IIx",
+            "caption": "Estação digital australiana de 1979 com tela CRT e caneta óptica que inventou o sampling moderno.",
+            "source": "Wikimedia Commons",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Fairlight_CMI-IIx.jpg",
+            "license": "CC BY-SA 4.0",
+            "origin": "commons"
+          },
+          {
+            "src": "assets/voltagem_t1/EP05/pd_LinnDrum.jpg",
+            "title": "LinnDrum — Folheto Original",
+            "caption": "Bateria eletrônica com samples digitais criada por Roger Linn (1982).",
+            "source": "Wikimedia Commons",
+            "source_url": "https://commons.wikimedia.org/wiki/File:LinnDrum_digital_drum_machine_brochure_page_1.jpg",
+            "license": "CC BY-SA 3.0",
+            "origin": "commons"
+          },
+          {
+            "src": "assets/voltagem_t1/EP05/pd_Yamaha_DX7.jpg",
+            "title": "Yamaha DX7",
+            "caption": "O sintetizador digital FM de 1983 que vendeu mais de 200 mil unidades e definiu os anos 80.",
+            "source": "Wikimedia Commons",
+            "source_url": "https://commons.wikimedia.org/wiki/File:YAMAHA_DX7.jpg",
+            "license": "Public domain",
+            "origin": "commons"
+          },
+          {
+            "src": "assets/voltagem_t1/EP05/archive_midi_1_spec.jpg",
+            "title": "Especificação Oficial MIDI 1.0",
+            "caption": "Documento técnico do protocolo MIDI 1.0 criado por Dave Smith e Ikutaro Kakehashi (1983).",
+            "source": "Archive.org",
+            "source_url": "https://archive.org/details/Complete_MIDI_1.0_Detailed_Specification_96-1-3",
+            "license": "Acervo Histórico / Archive.org",
+            "origin": "archive"
+          },
+          {
+            "src": "assets/voltagem_t1/EP05/archive_fairlight_cmi_manual.jpg",
+            "title": "Manual Original Fairlight CMI",
+            "caption": "Manual do Fairlight CMI (Computer Musical Instrument), pioneiro do sampling digital em 1979.",
+            "source": "Archive.org",
+            "source_url": "https://archive.org/details/synthmanual-fairlight-cmi-page-r-owners-manual",
+            "license": "Acervo Histórico / Archive.org",
+            "origin": "archive"
+          },
+          {
+            "src": "assets/voltagem_t1/EP05/archive_linndrum_manual.jpg",
+            "title": "Manual Original LinnDrum (1982)",
+            "caption": "Manual oficial da bateria eletrônica digital LinnDrum projetada por Roger Linn.",
+            "source": "Archive.org",
+            "source_url": "https://archive.org/details/synthmanual-linndrum-owners-manual",
+            "license": "Acervo Histórico / Archive.org",
+            "origin": "archive"
+          }
+        ],
+        "videos": [
+          {
+            "id": "am0GBuS_7cE",
+            "title": "Peter Vogel demonstra o Fairlight CMI (1980)",
+            "channel": "Arquivo Fairlight",
+            "note": "O co-criador australiano mostrando a caneta óptica e o sampling em 1980."
+          },
+          {
+            "id": "Q1Ha0MMT0aA",
+            "title": "Yamaha DX7 — o sintetizador que definiu os anos 80",
+            "channel": "Polyphonic",
+            "note": "Como a síntese FM cristalina conquistou mais de 200 mil músicos e aposentou analógicos."
+          },
+          {
+            "id": "-_Qcc5sy0CE",
+            "title": "Como as baterias eletrônicas de Roger Linn moldaram cinco décadas",
+            "channel": "Loop Kitchen",
+            "note": "A revolução da Linn LM-1 e da LinnDrum na música pop de Prince a Marvin Gaye."
+          },
+          {
+            "id": "Mu8lHX-xuSg",
+            "title": "John Chowning: a descoberta da síntese FM e o nascimento do DX7",
+            "channel": "Anthony Marinelli",
+            "note": "Entrevista com o próprio pesquisador de Stanford que inventou a síntese FM."
+          }
+        ],
+        "archive_refs": [
+          {
+            "title": "Fairlight CMI Page R Owner's Manual",
+            "url": "https://archive.org/details/synthmanual-fairlight-cmi-page-r-owners-manual",
+            "type": "Manual • Archive.org",
+            "note": "Documentação original do revolucionário sequenciador Page R do Fairlight CMI."
+          },
+          {
+            "title": "LinnDrum Owner's Manual (1982)",
+            "url": "https://archive.org/details/synthmanual-linndrum-owners-manual",
+            "type": "Manual • Archive.org",
+            "note": "Manual oficial de programação da bateria digital LinnDrum."
+          },
+          {
+            "title": "Complete MIDI 1.0 Detailed Specification",
+            "url": "https://archive.org/details/Complete_MIDI_1.0_Detailed_Specification_96-1-3",
+            "type": "Especificação • Archive.org",
+            "note": "O documento técnico que padronizou a comunicação entre instrumentos eletrônicos."
+          },
+          {
+            "title": "Yamaha DX7 Voicing Program Manual (1984)",
+            "url": "https://archive.org/details/YRM103",
+            "type": "Manual • Archive.org",
+            "note": "Documentação de programação de operadores e algoritmos FM do DX7."
+          }
+        ],
+        "mixcloud_url": "https://www.mixcloud.com/voltagem/voltagem-t1-epis%C3%B3dio-5-a-revolu%C3%A7%C3%A3o-digital-19791992/",
+        "mixcloud_embed": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fvoltagem%2Fvoltagem-t1-epis%C3%B3dio-5-a-revolu%C3%A7%C3%A3o-digital-19791992%2F"
+      },
+      {
+        "code": "EP06",
+        "title": "Episódio 6 — Caixas de ritmo, house e techno (1980–1989)",
+        "title_en": "Episode 6 — Drum Machines, House & Techno (1980–1989)",
+        "title_es": "Episodio 6 — Cajas de ritmos, house y techno (1980–1989)",
+        "period": "1980–1989",
+        "duration": "~40 min",
+        "cover": "assets/covers/voltagem_t1_EP06_01_Afrika_Bambaataa_Planet_Rock.jpg",
+        "synopsis": "Os maiores clássicos da pista nasceram de 'fracassos comerciais' vendidos em liquidação: a Roland TR-808 no Bronx de Afrika Bambaataa, o pulso 4x4 da TR-909 no Chicago House, o acidente ácido da TB-303 com o Phuture, o futurismo dos Belleville Three no Detroit Techno e o piano do Korg M1 na explosão rave de 1989.",
+        "synopsis_en": "Club history’s greatest icons were born as commercial flops sold on clearance: the Roland TR-808 in the Bronx, TR-909 4x4 Chicago House, the happy accident of the TB-303 in Acid House, Detroit Techno’s Belleville Three, and the Korg M1 rave explosion.",
+        "synopsis_es": "Los mayores iconos de la pista nacieron como fracasos comerciales de liquidación: la Roland TR-808 en el Bronx, la TR-909 en el Chicago House, el accidente ácido de la TB-303, el Detroit Techno y el piano del Korg M1 en 1989.",
+        "synths": [
+          "Roland TR-808 (1980)",
+          "Roland TB-303 (1981)",
+          "Roland TR-909 (1983)",
+          "Korg M1 (1988)",
+          "Samplers Akai"
+        ],
+        "note": "",
+        "chapters": [
+          {
+            "label": "Abertura",
+            "time": "1:30",
+            "title": "Quando o 'fracasso comercial' cai nos porões e vira revolução na pista",
+            "track": ""
+          },
+          {
+            "label": "História 1",
+            "time": "2:30",
+            "title": "Bronx, 1982: Afrika Bambaataa, a TR-808 e 'Planet Rock'",
+            "track": "Afrika Bambaataa & The Soulsonic Force — Planet Rock (1982)"
+          },
+          {
+            "label": "História 2",
+            "time": "2:00",
+            "title": "Chicago House: o pulso 4x4, Frankie Knuckles e a Roland TR-909",
+            "track": "Frankie Knuckles / Jamie Principle — Your Love (1987)"
+          },
+          {
+            "label": "História 3",
+            "time": "2:00",
+            "title": "O acidente da Roland TB-303: Phuture cria o Acid House e cruza o Atlântico",
+            "track": "Phuture — Acid Tracks (1987) • 808 State — Pacific State (1989)"
+          },
+          {
+            "label": "História 4",
+            "time": "2:00",
+            "title": "Detroit Techno: Juan Atkins, Derrick May e Kevin Saunderson",
+            "track": "Rhythim Is Rhythim — Strings of Life (1987) • Inner City — Good Life (1988)"
+          },
+          {
+            "label": "História 5",
+            "time": "1:30",
+            "title": "1989: samplers, Korg M1 e a explosão rave",
+            "track": "Black Box — Ride on Time (1989)"
+          }
+        ],
+        "sound_examples": [
+          "6A — Bumbo sub-grave longo da Roland TR-808 com cowbell",
+          "6B — Linha de Roland TB-303 abrindo filtro e ressonância (Acid)",
+          "6C — Piano brilhante estilo Korg M1 tocando acordes de house"
+        ],
+        "items": [
+          {
+            "title": "Afrika Bambaataa — Planet Rock (1982)",
+            "cover": "assets/covers/voltagem_t1_EP06_01_Afrika_Bambaataa_Planet_Rock.jpg"
+          },
+          {
+            "title": "Frankie Knuckles — Your Love (1987)",
+            "cover": "assets/covers/voltagem_t1_EP06_02_Frankie_Knuckles_Your_Love.jpg"
+          },
+          {
+            "title": "Phuture — Acid Tracks (1987)",
+            "cover": "assets/covers/voltagem_t1_EP06_03_Phuture_Acid_Tracks.jpg"
+          },
+          {
+            "title": "808 State — Pacific State (1989)",
+            "cover": "assets/covers/voltagem_t1_EP06_04_808_State_Pacific_State.jpg"
+          },
+          {
+            "title": "Rhythim Is Rhythim — Strings of Life (1987)",
+            "cover": "assets/covers/voltagem_t1_EP06_05_Rhythim_Is_Rhythim_Strings_of_Life.jpg"
+          },
+          {
+            "title": "Inner City — Good Life (1988)",
+            "cover": "assets/covers/voltagem_t1_EP06_06_Inner_City_Good_Life.jpg"
+          },
+          {
+            "title": "Black Box — Ride on Time (1989)",
+            "cover": "assets/covers/voltagem_t1_EP06_07_Black_Box_Ride_on_Time.jpg"
+          }
+        ],
+        "photos": [
+          {
+            "src": "assets/voltagem_t1/EP06/Juan_Atkins.jpg",
+            "title": "Juan Atkins",
+            "caption": "Um dos 'Belleville Three', pioneiro do Detroit Techno e da fusão futurista entre máquinas e soul.",
+            "source": "Acervo Pesquisa Voltagem T1",
+            "source_url": "",
+            "license": "Pesquisa Editorial",
+            "origin": "local"
+          },
+          {
+            "src": "assets/voltagem_t1/EP06/pd_Korg_M1.jpg",
+            "title": "Korg M1 Workstation",
+            "caption": "Workstation digital de 1988 famosa pelo timbre 'Piano 16' que dominou a house music e a rave.",
+            "source": "Wikimedia Commons",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Korg_M1_(2017-02-10_22.06.29_by_deepsonic).jpg",
+            "license": "CC BY 2.0",
+            "origin": "commons"
+          },
+          {
+            "src": "assets/voltagem_t1/EP06/pd_Roland_TB-303.jpg",
+            "title": "Roland TB-303 Bass Line",
+            "caption": "Projetado para substituir baixistas, tornou-se o coração borbulhante do Acid House.",
+            "source": "Wikimedia Commons",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Old_Roland_TB-303_(2163385152).jpg",
+            "license": "CC BY-SA 2.0",
+            "origin": "commons"
+          },
+          {
+            "src": "assets/voltagem_t1/EP06/pd_Roland_TR-808.jpg",
+            "title": "Roland TR-808",
+            "caption": "Bateria eletrônica analógica (1980) cujo bumbo sub-grave moldou o hip-hop, electro e funk carioca.",
+            "source": "Wikimedia Commons",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Roland_TR-808_(large).jpg",
+            "license": "CC BY-SA 2.0",
+            "origin": "commons"
+          },
+          {
+            "src": "assets/voltagem_t1/EP06/pd_Roland_TR-909.jpg",
+            "title": "Roland TR-909",
+            "caption": "Caixa de ritmos híbrida (analógica + pratos digitais) que definiu a batida 4x4 do House e Techno.",
+            "source": "Wikimedia Commons",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Roland_TR-909.jpg",
+            "license": "CC BY-SA 3.0",
+            "origin": "commons"
+          },
+          {
+            "src": "assets/voltagem_t1/EP06/archive_roland_tb303_manual.jpg",
+            "title": "Manual Original Roland TB-303",
+            "caption": "Manual do Bass Line Roland TB-303 (1981), cujo uso subversivo originou o Acid House em Chicago.",
+            "source": "Archive.org",
+            "source_url": "https://archive.org/details/synthmanual-roland-tb-303-owners-manual",
+            "license": "Acervo Histórico / Archive.org",
+            "origin": "archive"
+          },
+          {
+            "src": "assets/voltagem_t1/EP06/archive_roland_tr808_manual.jpg",
+            "title": "Manual Original Roland TR-808",
+            "caption": "Manual da Roland TR-808 Rhythm Composer (1980), base do electro, hip-hop e funk carioca.",
+            "source": "Archive.org",
+            "source_url": "https://archive.org/details/synthmanual-roland-tr-808-owners-manual",
+            "license": "Acervo Histórico / Archive.org",
+            "origin": "archive"
+          },
+          {
+            "src": "assets/voltagem_t1/EP06/archive_roland_tr909_manual.jpg",
+            "title": "Manual Original Roland TR-909",
+            "caption": "Manual da bateria eletrônica híbrida Roland TR-909, motor do Chicago House e Detroit Techno.",
+            "source": "Archive.org",
+            "source_url": "https://archive.org/details/synthmanual-roland-tr-909-owners-manual",
+            "license": "Acervo Histórico / Archive.org",
+            "origin": "archive"
+          }
+        ],
+        "videos": [
+          {
+            "id": "LQPrUhW-cGg",
+            "title": "DJ Pierre (Phuture) sobre a Roland TB-303 e a origem de 'Acid Tracks'",
+            "channel": "Reverb",
+            "note": "Relato direto do criador do Acid House sobre torcer os botões da TB-303 em Chicago."
+          },
+          {
+            "id": "pt4aQEXqMRw",
+            "title": "Juan Atkins, Derrick May & Kevin Saunderson em conversa (MOCAD)",
+            "channel": "Museum of Contemporary Art Detroit",
+            "note": "Os três fundadores do Detroit Techno discutindo máquinas, futurismo e identidade."
+          },
+          {
+            "id": "kf2-WLK3gPA",
+            "title": "A história da Roland TB-303 em 12 faixas",
+            "channel": "Captain Pikant",
+            "note": "Como o 'fracasso comercial' da Roland se tornou o som mais reconhecível da eletrônica."
+          },
+          {
+            "id": "PfvGMLkxR1o",
+            "title": "Korg M1 Piano & Organ — os timbres clássicos da House Music",
+            "channel": "Woody Piano Shack",
+            "note": "Demonstração do preset 'Piano 16' que incendiou a cultura rave em 1989."
+          }
+        ],
+        "archive_refs": [
+          {
+            "title": "Roland TR-808 Owner's Manual (1980)",
+            "url": "https://archive.org/details/synthmanual-roland-tr-808-owners-manual",
+            "type": "Manual • Archive.org",
+            "note": "Manual original da bateria analógica mais influente da história."
+          },
+          {
+            "title": "Roland TB-303 Owner's Manual (1981)",
+            "url": "https://archive.org/details/synthmanual-roland-tb-303-owners-manual",
+            "type": "Manual • Archive.org",
+            "note": "Manual do Bass Line que acidentalmente fundou o Acid House."
+          },
+          {
+            "title": "Roland TR-909 Owner's Manual (1983)",
+            "url": "https://archive.org/details/synthmanual-roland-tr-909-owners-manual",
+            "type": "Manual • Archive.org",
+            "note": "Manual da bateria híbrida analógico-digital do House e Techno."
+          },
+          {
+            "title": "260 Drum Machine Patterns (René-Pierre Bardet, 1987)",
+            "url": "https://archive.org/details/260DrumMachinePatterns",
+            "type": "Livro • Archive.org",
+            "note": "Clássico livro de programação rítmica de 1987 usado por produtores da era TR-808/909."
+          }
+        ],
+        "mixcloud_url": "https://www.mixcloud.com/voltagem/voltagem-t1-epis%C3%B3dio-6-caixas-de-ritmo-house-e-techno-19801989/",
+        "mixcloud_embed": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fvoltagem%2Fvoltagem-t1-epis%C3%B3dio-6-caixas-de-ritmo-house-e-techno-19801989%2F"
+      },
+      {
+        "code": "EP07",
+        "title": "Episódio 7 — Brasil sintetizado (1975–1985)",
+        "title_en": "Episode 7 — Synthesized Brazil (1975–1985)",
+        "title_es": "Episodio 7 — Brasil sintetizado (1975–1985)",
+        "period": "1975–1985",
+        "duration": "~40 min",
+        "cover": "assets/covers/voltagem_t1_EP07_01_Azymuth_Linha_do_Horizonte.jpg",
+        "synopsis": "Desmontando o mito de um Brasil só de violão e percussão: mesmo sob taxas alfandegárias proibitivas e reserva de mercado, mestres como José Roberto Bertrami (Azymuth), Lincoln Olivetti, Robson Jorge, Marcos Valle, Tim Maia (Korg Polysix) e Luiz Schiavon (RPM) injetaram malemolência, samba-jazz e soul nos circuitos analógicos.",
+        "synopsis_en": "Dismantling the myth of an acoustic-only Brazil: despite steep import barriers, studio masters like José Roberto Bertrami (Azymuth), Lincoln Olivetti, Robson Jorge, Marcos Valle, Tim Maia, and Luiz Schiavon (RPM) infused Brazilian swing into analog circuits.",
+        "synopsis_es": "Desmontando el mito de un Brasil solo acústico: pese a las barreras aduaneras, maestros como José Roberto Bertrami (Azymuth), Lincoln Olivetti, Robson Jorge, Marcos Valle, Tim Maia y Luiz Schiavon (RPM) inyectaron swing brasileño a los circuitos analógicos.",
+        "synths": [
+          "ARP 2600",
+          "Minimoog",
+          "Fender Rhodes",
+          "Oberheim OB-X",
+          "Korg Polysix (Ensemble)",
+          "Roland Juno-106",
+          "Prophet-5"
+        ],
+        "note": "",
+        "chapters": [
+          {
+            "label": "Abertura",
+            "time": "1:30",
+            "title": "O mito do Brasil 'só violão e percussão' e a engenhosidade sob reserva de mercado",
+            "track": ""
+          },
+          {
+            "label": "História 1",
+            "time": "2:30",
+            "title": "José Roberto Bertrami e o Azymuth (1975–1979): ARP 2600, Moog e Oberheim",
+            "track": "Azymuth — Linha do Horizonte (1975) • Jazz Carnival (1979)"
+          },
+          {
+            "label": "História 2",
+            "time": "2:00",
+            "title": "Rita Lee, Lincoln Olivetti e Robson Jorge (1980–1982)",
+            "track": "Rita Lee — Lança Perfume (1980) • Robson Jorge & Lincoln Olivetti — Aleluia (1982)"
+          },
+          {
+            "label": "História 3",
+            "time": "2:00",
+            "title": "Marcos Valle e o boogie praiano de 'Estrelar' (1983)",
+            "track": "Marcos Valle — Estrelar (1983)"
+          },
+          {
+            "label": "História 4",
+            "time": "2:00",
+            "title": "Tim Maia e Marcos Augusto no Korg Polysix (1983)",
+            "track": "Tim Maia — Descobridor dos Sete Mares (1983)"
+          },
+          {
+            "label": "História 5",
+            "time": "1:30",
+            "title": "São Paulo, 1985: Luiz Schiavon e o RPM levam os synths às arenas",
+            "track": "RPM — Olhar 43 (1985)"
+          }
+        ],
+        "sound_examples": [
+          "7A — Acordes de Fender Rhodes com solo de ARP 2600 / Minimoog estilo Bertrami",
+          "7B — Baixo de Minimoog com metais sintetizados de Oberheim estilo Olivetti",
+          "7C — Pad analógico com efeito Ensemble do Korg Polysix (Tim Maia)",
+          "7D — Synth brass analógico estilo Roland Juno-106 / Prophet-5 (RPM)"
+        ],
+        "items": [
+          {
+            "title": "Azymuth — Linha do Horizonte (1975)",
+            "cover": "assets/covers/voltagem_t1_EP07_01_Azymuth_Linha_do_Horizonte.jpg"
+          },
+          {
+            "title": "Azymuth — Jazz Carnival (1979)",
+            "cover": "assets/covers/voltagem_t1_EP07_02_Azymuth_Jazz_Carnival.jpg"
+          },
+          {
+            "title": "Rita Lee — Lança Perfume (1980)",
+            "cover": "assets/covers/voltagem_t1_EP07_03_Rita_Lee_Lanca_Perfume.jpg"
+          },
+          {
+            "title": "Robson Jorge & Lincoln Olivetti — Aleluia (1982)",
+            "cover": "assets/covers/voltagem_t1_EP07_04_Robson_Jorge_Lincoln_Olivetti_Aleluia.jpg"
+          },
+          {
+            "title": "Marcos Valle — Estrelar (1983)",
+            "cover": "assets/covers/voltagem_t1_EP07_05_Marcos_Valle_Estrelar.jpg"
+          },
+          {
+            "title": "Tim Maia — Descobridor dos Sete Mares (1983)",
+            "cover": "assets/covers/voltagem_t1_EP07_06_Tim_Maia_Descobridor_dos_Sete_Mares.jpg"
+          },
+          {
+            "title": "RPM — Olhar 43 (1985)",
+            "cover": "assets/covers/voltagem_t1_EP07_07_RPM_Olhar_43.jpg"
+          }
+        ],
+        "photos": [
+          {
+            "src": "assets/voltagem_t1/EP07/Azymuth.jpg",
+            "title": "Azymuth",
+            "caption": "Trio carioca criador do 'Samba Doido', unindo Fender Rhodes, ARP 2600 e Minimoog desde os anos 70.",
+            "source": "Acervo Pesquisa Voltagem T1",
+            "source_url": "",
+            "license": "Pesquisa Editorial",
+            "origin": "local"
+          },
+          {
+            "src": "assets/voltagem_t1/EP07/Jos_Roberto_Bertrami.jpg",
+            "title": "José Roberto Bertrami",
+            "caption": "Tecladista e visionário do Azymuth, pioneiro no uso de sintetizadores analógicos na música brasileira.",
+            "source": "Acervo Pesquisa Voltagem T1",
+            "source_url": "",
+            "license": "Pesquisa Editorial",
+            "origin": "local"
+          },
+          {
+            "src": "assets/voltagem_t1/EP07/Lincoln_Olivetti.jpg",
+            "title": "Lincoln Olivetti",
+            "caption": "Arranjador, tecladista e produtor conhecido como 'O Mago do Pop' brasileiro nos anos 70 e 80.",
+            "source": "Acervo Pesquisa Voltagem T1",
+            "source_url": "",
+            "license": "Pesquisa Editorial",
+            "origin": "local"
+          },
+          {
+            "src": "assets/voltagem_t1/EP07/Luiz_Schiavon.jpg",
+            "title": "Luiz Schiavon",
+            "caption": "Tecladista e arquiteto sonoro do RPM, referência no uso de Juno-106, Prophet-5 e DX7 no Brasil.",
+            "source": "Acervo Pesquisa Voltagem T1",
+            "source_url": "",
+            "license": "Pesquisa Editorial",
+            "origin": "local"
+          },
+          {
+            "src": "assets/voltagem_t1/EP07/Marcos_Valle.jpg",
+            "title": "Marcos Valle",
+            "caption": "Levou o Minimoog e o boogie futurista para a MPB em clássicos como 'Mentira' (1973) e 'Estrelar' (1983).",
+            "source": "Acervo Pesquisa Voltagem T1",
+            "source_url": "",
+            "license": "Pesquisa Editorial",
+            "origin": "local"
+          },
+          {
+            "src": "assets/voltagem_t1/EP07/RPM_banda.jpg",
+            "title": "RPM",
+            "caption": "Fenômeno do BRock dos anos 80 cuja assinatura sonora nascia da parede de teclados de Luiz Schiavon.",
+            "source": "Acervo Pesquisa Voltagem T1",
+            "source_url": "",
+            "license": "Pesquisa Editorial",
+            "origin": "local"
+          },
+          {
+            "src": "assets/voltagem_t1/EP07/Rita_Lee.jpg",
+            "title": "Rita Lee",
+            "caption": "Com o Tutti Frutti e depois com Roberto de Carvalho e Lincoln Olivetti, trouxe Moog e synths ao rock/pop BR.",
+            "source": "Acervo Pesquisa Voltagem T1",
+            "source_url": "",
+            "license": "Pesquisa Editorial",
+            "origin": "local"
+          },
+          {
+            "src": "assets/voltagem_t1/EP07/Tim_Maia.jpg",
+            "title": "Tim Maia",
+            "caption": "Incorporou Minimoog e Korg Polysix em sua fase disco/soul ('Sossego' e 'Descobridor dos Sete Mares').",
+            "source": "Acervo Pesquisa Voltagem T1",
+            "source_url": "",
+            "license": "Pesquisa Editorial",
+            "origin": "local"
+          },
+          {
+            "src": "assets/voltagem_t1/EP07/pd_ARP_2600.jpg",
+            "title": "ARP 2600",
+            "caption": "Sintetizador semi-modular versátil muito utilizado por José Roberto Bertrami (Azymuth) e Stevie Wonder.",
+            "source": "Wikimedia Commons",
+            "source_url": "https://commons.wikimedia.org/wiki/File:ARP_2600,_Energo_2011.jpg",
+            "license": "CC BY-SA 2.0",
+            "origin": "commons"
+          },
+          {
+            "src": "assets/voltagem_t1/EP07/pd_Korg_Polysix.jpg",
+            "title": "Korg Polysix",
+            "caption": "Polifônico analógico de 6 vozes célebre pelo efeito Ensemble ouvido em Tim Maia (1983).",
+            "source": "Wikimedia Commons",
+            "source_url": "https://commons.wikimedia.org/wiki/File:KORG_Polysix.png",
+            "license": "CC BY-SA 3.0",
+            "origin": "commons"
+          },
+          {
+            "src": "assets/voltagem_t1/EP07/pd_Roland_Juno-106.jpg",
+            "title": "Roland Juno-106 em Estúdio",
+            "caption": "Polifônico acessível com chorus analógico icônico, omnipresente no pop e BRock de 1984–85.",
+            "source": "Wikimedia Commons",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Odyssey,_Juno,_CS-50_@_Sarlacc_Studios.jpg",
+            "license": "CC BY-SA 2.0",
+            "origin": "commons"
+          },
+          {
+            "src": "assets/voltagem_t1/EP07/archive_arp2600_manual.jpg",
+            "title": "Manual Original ARP 2600",
+            "caption": "Manual do sintetizador semi-modular ARP 2600, instrumento-assinatura de José Roberto Bertrami (Azymuth).",
+            "source": "Archive.org",
+            "source_url": "https://archive.org/details/synthmanual-arp-2600-owners-manual",
+            "license": "Acervo Histórico / Archive.org",
+            "origin": "archive"
+          },
+          {
+            "src": "assets/voltagem_t1/EP07/archive_korg_polysix_manual.jpg",
+            "title": "Manual Original Korg Polysix",
+            "caption": "Manual do Korg Polysix (1981), célebre pelo efeito Ensemble ouvido em 'Descobridor dos Sete Mares' (Tim Maia).",
+            "source": "Archive.org",
+            "source_url": "https://archive.org/details/synthmanual-korg-polysix-owners-manual",
+            "license": "Acervo Histórico / Archive.org",
+            "origin": "archive"
+          },
+          {
+            "src": "assets/voltagem_t1/EP07/archive_roland_juno106_manual.jpg",
+            "title": "Manual Original Roland Juno-106 (1984)",
+            "caption": "Manual do Roland Juno-106, um dos sintetizadores mais presentes no rock e pop brasileiro dos anos 80.",
+            "source": "Archive.org",
+            "source_url": "https://archive.org/details/synthmanual-roland-juno-106-owners-manual",
+            "license": "Acervo Histórico / Archive.org",
+            "origin": "archive"
+          }
+        ],
+        "videos": [
+          {
+            "id": "uUfZ0KgEtCY",
+            "title": "Marcos Valle e o Sintetizador Brasileiro",
+            "channel": "Claquete de Papel",
+            "note": "Mini-documentário sobre o uso pioneiro de sintetizadores por Marcos Valle na MPB."
+          },
+          {
+            "id": "KYucnNitiD4",
+            "title": "Quem foi Lincoln Olivetti, a máquina de fazer sucessos",
+            "channel": "Nexo Jornal",
+            "note": "A história do arranjador que revolucionou o som pop e eletrônico nos estúdios cariocas."
+          },
+          {
+            "id": "VmrdoAIz-7Q",
+            "title": "Lincoln Olivetti em estúdio com DJ Memê produzindo Lulu Santos",
+            "channel": "Arquivo de Estúdio",
+            "note": "Registro raro de bastidores mostrando Lincoln Olivetti operando teclados e arranjos."
+          },
+          {
+            "id": "Ej_TXTmsWaI",
+            "title": "Especial Luiz Schiavon — RPM, teclados e sintetizadores no BRock",
+            "channel": "Júlio Ettore",
+            "note": "Entrevistas e bastidores da arquitetura de teclados do RPM nos anos 80."
+          }
+        ],
+        "archive_refs": [
+          {
+            "title": "ARP 2600 Owner's Manual",
+            "url": "https://archive.org/details/synthmanual-arp-2600-owners-manual",
+            "type": "Manual • Archive.org",
+            "note": "Manual do sintetizador semi-modular célebre nas mãos de José Roberto Bertrami."
+          },
+          {
+            "title": "Korg Polysix Owner's Manual",
+            "url": "https://archive.org/details/synthmanual-korg-polysix-owners-manual",
+            "type": "Manual • Archive.org",
+            "note": "Manual do Korg Polysix e do seu icônico circuito Ensemble."
+          },
+          {
+            "title": "Roland Juno-106 Owner's Manual (1984)",
+            "url": "https://archive.org/details/synthmanual-roland-juno-106-owners-manual",
+            "type": "Manual • Archive.org",
+            "note": "Manual oficial do polifônico analógico que definiu o pop brasileiro de 1984–85."
+          }
+        ],
+        "mixcloud_url": "https://www.mixcloud.com/voltagem/voltagem-t1-epis%C3%B3dio-7-brasil-sintetizado-19751985/",
+        "mixcloud_embed": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fvoltagem%2Fvoltagem-t1-epis%C3%B3dio-7-brasil-sintetizado-19751985%2F"
+      },
+      {
+        "code": "EP08",
+        "title": "Episódio 8 — Dos anos 90 até hoje (1995–2019)",
+        "title_en": "Episode 8 — From the 90s to Today (1995–2019)",
+        "title_es": "Episodio 8 — De los 90 hasta hoy (1995–2019)",
+        "period": "1995–2019",
+        "duration": "~40 min",
+        "cover": "assets/covers/voltagem_t1_EP08_01_Radiohead_Everything_In_Its_Right_Place.jpg",
+        "synopsis": "O paradoxo mais fascinante da jornada centenária: quando plugins VST e wavetables (Massive, Serum) colocaram os sintetizadores mais raros dentro de um notebook, os músicos sentiram falta do botão físico e do imprevisto — disparando o renascimento analógico, a febre modular Eurorack e o estúdio híbrido contemporâneo.",
+        "synopsis_en": "The century’s greatest paradox: just as VST plugins and wavetables put the rarest synths inside a laptop, musicians craved physical knobs and analog imperfection—sparking the Eurorack modular renaissance and today’s hybrid studio.",
+        "synopsis_es": "La paradoja más fascinante: justo cuando los plugins VST y wavetables metieron los sintetizadores más raros en una laptop, los músicos añoraron los potenciómetros físicos, desatando el renacimiento analógico, el Eurorack y el estudio híbrido.",
+        "synths": [
+          "Clavia Nord Lead (1995)",
+          "Access Virus",
+          "Plugins VST (1996)",
+          "NI Massive & Xfer Serum",
+          "Doepfer A-100 Eurorack",
+          "Prophet-5 & Híbridos"
+        ],
+        "note": "",
+        "chapters": [
+          {
+            "label": "Abertura",
+            "time": "1:30",
+            "title": "Tudo cabe num notebook — por que os cabos de verdade voltaram?",
+            "track": ""
+          },
+          {
+            "label": "História 1",
+            "time": "2:30",
+            "title": "Virtual Analog (Nord Lead, Virus) e o nascimento dos plugins VST (1995–1999)",
+            "track": "Radiohead — Everything In Its Right Place (2000)"
+          },
+          {
+            "label": "História 2",
+            "time": "2:00",
+            "title": "Ano 2001: Daft Punk e o coração humano dentro do computador e do vocoder",
+            "track": "Daft Punk — Digital Love (2001)"
+          },
+          {
+            "label": "História 3",
+            "time": "2:00",
+            "title": "A década 'in the box': wavetables, Massive, Serum e emoção sintética",
+            "track": "James Blake — Retrograde (2013) • M83 — Midnight City (2011)"
+          },
+          {
+            "label": "História 4",
+            "time": "2:00",
+            "title": "A volta do analógico e a febre dos modulares Eurorack (Dieter Doepfer)",
+            "track": "Tame Impala — Let It Happen (2015)"
+          },
+          {
+            "label": "História 5",
+            "time": "1:30",
+            "title": "O presente híbrido: analógico, digital e software no mesmo projeto",
+            "track": "Bicep — Glue (2017)"
+          }
+        ],
+        "sound_examples": [
+          "8A — Acorde analógico vs. emulação em plugin VST",
+          "8B — Vocoder estilo Daft Punk sobre acorde sintético",
+          "8C — Modulação de wavetable moderna (do suave ao agressivo)",
+          "8D — Patch generativo de sintetizador modular Eurorack"
+        ],
+        "items": [
+          {
+            "title": "Radiohead — Everything In Its Right Place (2000)",
+            "cover": "assets/covers/voltagem_t1_EP08_01_Radiohead_Everything_In_Its_Right_Place.jpg"
+          },
+          {
+            "title": "Daft Punk — Digital Love (2001)",
+            "cover": "assets/covers/voltagem_t1_EP08_02_Daft_Punk_Digital_Love.jpg"
+          },
+          {
+            "title": "James Blake — Retrograde (2013)",
+            "cover": "assets/covers/voltagem_t1_EP08_03_James_Blake_Retrograde.jpg"
+          },
+          {
+            "title": "M83 — Midnight City (2011)",
+            "cover": "assets/covers/voltagem_t1_EP08_04_M83_Midnight_City.jpg"
+          },
+          {
+            "title": "Tame Impala — Let It Happen (2015)",
+            "cover": "assets/covers/voltagem_t1_EP08_05_Tame_Impala_Let_It_Happen.jpg"
+          },
+          {
+            "title": "Bicep — Glue (2017)",
+            "cover": "assets/covers/voltagem_t1_EP08_06_Bicep_Glue.jpg"
+          }
+        ],
+        "photos": [
+          {
+            "src": "assets/voltagem_t1/EP08/Radiohead.jpg",
+            "title": "Radiohead",
+            "caption": "Em 'Kid A' (2000), a banda reinventou o rock com Prophet-5, Ondes Martenot e manipulação digital.",
+            "source": "Acervo Pesquisa Voltagem T1",
+            "source_url": "",
+            "license": "Pesquisa Editorial",
+            "origin": "local"
+          },
+          {
+            "src": "assets/voltagem_t1/EP08/Tame_Impala.jpg",
+            "title": "Tame Impala",
+            "caption": "Kevin Parker representa o estúdio híbrido contemporâneo, combinando synths vintage Roland/Sequential e DAW.",
+            "source": "Acervo Pesquisa Voltagem T1",
+            "source_url": "",
+            "license": "Pesquisa Editorial",
+            "origin": "local"
+          },
+          {
+            "src": "assets/voltagem_t1/EP08/pd_Clavia_Nord_Lead.jpg",
+            "title": "Clavia Nord Lead",
+            "caption": "Inaugurou a era Virtual Analog em 1995, trazendo controles físicos de volta ao universo digital.",
+            "source": "Wikimedia Commons",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Clavia_Nord_Lead_4_(2014).jpg",
+            "license": "CC BY-SA 3.0",
+            "origin": "commons"
+          },
+          {
+            "src": "assets/voltagem_t1/EP08/pd_Doepfer_A-100_Eurorack.jpg",
+            "title": "Doepfer A-100 (Eurorack)",
+            "caption": "Sistema modular criado por Dieter Doepfer em 1995 que disparou o renascimento analógico.",
+            "source": "Wikimedia Commons",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Doepfer_A-100.jpg",
+            "license": "CC BY 3.0",
+            "origin": "commons"
+          },
+          {
+            "src": "assets/voltagem_t1/EP08/pd_Eurorack_Modular.jpg",
+            "title": "Sintetizador Modular Eurorack",
+            "caption": "O retorno tátil dos cabos de patch e módulos híbridos no século XXI.",
+            "source": "Wikimedia Commons",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Eurorack_Modular_Synthesizer.jpg",
+            "license": "CC BY-SA 4.0",
+            "origin": "commons"
+          },
+          {
+            "src": "assets/voltagem_t1/EP08/archive_doepfer_a100_catalogue.jpg",
+            "title": "Catálogo Doepfer A-100 (Padrão Eurorack)",
+            "caption": "Catálogo do sistema Doepfer A-100 (1995), que estabeleceu o padrão modular Eurorack mundial.",
+            "source": "Archive.org",
+            "source_url": "https://archive.org/details/synthmanual-doepfer-a-100-catalogue",
+            "license": "Acervo Histórico / Archive.org",
+            "origin": "archive"
+          }
+        ],
+        "videos": [
+          {
+            "id": "CpyuqP5r9xU",
+            "title": "Dieter Doepfer: a história e o futuro dos modulares Eurorack",
+            "channel": "DivKid",
+            "note": "O engenheiro alemão explicando como o sistema A-100 criou o padrão modular moderno."
+          },
+          {
+            "id": "DvRv0TlMI5M",
+            "title": "Prophet-5 em 'Everything In Its Right Place' (Radiohead)",
+            "channel": "Alex Ball",
+            "note": "A combinação de analógico vintage e manipulação digital que abriu o século XXI."
+          },
+          {
+            "id": "-tAMM6OAXWE",
+            "title": "Nos bastidores do estúdio híbrido de Tame Impala (Kevin Parker)",
+            "channel": "Mix with the Masters",
+            "note": "Como hardware vintage e produção digital convivem no mesmo fluxo criativo."
+          }
+        ],
+        "archive_refs": [
+          {
+            "title": "Doepfer A-100 Eurorack Catalogue",
+            "url": "https://archive.org/details/synthmanual-doepfer-a-100-catalogue",
+            "type": "Catálogo • Archive.org",
+            "note": "Catálogo do sistema modular A-100 que deu origem ao formato Eurorack."
+          },
+          {
+            "title": "Doepfer A-100 Owner's Manual",
+            "url": "https://archive.org/details/synthmanual-doepfer-a-100-owners-manual",
+            "type": "Manual • Archive.org",
+            "note": "Manual técnico original do ecossistema modular Doepfer."
+          },
+          {
+            "title": "User Manual Clavia Nord Lead 2X",
+            "url": "https://archive.org/details/manualzilla-id-5966028",
+            "type": "Manual • Archive.org",
+            "note": "Documentação da família Nord Lead que inaugurou a síntese Virtual Analog."
+          },
+          {
+            "title": "Modulations: A History of Electronic Music (2000)",
+            "url": "https://archive.org/details/modulationshisto00shap",
+            "type": "Livro • Archive.org",
+            "note": "Panorama editorial da música eletrônica na virada para o século XXI."
+          }
+        ],
+        "mixcloud_url": "https://www.mixcloud.com/voltagem/voltagem-t1-epis%C3%B3dio-8-dos-anos-90-at%C3%A9-hoje-19952019/",
+        "mixcloud_embed": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fvoltagem%2Fvoltagem-t1-epis%C3%B3dio-8-dos-anos-90-at%C3%A9-hoje-19952019%2F"
+      },
+      {
+        "code": "EP09_EXTRA_Brasil",
+        "title": "Episódio 09 EXTRA — A História Completa dos Sintetizadores na Música Brasileira",
+        "title_en": "Episode 09 SPECIAL — The Complete History of Synthesizers in Brazilian Music",
+        "title_es": "Episodio 09 EXTRA — La Historia Completa de los Sintetizadores en la Música Brasileña",
+        "period": "1973–1995+",
+        "duration": "~60 min",
+        "cover": "assets/covers/voltagem_t1_EP09_EXTRA_Brasil_01_Azymuth_Linha_do_Horizonte.jpg",
+        "synopsis": "Especial estendido de encerramento da Temporada 1 (60 minutos, 12 faixas): como a eletricidade aprendeu a falar português em meio à Ditadura e à Reserva de Mercado — do 'Samba Doido' do Azymuth, Marcos Valle, Rita Lee e Tim Maia ao laboratório de Lincoln Olivetti, Guilherme Arantes, Ritchie, Lulu Santos, RPM, Metrô, o sub-grave da TR-808 com DJ Marlboro no funk carioca e o sampling de Fernanda Abreu.",
+        "synopsis_en": "Extended 60-minute Season 1 finale (12 tracks): how electricity learned to speak Portuguese despite import bans — from Azymuth, Marcos Valle, Rita Lee, and Tim Maia to Lincoln Olivetti, Guilherme Arantes, Ritchie, Lulu Santos, RPM, Metrô, DJ Marlboro’s TR-808 Funk Carioca, and Fernanda Abreu.",
+        "synopsis_es": "Especial extendido de cierre de la Temporada 1 (60 minutos, 12 temas): cómo la electricidad aprendió a hablar portugués en plena reserva de mercado — de Azymuth, Marcos Valle, Rita Lee y Tim Maia hasta Lincoln Olivetti, Guilherme Arantes, Ritchie, RPM, Metrô, la TR-808 de DJ Marlboro y Fernanda Abreu.",
+        "synths": [
+          "Minimoog",
+          "ARP 2600",
+          "Sequential Prophet-5",
+          "Yamaha DX7",
+          "Roland Juno-106",
+          "Roland TR-808",
+          "Samplers 90s"
+        ],
+        "note": "",
+        "chapters": [
+          {
+            "label": "Bloco 1",
+            "time": "1:20",
+            "title": "A chegada física: ditadura militar, Reserva de Mercado e técnicos artesanais (CCDB, Sigla, Odeon)",
+            "track": ""
+          },
+          {
+            "label": "Blocos 2–3",
+            "time": "2:25",
+            "title": "Azymuth ('Samba Doido') e Marcos Valle na bossa-funk futurista",
+            "track": "Azymuth — Linha do Horizonte (1975) • Marcos Valle — Mentira (1973)"
+          },
+          {
+            "label": "Blocos 4–5",
+            "time": "2:15",
+            "title": "Psicodelia & Soul Cósmico: Rita Lee & Tutti Frutti e Tim Maia",
+            "track": "Rita Lee — Ovelha Negra (1975) • Tim Maia — Sossego (1978)"
+          },
+          {
+            "label": "Blocos 6–7",
+            "time": "2:25",
+            "title": "Lincoln Olivetti & Robson Jorge ('O Mago do Pop') e Guilherme Arantes",
+            "track": "Robson Jorge & Lincoln Olivetti — Aleluia (1982) • Guilherme Arantes — Cheia de Charme (1985)"
+          },
+          {
+            "label": "Blocos 8–9",
+            "time": "2:00",
+            "title": "A febre do synth-pop: Ritchie ('Menina Veneno') e Lulu Santos",
+            "track": "Ritchie — Menina Veneno (1983) • Lulu Santos — Tempos Modernos (1982)"
+          },
+          {
+            "label": "Blocos 10–11",
+            "time": "2:05",
+            "title": "A catedral de teclados do BRock: RPM (Luiz Schiavon) e Metrô",
+            "track": "RPM — Olhar 43 (1985) • Metrô — Beat Acelerado (1985)"
+          },
+          {
+            "label": "Blocos 12–14",
+            "time": "3:10",
+            "title": "Revolução periférica e legado: DJ Marlboro (TR-808), Fernanda Abreu, Manguebeat e Suba",
+            "track": "DJ Marlboro — Melô da Mulher Feia (1989) • Fernanda Abreu — Rio 40 Graus (1992)"
+          }
+        ],
+        "sound_examples": [
+          "9A — Linha de baixo de Minimoog com pitch-bend elástico",
+          "9B — Solo cortante de Minimoog com filtro ladder",
+          "9C — Acordes staccato e brass percussivo de Prophet-5",
+          "9D — Piano elétrico digital FM cristalino do Yamaha DX7",
+          "9E — Brass analógico encorpado com chorus do Roland Juno-106",
+          "9F — Bumbo sub-grave ressonante da Roland TR-808"
+        ],
+        "items": [
+          {
+            "title": "Azymuth — Linha do Horizonte (1975)",
+            "cover": "assets/covers/voltagem_t1_EP09_EXTRA_Brasil_01_Azymuth_Linha_do_Horizonte.jpg"
+          },
+          {
+            "title": "Marcos Valle — Mentira (1973)",
+            "cover": "assets/covers/voltagem_t1_EP09_EXTRA_Brasil_02_Marcos_Valle_Mentira.jpg"
+          },
+          {
+            "title": "Rita Lee & Tutti Frutti — Ovelha Negra (1975)",
+            "cover": "assets/covers/voltagem_t1_EP09_EXTRA_Brasil_03_Rita_Lee_Ovelha_Negra.jpg"
+          },
+          {
+            "title": "Tim Maia — Sossego (1978)",
+            "cover": "assets/covers/voltagem_t1_EP09_EXTRA_Brasil_04_Tim_Maia_Sossego.jpg"
+          },
+          {
+            "title": "Robson Jorge & Lincoln Olivetti — Aleluia (1982)",
+            "cover": "assets/covers/voltagem_t1_EP09_EXTRA_Brasil_05_Robson_Jorge_Lincoln_Olivetti_Aleluia.jpg"
+          },
+          {
+            "title": "Guilherme Arantes — Cheia de Charme (1985)",
+            "cover": "assets/covers/voltagem_t1_EP09_EXTRA_Brasil_06_Guilherme_Arantes_Cheia_de_Charme.jpg"
+          },
+          {
+            "title": "Ritchie — Menina Veneno (1983)",
+            "cover": "assets/covers/voltagem_t1_EP09_EXTRA_Brasil_07_Ritchie_Menina_Veneno.jpg"
+          },
+          {
+            "title": "Lulu Santos — Tempos Modernos (1982)",
+            "cover": "assets/covers/voltagem_t1_EP09_EXTRA_Brasil_08_Lulu_Santos_Tempos_Modernos.jpg"
+          },
+          {
+            "title": "RPM — Olhar 43 (1985)",
+            "cover": "assets/covers/voltagem_t1_EP09_EXTRA_Brasil_09_RPM_Olhar_43.jpg"
+          },
+          {
+            "title": "Metrô — Beat Acelerado (1985)",
+            "cover": "assets/covers/voltagem_t1_EP09_EXTRA_Brasil_10_Metro_Beat_Acelerado.jpg"
+          },
+          {
+            "title": "DJ Marlboro — Melô da Mulher Feia (1989)",
+            "cover": "assets/covers/voltagem_t1_EP09_EXTRA_Brasil_11_DJ_Marlboro_Melo_da_Mulher_Feia.jpg"
+          },
+          {
+            "title": "Fernanda Abreu — Rio 40 Graus (1992)",
+            "cover": "assets/covers/voltagem_t1_EP09_EXTRA_Brasil_12_Fernanda_Abreu_Rio_40_Graus.jpg"
+          }
+        ],
+        "photos": [
+          {
+            "src": "assets/voltagem_t1/EP09_EXTRA_Brasil/Azymuth.jpg",
+            "title": "Azymuth",
+            "caption": "Trio carioca criador do 'Samba Doido', unindo Fender Rhodes, ARP 2600 e Minimoog desde os anos 70.",
+            "source": "Acervo Pesquisa Voltagem T1",
+            "source_url": "",
+            "license": "Pesquisa Editorial",
+            "origin": "local"
+          },
+          {
+            "src": "assets/voltagem_t1/EP09_EXTRA_Brasil/DJ_Marlboro.jpg",
+            "title": "DJ Marlboro",
+            "caption": "Pioneiro do funk carioca ao introduzir o sub-grave da Roland TR-808 nos bailes do Rio.",
+            "source": "Acervo Pesquisa Voltagem T1",
+            "source_url": "",
+            "license": "Pesquisa Editorial",
+            "origin": "local"
+          },
+          {
+            "src": "assets/voltagem_t1/EP09_EXTRA_Brasil/Fernanda_Abreu.jpg",
+            "title": "Fernanda Abreu",
+            "caption": "Inaugurou a era do sampling, groove eletrônico e pop carioca moderno em 'Rio 40 Graus' (1992).",
+            "source": "Acervo Pesquisa Voltagem T1",
+            "source_url": "",
+            "license": "Pesquisa Editorial",
+            "origin": "local"
+          },
+          {
+            "src": "assets/voltagem_t1/EP09_EXTRA_Brasil/Guilherme_Arantes.jpg",
+            "title": "Guilherme Arantes",
+            "caption": "Mestre das melodias pop brasileiras guiadas por Prophet-5, Oberheim e Yamaha DX7.",
+            "source": "Acervo Pesquisa Voltagem T1",
+            "source_url": "",
+            "license": "Pesquisa Editorial",
+            "origin": "local"
+          },
+          {
+            "src": "assets/voltagem_t1/EP09_EXTRA_Brasil/Jos_Roberto_Bertrami.jpg",
+            "title": "José Roberto Bertrami",
+            "caption": "Tecladista e visionário do Azymuth, pioneiro no uso de sintetizadores analógicos na música brasileira.",
+            "source": "Acervo Pesquisa Voltagem T1",
+            "source_url": "",
+            "license": "Pesquisa Editorial",
+            "origin": "local"
+          },
+          {
+            "src": "assets/voltagem_t1/EP09_EXTRA_Brasil/Lincoln_Olivetti.jpg",
+            "title": "Lincoln Olivetti",
+            "caption": "Arranjador, tecladista e produtor conhecido como 'O Mago do Pop' brasileiro nos anos 70 e 80.",
+            "source": "Acervo Pesquisa Voltagem T1",
+            "source_url": "",
+            "license": "Pesquisa Editorial",
+            "origin": "local"
+          },
+          {
+            "src": "assets/voltagem_t1/EP09_EXTRA_Brasil/Luiz_Schiavon.jpg",
+            "title": "Luiz Schiavon",
+            "caption": "Tecladista e arquiteto sonoro do RPM, referência no uso de Juno-106, Prophet-5 e DX7 no Brasil.",
+            "source": "Acervo Pesquisa Voltagem T1",
+            "source_url": "",
+            "license": "Pesquisa Editorial",
+            "origin": "local"
+          },
+          {
+            "src": "assets/voltagem_t1/EP09_EXTRA_Brasil/Lulu_Santos.jpg",
+            "title": "Lulu Santos",
+            "caption": "Em 'Tempos Modernos' (1982), uniu guitarra pop e arranjos eletrônicos assinados com Liminha.",
+            "source": "Acervo Pesquisa Voltagem T1",
+            "source_url": "",
+            "license": "Pesquisa Editorial",
+            "origin": "local"
+          },
+          {
+            "src": "assets/voltagem_t1/EP09_EXTRA_Brasil/Marcos_Valle.jpg",
+            "title": "Marcos Valle",
+            "caption": "Levou o Minimoog e o boogie futurista para a MPB em clássicos como 'Mentira' (1973) e 'Estrelar' (1983).",
+            "source": "Acervo Pesquisa Voltagem T1",
+            "source_url": "",
+            "license": "Pesquisa Editorial",
+            "origin": "local"
+          },
+          {
+            "src": "assets/voltagem_t1/EP09_EXTRA_Brasil/Metr_banda.jpg",
+            "title": "Metrô",
+            "caption": "Grupo paulistano de synth-pop elegante responsável por 'Beat Acelerado' (1985).",
+            "source": "Acervo Pesquisa Voltagem T1",
+            "source_url": "",
+            "license": "Pesquisa Editorial",
+            "origin": "local"
+          },
+          {
+            "src": "assets/voltagem_t1/EP09_EXTRA_Brasil/Minimoog.jpg",
+            "title": "Minimoog Model D",
+            "caption": "O sintetizador analógico monofônico portátil de 1970 que definiu solos e baixos no mundo todo.",
+            "source": "Acervo Pesquisa Voltagem T1",
+            "source_url": "",
+            "license": "Pesquisa Editorial",
+            "origin": "local"
+          },
+          {
+            "src": "assets/voltagem_t1/EP09_EXTRA_Brasil/RPM_banda.jpg",
+            "title": "RPM",
+            "caption": "Fenômeno do BRock dos anos 80 cuja assinatura sonora nascia da parede de teclados de Luiz Schiavon.",
+            "source": "Acervo Pesquisa Voltagem T1",
+            "source_url": "",
+            "license": "Pesquisa Editorial",
+            "origin": "local"
+          },
+          {
+            "src": "assets/voltagem_t1/EP09_EXTRA_Brasil/Rita_Lee.jpg",
+            "title": "Rita Lee",
+            "caption": "Com o Tutti Frutti e depois com Roberto de Carvalho e Lincoln Olivetti, trouxe Moog e synths ao rock/pop BR.",
+            "source": "Acervo Pesquisa Voltagem T1",
+            "source_url": "",
+            "license": "Pesquisa Editorial",
+            "origin": "local"
+          },
+          {
+            "src": "assets/voltagem_t1/EP09_EXTRA_Brasil/Ritchie.jpg",
+            "title": "Ritchie",
+            "caption": "Ícone do synth-pop brasileiro em 1983 com 'Menina Veneno' e timbres marcantes de sintetizadores.",
+            "source": "Acervo Pesquisa Voltagem T1",
+            "source_url": "",
+            "license": "Pesquisa Editorial",
+            "origin": "local"
+          },
+          {
+            "src": "assets/voltagem_t1/EP09_EXTRA_Brasil/Roland_TR-808.jpg",
+            "title": "Roland TR-808",
+            "caption": "Bateria eletrônica analógica (1980) cujo bumbo sub-grave moldou o hip-hop, electro e funk carioca.",
+            "source": "Acervo Pesquisa Voltagem T1",
+            "source_url": "",
+            "license": "Pesquisa Editorial",
+            "origin": "local"
+          },
+          {
+            "src": "assets/voltagem_t1/EP09_EXTRA_Brasil/Sequential_Circuits_Prophet-5.jpg",
+            "title": "Sequential Circuits Prophet-5",
+            "caption": "Primeiro sintetizador analógico polifônico programável com memória de patches (1978).",
+            "source": "Acervo Pesquisa Voltagem T1",
+            "source_url": "",
+            "license": "Pesquisa Editorial",
+            "origin": "local"
+          },
+          {
+            "src": "assets/voltagem_t1/EP09_EXTRA_Brasil/Tim_Maia.jpg",
+            "title": "Tim Maia",
+            "caption": "Incorporou Minimoog e Korg Polysix em sua fase disco/soul ('Sossego' e 'Descobridor dos Sete Mares').",
+            "source": "Acervo Pesquisa Voltagem T1",
+            "source_url": "",
+            "license": "Pesquisa Editorial",
+            "origin": "local"
+          },
+          {
+            "src": "assets/voltagem_t1/EP09_EXTRA_Brasil/Yamaha_DX7.jpg",
+            "title": "Yamaha DX7",
+            "caption": "O sintetizador digital FM de 1983 que vendeu mais de 200 mil unidades e definiu os anos 80.",
+            "source": "Acervo Pesquisa Voltagem T1",
+            "source_url": "",
+            "license": "Pesquisa Editorial",
+            "origin": "local"
+          }
+        ],
+        "videos": [
+          {
+            "id": "YWtprv72TWQ",
+            "title": "Documentário: Lincoln Olivetti — O Mago do Pop Brasileiro",
+            "channel": "Arquivo Documental BR",
+            "note": "Teaser/lançamento do documentário dedicado ao mestre dos sintetizadores no Brasil."
+          },
+          {
+            "id": "xo-qAe3Eyo4",
+            "title": "O legado sonoro de José Roberto Bertrami (Azymuth)",
+            "channel": "DiGi2 Filmes",
+            "note": "Tributo à genialidade harmônica e eletrônica do fundador do Azymuth."
+          },
+          {
+            "id": "0UQmpHFKNvw",
+            "title": "Ritchie — Menina Veneno (Clipe Original de 1983)",
+            "channel": "Arquivo TV 1983",
+            "note": "O marco visual e sonoro da febre do synth-pop brasileiro em 1983."
+          }
+        ],
+        "archive_refs": [
+          {
+            "title": "Moog Minimoog Schematics",
+            "url": "https://archive.org/details/Moog_MiniMoog_Schematics",
+            "type": "Esquemático • Archive.org",
+            "note": "Diagramas eletrônicos essenciais para a manutenção artesanal de synths no Brasil dos anos 70/80."
+          },
+          {
+            "title": "Roland TR-808 Service Notes (1983)",
+            "url": "https://archive.org/details/synthmanual-roland-tr-808-service-notes",
+            "type": "Notas Técnicas • Archive.org",
+            "note": "Circuitos originais da bateria eletrônica que fundou o Miami Bass e o Funk Carioca."
+          },
+          {
+            "title": "Sequential Circuits Prophet-5 Service Manual",
+            "url": "https://archive.org/details/synthmanual-sequential-circuits-prophet-5-service-manual",
+            "type": "Manual Técnico • Archive.org",
+            "note": "Documentação do polifônico favorito de Guilherme Arantes, Lincoln Olivetti e Luiz Schiavon."
+          }
+        ],
+        "mixcloud_url": "https://www.mixcloud.com/voltagem/voltagem-t1-epis%C3%B3dio-09-extra-a-hist%C3%B3ria-completa-dos-sintetizadores-na-m%C3%BAsica-brasileira/",
+        "mixcloud_embed": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fvoltagem%2Fvoltagem-t1-epis%C3%B3dio-09-extra-a-hist%C3%B3ria-completa-dos-sintetizadores-na-m%C3%BAsica-brasileira%2F"
+      }
+    ],
+    "mixcloud_profile": "https://www.mixcloud.com/voltagem/"
+  },
+  {
+    "id": "voltagem_t2",
+    "title": "Voltagem — Temporada 2: Gravadoras & Indústria Musical",
+    "subtitle": "Da Tin Pan Alley ao Algoritmo do Streaming (5 Episódios)",
+    "lang": "PT-BR & EN",
+    "legal_mode": "mixcloud_youtube",
+    "badge": "Áudio-Série Documental & Musical",
+    "description": "Os bastidores do show business: como as grandes gravadoras nasceram, dominaram o vinil, a era da MTV e do CD, sofreram com o Napster/MP3 e se reinventaram na economia de TikTok e streaming.",
+    "episodes": [
+      {
+        "code": "EP01",
+        "title": "Episódio 1 — Da Partitura à Corporação (1890–1949)",
+        "cover": "assets/covers/voltagem_t2_EP01_01_Scott_Joplin_Maple_Leaf_Rag.jpg",
+        "items": [
+          {
+            "title": "Scott Joplin Maple Leaf Rag",
+            "cover": "assets/covers/voltagem_t2_EP01_01_Scott_Joplin_Maple_Leaf_Rag.jpg"
+          },
+          {
+            "title": "Enrico Caruso Vesti la giubba",
+            "cover": "assets/covers/voltagem_t2_EP01_02_Enrico_Caruso_Vesti_la_giubba.jpg"
+          },
+          {
+            "title": "Mamie Smith Crazy Blues",
+            "cover": "assets/covers/voltagem_t2_EP01_03_Mamie_Smith_Crazy_Blues.jpg"
+          },
+          {
+            "title": "Bessie Smith Downhearted Blues",
+            "cover": "assets/covers/voltagem_t2_EP01_04_Bessie_Smith_Downhearted_Blues.jpg"
+          },
+          {
+            "title": "Louis Armstrong West End Blues",
+            "cover": "assets/covers/voltagem_t2_EP01_05_Louis_Armstrong_West_End_Blues.jpg"
+          },
+          {
+            "title": "Duke Ellington Mood Indigo",
+            "cover": "assets/covers/voltagem_t2_EP01_06_Duke_Ellington_Mood_Indigo.jpg"
+          },
+          {
+            "title": "Bing Crosby White Christmas",
+            "cover": ""
+          },
+          {
+            "title": "Benny Goodman Sing Sing Sing",
+            "cover": "assets/covers/voltagem_t2_EP01_08_Benny_Goodman_Sing_Sing_Sing.jpg"
+          },
+          {
+            "title": "Glenn Miller In The Mood",
+            "cover": "assets/covers/voltagem_t2_EP01_09_Glenn_Miller_In_The_Mood.jpg"
+          },
+          {
+            "title": "Frank Sinatra All or Nothing at All",
+            "cover": "assets/covers/voltagem_t2_EP01_10_Frank_Sinatra_All_or_Nothing_at_All.jpg"
+          },
+          {
+            "title": "Billie Holiday Strange Fruit",
+            "cover": "assets/covers/voltagem_t2_EP01_11_Billie_Holiday_Strange_Fruit.jpg"
+          },
+          {
+            "title": "Nat King Cole Route 66",
+            "cover": "assets/covers/voltagem_t2_EP01_12_Nat_King_Cole_Route_66.jpg"
+          }
+        ]
+      },
+      {
+        "code": "EP02",
+        "title": "Episódio 2 — A Fábrica de Ídolos e o Reinado do Vinil (1950–1977)",
+        "cover": "assets/covers/voltagem_t2_EP02_01_Elvis_Presley_Heartbreak_Hotel.jpg",
+        "items": [
+          {
+            "title": "Elvis Presley Heartbreak Hotel",
+            "cover": "assets/covers/voltagem_t2_EP02_01_Elvis_Presley_Heartbreak_Hotel.jpg"
+          },
+          {
+            "title": "Chuck Berry Johnny B Goode",
+            "cover": "assets/covers/voltagem_t2_EP02_02_Chuck_Berry_Johnny_B_Goode.jpg"
+          },
+          {
+            "title": "The Supremes Baby Love",
+            "cover": "assets/covers/voltagem_t2_EP02_03_The_Supremes_Baby_Love.jpg"
+          },
+          {
+            "title": "The Temptations My Girl",
+            "cover": "assets/covers/voltagem_t2_EP02_04_The_Temptations_My_Girl.jpg"
+          },
+          {
+            "title": "Marvin Gaye I Heard It Through the Grapevine",
+            "cover": "assets/covers/voltagem_t2_EP02_05_Marvin_Gaye_I_Heard_It_Through_the_Grapevine.jpg"
+          },
+          {
+            "title": "The Beatles I Want To Hold Your Hand",
+            "cover": "assets/covers/voltagem_t2_EP02_06_The_Beatles_I_Want_To_Hold_Your_Hand.jpg"
+          },
+          {
+            "title": "The Rolling Stones Satisfaction",
+            "cover": "assets/covers/voltagem_t2_EP02_07_The_Rolling_Stones_Satisfaction.jpg"
+          },
+          {
+            "title": "Led Zeppelin Whole Lotta Love",
+            "cover": "assets/covers/voltagem_t2_EP02_08_Led_Zeppelin_Whole_Lotta_Love.jpg"
+          },
+          {
+            "title": "Stevie Wonder Superstition",
+            "cover": "assets/covers/voltagem_t2_EP02_09_Stevie_Wonder_Superstition.jpg"
+          },
+          {
+            "title": "Pink Floyd Money",
+            "cover": "assets/covers/voltagem_t2_EP02_10_Pink_Floyd_Money.jpg"
+          },
+          {
+            "title": "Eagles Hotel California",
+            "cover": "assets/covers/voltagem_t2_EP02_11_Eagles_Hotel_California.jpg"
+          },
+          {
+            "title": "Fleetwood Mac Go Your Own Way",
+            "cover": "assets/covers/voltagem_t2_EP02_12_Fleetwood_Mac_Go_Your_Own_Way.jpg"
+          }
+        ]
+      },
+      {
+        "code": "EP03",
+        "title": "Episódio 3 — A Era do CD, MTV e os Megablockbusters (1978–1998)",
+        "cover": "assets/covers/voltagem_t2_EP03_01_The_Buggles_Video_Killed_The_Radio_Star.jpg",
+        "items": [
+          {
+            "title": "The Buggles Video Killed The Radio Star",
+            "cover": "assets/covers/voltagem_t2_EP03_01_The_Buggles_Video_Killed_The_Radio_Star.jpg"
+          },
+          {
+            "title": "Duran Duran Hungry Like The Wolf",
+            "cover": "assets/covers/voltagem_t2_EP03_02_Duran_Duran_Hungry_Like_The_Wolf.jpg"
+          },
+          {
+            "title": "Michael Jackson Billie Jean",
+            "cover": "assets/covers/voltagem_t2_EP03_03_Michael_Jackson_Billie_Jean.jpg"
+          },
+          {
+            "title": "Michael Jackson Thriller",
+            "cover": "assets/covers/voltagem_t2_EP03_04_Michael_Jackson_Thriller.jpg"
+          },
+          {
+            "title": "Dire Straits Money For Nothing",
+            "cover": "assets/covers/voltagem_t2_EP03_05_Dire_Straits_Money_For_Nothing.jpg"
+          },
+          {
+            "title": "Peter Gabriel Sledgehammer",
+            "cover": "assets/covers/voltagem_t2_EP03_06_Peter_Gabriel_Sledgehammer.jpg"
+          },
+          {
+            "title": "Madonna Like A Prayer",
+            "cover": "assets/covers/voltagem_t2_EP03_07_Madonna_Like_A_Prayer.jpg"
+          },
+          {
+            "title": "Guns N Roses November Rain",
+            "cover": "assets/covers/voltagem_t2_EP03_08_Guns_N_Roses_November_Rain.jpg"
+          },
+          {
+            "title": "Nirvana Smells Like Teen Spirit",
+            "cover": "assets/covers/voltagem_t2_EP03_09_Nirvana_Smells_Like_Teen_Spirit.jpg"
+          },
+          {
+            "title": "Whitney Houston I Will Always Love You",
+            "cover": "assets/covers/voltagem_t2_EP03_10_Whitney_Houston_I_Will_Always_Love_You.jpg"
+          },
+          {
+            "title": "Alanis Morissette You Oughta Know",
+            "cover": "assets/covers/voltagem_t2_EP03_11_Alanis_Morissette_You_Oughta_Know.jpg"
+          },
+          {
+            "title": "Celine Dion My Heart Will Go On",
+            "cover": "assets/covers/voltagem_t2_EP03_12_Celine_Dion_My_Heart_Will_Go_On.jpg"
+          }
+        ]
+      },
+      {
+        "code": "EP04",
+        "title": "Episódio 4 — O Choque Digital e os Contratos 360° (1999–2014)",
+        "cover": "assets/covers/voltagem_t2_EP04_01_Metallica_I_Disappear.jpg",
+        "items": [
+          {
+            "title": "Metallica I Disappear",
+            "cover": "assets/covers/voltagem_t2_EP04_01_Metallica_I_Disappear.jpg"
+          },
+          {
+            "title": "The Offspring Original Prankster",
+            "cover": "assets/covers/voltagem_t2_EP04_02_The_Offspring_Original_Prankster.jpg"
+          },
+          {
+            "title": "OutKast Hey Ya",
+            "cover": "assets/covers/voltagem_t2_EP04_03_OutKast_Hey_Ya.jpg"
+          },
+          {
+            "title": "Gnarls Barkley Crazy",
+            "cover": "assets/covers/voltagem_t2_EP04_04_Gnarls_Barkley_Crazy.jpg"
+          },
+          {
+            "title": "Robbie Williams Feel",
+            "cover": "assets/covers/voltagem_t2_EP04_05_Robbie_Williams_Feel.jpg"
+          },
+          {
+            "title": "Jay Z Empire State Of Mind",
+            "cover": "assets/covers/voltagem_t2_EP04_06_Jay_Z_Empire_State_Of_Mind.jpg"
+          },
+          {
+            "title": "Arctic Monkeys I Bet You Look Good On The Dancefloor",
+            "cover": "assets/covers/voltagem_t2_EP04_07_Arctic_Monkeys_I_Bet_You_Look_Good_On_The_Dancefloor.jpg"
+          },
+          {
+            "title": "Radiohead 15 Step",
+            "cover": "assets/covers/voltagem_t2_EP04_08_Radiohead_15_Step.jpg"
+          },
+          {
+            "title": "The Black Eyed Peas I Gotta Feeling",
+            "cover": "assets/covers/voltagem_t2_EP04_09_The_Black_Eyed_Peas_I_Gotta_Feeling.jpg"
+          },
+          {
+            "title": "Katy Perry Teenage Dream",
+            "cover": "assets/covers/voltagem_t2_EP04_10_Katy_Perry_Teenage_Dream.jpg"
+          },
+          {
+            "title": "Lady Gaga Bad Romance",
+            "cover": "assets/covers/voltagem_t2_EP04_11_Lady_Gaga_Bad_Romance.jpg"
+          },
+          {
+            "title": "Adele Rolling In The Deep",
+            "cover": "assets/covers/voltagem_t2_EP04_12_Adele_Rolling_In_The_Deep.jpg"
+          }
+        ]
+      },
+      {
+        "code": "EP05",
+        "title": "Episódio 5 — Algoritmos, Streaming e o Novo Artista Autônomo (2015–Hoje)",
+        "cover": "assets/covers/voltagem_t2_EP05_01_Drake_Gods_Plan.jpg",
+        "items": [
+          {
+            "title": "Drake Gods Plan",
+            "cover": "assets/covers/voltagem_t2_EP05_01_Drake_Gods_Plan.jpg"
+          },
+          {
+            "title": "The Weeknd Blinding Lights",
+            "cover": ""
+          },
+          {
+            "title": "Billie Eilish bad guy",
+            "cover": "assets/covers/voltagem_t2_EP05_03_Billie_Eilish_bad_guy.jpg"
+          },
+          {
+            "title": "Lil Nas X Old Town Road",
+            "cover": "assets/covers/voltagem_t2_EP05_04_Lil_Nas_X_Old_Town_Road.jpg"
+          },
+          {
+            "title": "Olivia Rodrigo drivers license",
+            "cover": "assets/covers/voltagem_t2_EP05_05_Olivia_Rodrigo_drivers_license.jpg"
+          },
+          {
+            "title": "Dua Lipa Levitating",
+            "cover": "assets/covers/voltagem_t2_EP05_06_Dua_Lipa_Levitating.jpg"
+          },
+          {
+            "title": "Fleetwood Mac Dreams",
+            "cover": "assets/covers/voltagem_t2_EP05_07_Fleetwood_Mac_Dreams.jpg"
+          },
+          {
+            "title": "Kate Bush Running Up That Hill",
+            "cover": "assets/covers/voltagem_t2_EP05_08_Kate_Bush_Running_Up_That_Hill.jpg"
+          },
+          {
+            "title": "Bruce Springsteen Born to Run",
+            "cover": "assets/covers/voltagem_t2_EP05_09_Bruce_Springsteen_Born_to_Run.jpg"
+          },
+          {
+            "title": "Taylor Swift Anti Hero",
+            "cover": "assets/covers/voltagem_t2_EP05_10_Taylor_Swift_Anti_Hero.jpg"
+          },
+          {
+            "title": "Bad Bunny Titi Me Pregunto",
+            "cover": "assets/covers/voltagem_t2_EP05_11_Bad_Bunny_Titi_Me_Pregunto.jpg"
+          },
+          {
+            "title": "Harry Styles As It Was",
+            "cover": "assets/covers/voltagem_t2_EP05_12_Harry_Styles_As_It_Was.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "radio_br",
+    "title": "História do Rádio Musical — Brasil",
+    "subtitle": "Da Era de Ouro ao Jabá, Guerra do FM e Streaming (8 Episódios)",
+    "lang": "PT-BR",
+    "legal_mode": "mixcloud_youtube",
+    "badge": "Série Especial Brasil",
+    "description": "Bastidores das rádios brasileiras: Era de Ouro no Rio, guerra de audiência dos anos 80/90 em SP e RJ, locução acelerada, brasileiros em Portugal, redes nacionais, rádios de políticos e histórias reais de jabá e recordes de execução.",
+    "episodes": [
+      {
+        "code": "EP01",
+        "title": "Episódio 1 — A Voz no Ar e o Nascimento do Rádio Comercial (1906–1939)",
+        "cover": "assets/covers/radio_br_EP01_01_Francisco_Alves_A_Voz_do_Violao.jpg",
+        "items": [
+          {
+            "title": "Francisco Alves A Voz do Violao",
+            "cover": "assets/covers/radio_br_EP01_01_Francisco_Alves_A_Voz_do_Violao.jpg"
+          },
+          {
+            "title": "Bing Crosby Where the Blue of the Night",
+            "cover": "assets/covers/radio_br_EP01_02_Bing_Crosby_Where_the_Blue_of_the_Night.jpg"
+          },
+          {
+            "title": "Noel Rosa Conversa de Botequim",
+            "cover": "assets/covers/radio_br_EP01_03_Noel_Rosa_Conversa_de_Botequim.jpg"
+          },
+          {
+            "title": "Carmen Miranda Ta hi",
+            "cover": ""
+          },
+          {
+            "title": "Benny Goodman Sing Sing Sing",
+            "cover": "assets/covers/radio_br_EP01_05_Benny_Goodman_Sing_Sing_Sing.jpg"
+          },
+          {
+            "title": "Orlando Silva Carinhoso",
+            "cover": "assets/covers/radio_br_EP01_06_Orlando_Silva_Carinhoso.jpg"
+          },
+          {
+            "title": "Billie Holiday Summertime",
+            "cover": "assets/covers/radio_br_EP01_07_Billie_Holiday_Summertime.jpg"
+          },
+          {
+            "title": "Glenn Miller In The Mood",
+            "cover": "assets/covers/radio_br_EP01_08_Glenn_Miller_In_The_Mood.jpg"
+          },
+          {
+            "title": "Francisco Alves Aquarela do Brasil",
+            "cover": "assets/covers/radio_br_EP01_09_Francisco_Alves_Aquarela_do_Brasil.jpg"
+          }
+        ]
+      },
+      {
+        "code": "EP02",
+        "title": "Ondas & Bastidores: A História do Rádio Musical",
+        "cover": "assets/covers/radio_br_EP02_01_Orlando_Silva_Aos_Pes_da_Cruz.jpg",
+        "items": [
+          {
+            "title": "Orlando Silva Aos Pes da Cruz",
+            "cover": "assets/covers/radio_br_EP02_01_Orlando_Silva_Aos_Pes_da_Cruz.jpg"
+          },
+          {
+            "title": "Dalva de Oliveira Tudo Acabado",
+            "cover": "assets/covers/radio_br_EP02_02_Dalva_de_Oliveira_Tudo_Acabado.jpg"
+          },
+          {
+            "title": "Emilinha Borba Chiquita Bacana",
+            "cover": "assets/covers/radio_br_EP02_03_Emilinha_Borba_Chiquita_Bacana.jpg"
+          },
+          {
+            "title": "Bill Haley Rock Around the Clock",
+            "cover": "assets/covers/radio_br_EP02_04_Bill_Haley_Rock_Around_the_Clock.jpg"
+          },
+          {
+            "title": "Chuck Berry Maybellene",
+            "cover": "assets/covers/radio_br_EP02_05_Chuck_Berry_Maybellene.jpg"
+          },
+          {
+            "title": "Elvis Presley Heartbreak Hotel",
+            "cover": "assets/covers/radio_br_EP02_06_Elvis_Presley_Heartbreak_Hotel.jpg"
+          },
+          {
+            "title": "Little Richard Tutti Frutti",
+            "cover": "assets/covers/radio_br_EP02_07_Little_Richard_Tutti_Frutti.jpg"
+          },
+          {
+            "title": "Cauby Peixoto Conceicao",
+            "cover": "assets/covers/radio_br_EP02_08_Cauby_Peixoto_Conceicao.jpg"
+          },
+          {
+            "title": "Joao Gilberto Chega de Saudade",
+            "cover": "assets/covers/radio_br_EP02_09_Joao_Gilberto_Chega_de_Saudade.jpg"
+          }
+        ]
+      },
+      {
+        "code": "EP03",
+        "title": "Episódio 3 — O Rock no Dial, Rádios Piratas e a Chegada da FM (1960–1977)",
+        "cover": "assets/covers/radio_br_EP03_01_The_Beatles_She_Loves_You.jpg",
+        "items": [
+          {
+            "title": "The Beatles She Loves You",
+            "cover": "assets/covers/radio_br_EP03_01_The_Beatles_She_Loves_You.jpg"
+          },
+          {
+            "title": "The Rolling Stones Satisfaction",
+            "cover": "assets/covers/radio_br_EP03_02_The_Rolling_Stones_Satisfaction.jpg"
+          },
+          {
+            "title": "Roberto Carlos Quero Que Va Tudo Pro Inferno",
+            "cover": "assets/covers/radio_br_EP03_03_Roberto_Carlos_Quero_Que_Va_Tudo_Pro_Inferno.jpg"
+          },
+          {
+            "title": "The Who My Generation",
+            "cover": "assets/covers/radio_br_EP03_04_The_Who_My_Generation.jpg"
+          },
+          {
+            "title": "Os Mutantes A Minha Menina",
+            "cover": "assets/covers/radio_br_EP03_05_Os_Mutantes_A_Minha_Menina.jpg"
+          },
+          {
+            "title": "Tim Maia Nao Quero Dinheiro",
+            "cover": "assets/covers/radio_br_EP03_06_Tim_Maia_Nao_Quero_Dinheiro.jpg"
+          },
+          {
+            "title": "Queen Bohemian Rhapsody",
+            "cover": "assets/covers/radio_br_EP03_07_Queen_Bohemian_Rhapsody.jpg"
+          },
+          {
+            "title": "Rita Lee Agora So Falta Voce",
+            "cover": "assets/covers/radio_br_EP03_08_Rita_Lee_Agora_So_Falta_Voce.jpg"
+          },
+          {
+            "title": "Donna Summer I Feel Love",
+            "cover": "assets/covers/radio_br_EP03_09_Donna_Summer_I_Feel_Love.jpg"
+          }
+        ]
+      },
+      {
+        "code": "EP04",
+        "title": "Episódio 4 — A Guerra das FMs de SP e Rio: Bastidores, Sabotagem e Jabá (1978–1989)",
+        "cover": "assets/covers/radio_br_EP04_01_The_Police_Every_Breath_You_Take.jpg",
+        "items": [
+          {
+            "title": "The Police Every Breath You Take",
+            "cover": "assets/covers/radio_br_EP04_01_The_Police_Every_Breath_You_Take.jpg"
+          },
+          {
+            "title": "Blitz Voce Nao Soube Me Amar",
+            "cover": "assets/covers/radio_br_EP04_02_Blitz_Voce_Nao_Soube_Me_Amar.jpg"
+          },
+          {
+            "title": "Michael Jackson Billie Jean",
+            "cover": "assets/covers/radio_br_EP04_03_Michael_Jackson_Billie_Jean.jpg"
+          },
+          {
+            "title": "Legiao Urbana Sera",
+            "cover": "assets/covers/radio_br_EP04_04_Legiao_Urbana_Sera.jpg"
+          },
+          {
+            "title": "A-ha Take On Me",
+            "cover": "assets/covers/radio_br_EP04_05_A-ha_Take_On_Me.jpg"
+          },
+          {
+            "title": "Titas Policia",
+            "cover": "assets/covers/radio_br_EP04_06_Titas_Policia.jpg"
+          },
+          {
+            "title": "Madonna Like a Virgin",
+            "cover": "assets/covers/radio_br_EP04_07_Madonna_Like_a_Virgin.jpg"
+          },
+          {
+            "title": "Os Paralamas do Sucesso Meu Erro",
+            "cover": "assets/covers/radio_br_EP04_08_Os_Paralamas_do_Sucesso_Meu_Erro.jpg"
+          },
+          {
+            "title": "Tears for Fears Everybody Wants to Rule the World",
+            "cover": "assets/covers/radio_br_EP04_09_Tears_for_Fears_Everybody_Wants_to_Rule_the_World.jpg"
+          }
+        ]
+      },
+      {
+        "code": "EP05",
+        "title": "Ondas & Bastidores: A História do Rádio Musical",
+        "cover": "assets/covers/radio_br_EP05_01_Zeze_Di_Camargo_e_Luciano_E_O_Amor.jpg",
+        "items": [
+          {
+            "title": "Zeze Di Camargo e Luciano E O Amor",
+            "cover": "assets/covers/radio_br_EP05_01_Zeze_Di_Camargo_e_Luciano_E_O_Amor.jpg"
+          },
+          {
+            "title": "Daniela Mercury O Canto Da Cidade",
+            "cover": "assets/covers/radio_br_EP05_02_Daniela_Mercury_O_Canto_Da_Cidade.jpg"
+          },
+          {
+            "title": "Raca Negra Cheia De Manias",
+            "cover": "assets/covers/radio_br_EP05_03_Raca_Negra_Cheia_De_Manias.jpg"
+          },
+          {
+            "title": "Mamonas Assassinas Pelados Em Santos",
+            "cover": "assets/covers/radio_br_EP05_04_Mamonas_Assassinas_Pelados_Em_Santos.jpg"
+          },
+          {
+            "title": "Shakira Estoy Aqui",
+            "cover": "assets/covers/radio_br_EP05_05_Shakira_Estoy_Aqui.jpg"
+          },
+          {
+            "title": "Skank Garota Nacional",
+            "cover": "assets/covers/radio_br_EP05_06_Skank_Garota_Nacional.jpg"
+          },
+          {
+            "title": "Alanis Morissette Ironic",
+            "cover": "assets/covers/radio_br_EP05_07_Alanis_Morissette_Ironic.jpg"
+          },
+          {
+            "title": "So Pra Contrariar Depois Do Prazer",
+            "cover": "assets/covers/radio_br_EP05_08_So_Pra_Contrariar_Depois_Do_Prazer.jpg"
+          },
+          {
+            "title": "Backstreet Boys I Want It That Way",
+            "cover": "assets/covers/radio_br_EP05_09_Backstreet_Boys_I_Want_It_That_Way.jpg"
+          }
+        ]
+      },
+      {
+        "code": "EP06",
+        "title": "Roteiro Completo de Produção — Episódio 06",
+        "cover": "assets/covers/radio_br_EP06_01_Linkin_Park_In_The_End.jpg",
+        "items": [
+          {
+            "title": "Linkin Park In The End",
+            "cover": "assets/covers/radio_br_EP06_01_Linkin_Park_In_The_End.jpg"
+          },
+          {
+            "title": "Charlie Brown Jr Papo Reto",
+            "cover": "assets/covers/radio_br_EP06_02_Charlie_Brown_Jr_Papo_Reto.jpg"
+          },
+          {
+            "title": "Audioslave Like A Stone",
+            "cover": "assets/covers/radio_br_EP06_03_Audioslave_Like_A_Stone.jpg"
+          },
+          {
+            "title": "Pitty Equalize",
+            "cover": "assets/covers/radio_br_EP06_04_Pitty_Equalize.jpg"
+          },
+          {
+            "title": "Green Day Boulevard Of Broken Dreams",
+            "cover": "assets/covers/radio_br_EP06_05_Green_Day_Boulevard_Of_Broken_Dreams.jpg"
+          },
+          {
+            "title": "Cesar Menotti e Fabiano Leilao",
+            "cover": "assets/covers/radio_br_EP06_06_Cesar_Menotti_e_Fabiano_Leilao.jpg"
+          },
+          {
+            "title": "Coldplay Viva La Vida",
+            "cover": "assets/covers/radio_br_EP06_07_Coldplay_Viva_La_Vida.jpg"
+          },
+          {
+            "title": "Luan Santana Meteoro",
+            "cover": "assets/covers/radio_br_EP06_08_Luan_Santana_Meteoro.jpg"
+          },
+          {
+            "title": "Michel Telo Ai Se Eu Te Pego",
+            "cover": "assets/covers/radio_br_EP06_09_Michel_Telo_Ai_Se_Eu_Te_Pego.jpg"
+          }
+        ]
+      },
+      {
+        "code": "EP07",
+        "title": "Episódio 7 — Streaming, Rádio Visual e o Novo Jabá Digital (2013–2020)",
+        "cover": "assets/covers/radio_br_EP07_01_Daft_Punk_Pharrell_Williams_Get_Lucky.jpg",
+        "items": [
+          {
+            "title": "Daft Punk Pharrell Williams Get Lucky",
+            "cover": "assets/covers/radio_br_EP07_01_Daft_Punk_Pharrell_Williams_Get_Lucky.jpg"
+          },
+          {
+            "title": "Anitta Show Das Poderosas",
+            "cover": "assets/covers/radio_br_EP07_02_Anitta_Show_Das_Poderosas.jpg"
+          },
+          {
+            "title": "Henrique e Juliano Cuida Bem Dela",
+            "cover": "assets/covers/radio_br_EP07_03_Henrique_e_Juliano_Cuida_Bem_Dela.jpg"
+          },
+          {
+            "title": "Mark Ronson Bruno Mars Uptown Funk",
+            "cover": "assets/covers/radio_br_EP07_04_Mark_Ronson_Bruno_Mars_Uptown_Funk.jpg"
+          },
+          {
+            "title": "Marilia Mendonca Infiel",
+            "cover": "assets/covers/radio_br_EP07_05_Marilia_Mendonca_Infiel.jpg"
+          },
+          {
+            "title": "Ed Sheeran Shape Of You",
+            "cover": "assets/covers/radio_br_EP07_06_Ed_Sheeran_Shape_Of_You.jpg"
+          },
+          {
+            "title": "Jorge e Mateus Propaganda",
+            "cover": "assets/covers/radio_br_EP07_07_Jorge_e_Mateus_Propaganda.jpg"
+          },
+          {
+            "title": "Billie Eilish Bad Guy",
+            "cover": ""
+          },
+          {
+            "title": "Gusttavo Lima A Gente Fez Amor",
+            "cover": "assets/covers/radio_br_EP07_09_Gusttavo_Lima_A_Gente_Fez_Amor.jpg"
+          }
+        ]
+      },
+      {
+        "code": "EP08",
+        "title": "Episódio 8 — Do Dial ao Algoritmo: O Rádio Musical Hoje (2021–Hoje)",
+        "cover": "assets/covers/radio_br_EP08_01_Dua_Lipa_Levitating.jpg",
+        "items": [
+          {
+            "title": "Dua Lipa Levitating",
+            "cover": "assets/covers/radio_br_EP08_01_Dua_Lipa_Levitating.jpg"
+          },
+          {
+            "title": "Marilia Mendonca Leao",
+            "cover": ""
+          },
+          {
+            "title": "Harry Styles As It Was",
+            "cover": "assets/covers/radio_br_EP08_03_Harry_Styles_As_It_Was.jpg"
+          },
+          {
+            "title": "Ana Castela Nosso Quadro",
+            "cover": "assets/covers/radio_br_EP08_04_Ana_Castela_Nosso_Quadro.jpg"
+          },
+          {
+            "title": "Miley Cyrus Flowers",
+            "cover": "assets/covers/radio_br_EP08_05_Miley_Cyrus_Flowers.jpg"
+          },
+          {
+            "title": "Ludmilla Maldivas",
+            "cover": "assets/covers/radio_br_EP08_06_Ludmilla_Maldivas.jpg"
+          },
+          {
+            "title": "Taylor Swift Cruel Summer",
+            "cover": "assets/covers/radio_br_EP08_07_Taylor_Swift_Cruel_Summer.jpg"
+          },
+          {
+            "title": "Billie Eilish Birds of a Feather",
+            "cover": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "radio_eua",
+    "title": "História do Rádio Musical — Estados Unidos",
+    "subtitle": "De Fessenden e Top 40 ao Payola, Clear Channel e TikTok (8 Episódios)",
+    "lang": "PT-BR & EN",
+    "legal_mode": "mixcloud_youtube",
+    "badge": "Série Internacional",
+    "description": "A espinha dorsal da indústria americana: redes NBC/CBS, a invenção do Top 40 por Todd Storz, a CPI do Payola, FM Freeform, MTV, Telecom Act de 1996, SiriusXM e a era iHeartMedia.",
+    "episodes": [
+      {
+        "code": "EP01",
+        "title": "Episódio 1 — Fessenden, KDKA e as Redes NBC & CBS: 1906–1939",
+        "cover": "assets/covers/radio_eua_EP01_01_Paul_Whiteman_Whispering.jpg",
+        "items": [
+          {
+            "title": "Paul Whiteman Whispering",
+            "cover": "assets/covers/radio_eua_EP01_01_Paul_Whiteman_Whispering.jpg"
+          },
+          {
+            "title": "Louis Armstrong West End Blues",
+            "cover": "assets/covers/radio_eua_EP01_02_Louis_Armstrong_West_End_Blues.jpg"
+          },
+          {
+            "title": "Duke Ellington It Dont Mean a Thing",
+            "cover": "assets/covers/radio_eua_EP01_03_Duke_Ellington_It_Dont_Mean_a_Thing.jpg"
+          },
+          {
+            "title": "Bing Crosby Brother Can You Spare a Dime",
+            "cover": "assets/covers/radio_eua_EP01_04_Bing_Crosby_Brother_Can_You_Spare_a_Dime.jpg"
+          },
+          {
+            "title": "Benny Goodman Sing Sing Sing",
+            "cover": "assets/covers/radio_eua_EP01_05_Benny_Goodman_Sing_Sing_Sing.jpg"
+          },
+          {
+            "title": "Count Basie One OClock Jump",
+            "cover": "assets/covers/radio_eua_EP01_06_Count_Basie_One_OClock_Jump.jpg"
+          },
+          {
+            "title": "Ella Fitzgerald Chick Webb A Tisket A Tasket",
+            "cover": "assets/covers/radio_eua_EP01_07_Ella_Fitzgerald_Chick_Webb_A_Tisket_A_Tasket.jpg"
+          },
+          {
+            "title": "Billie Holiday Strange Fruit",
+            "cover": "assets/covers/radio_eua_EP01_08_Billie_Holiday_Strange_Fruit.jpg"
+          },
+          {
+            "title": "Glenn Miller In the Mood",
+            "cover": "assets/covers/radio_eua_EP01_09_Glenn_Miller_In_the_Mood.jpg"
+          }
+        ]
+      },
+      {
+        "code": "EP02",
+        "title": "História do Rádio Musical: Estados Unidos",
+        "cover": "assets/covers/radio_eua_EP02_01_Frank_Sinatra_Saturday_Night.jpg",
+        "items": [
+          {
+            "title": "Frank Sinatra Saturday Night",
+            "cover": "assets/covers/radio_eua_EP02_01_Frank_Sinatra_Saturday_Night.jpg"
+          },
+          {
+            "title": "Jackie Brenston Rocket 88",
+            "cover": "assets/covers/radio_eua_EP02_02_Jackie_Brenston_Rocket_88.jpg"
+          },
+          {
+            "title": "Bill Haley Rock Around the Clock",
+            "cover": "assets/covers/radio_eua_EP02_03_Bill_Haley_Rock_Around_the_Clock.jpg"
+          },
+          {
+            "title": "Chuck Berry Maybellene",
+            "cover": "assets/covers/radio_eua_EP02_04_Chuck_Berry_Maybellene.jpg"
+          },
+          {
+            "title": "Little Richard Tutti Frutti",
+            "cover": "assets/covers/radio_eua_EP02_05_Little_Richard_Tutti_Frutti.jpg"
+          },
+          {
+            "title": "Elvis Presley Heartbreak Hotel",
+            "cover": "assets/covers/radio_eua_EP02_06_Elvis_Presley_Heartbreak_Hotel.jpg"
+          },
+          {
+            "title": "Buddy Holly Thatll Be the Day",
+            "cover": "assets/covers/radio_eua_EP02_07_Buddy_Holly_Thatll_Be_the_Day.jpg"
+          },
+          {
+            "title": "Ray Charles Whatd I Say",
+            "cover": "assets/covers/radio_eua_EP02_08_Ray_Charles_Whatd_I_Say.jpg"
+          }
+        ]
+      },
+      {
+        "code": "EP03",
+        "title": "História do Rádio Musical: Estados Unidos",
+        "cover": "assets/covers/radio_eua_EP03_01_The_Doors_Light_My_Fire.jpg",
+        "items": [
+          {
+            "title": "The Doors Light My Fire",
+            "cover": "assets/covers/radio_eua_EP03_01_The_Doors_Light_My_Fire.jpg"
+          },
+          {
+            "title": "Jefferson Airplane White Rabbit",
+            "cover": "assets/covers/radio_eua_EP03_02_Jefferson_Airplane_White_Rabbit.jpg"
+          },
+          {
+            "title": "Jimi Hendrix All Along the Watchtower",
+            "cover": "assets/covers/radio_eua_EP03_03_Jimi_Hendrix_All_Along_the_Watchtower.jpg"
+          },
+          {
+            "title": "Cream Sunshine of Your Love",
+            "cover": "assets/covers/radio_eua_EP03_04_Cream_Sunshine_of_Your_Love.jpg"
+          },
+          {
+            "title": "Grateful Dead Truckin",
+            "cover": "assets/covers/radio_eua_EP03_05_Grateful_Dead_Truckin.jpg"
+          },
+          {
+            "title": "The Who Baba ORiley",
+            "cover": "assets/covers/radio_eua_EP03_06_The_Who_Baba_ORiley.jpg"
+          },
+          {
+            "title": "Led Zeppelin Stairway to Heaven",
+            "cover": "assets/covers/radio_eua_EP03_07_Led_Zeppelin_Stairway_to_Heaven.jpg"
+          },
+          {
+            "title": "Pink Floyd Money",
+            "cover": "assets/covers/radio_eua_EP03_08_Pink_Floyd_Money.jpg"
+          },
+          {
+            "title": "Bruce Springsteen Born to Run",
+            "cover": "assets/covers/radio_eua_EP03_09_Bruce_Springsteen_Born_to_Run.jpg"
+          }
+        ]
+      },
+      {
+        "code": "EP04",
+        "title": "Episódio 4 — AOR, Urban, Casey Kasem e o Choque da MTV: 1976–1989",
+        "cover": "assets/covers/radio_eua_EP04_01_The_Buggles_Video_Killed_the_Radio_Star.jpg",
+        "items": [
+          {
+            "title": "The Buggles Video Killed the Radio Star",
+            "cover": "assets/covers/radio_eua_EP04_01_The_Buggles_Video_Killed_the_Radio_Star.jpg"
+          },
+          {
+            "title": "Boston More Than a Feeling",
+            "cover": "assets/covers/radio_eua_EP04_02_Boston_More_Than_a_Feeling.jpg"
+          },
+          {
+            "title": "Donna Summer I Feel Love",
+            "cover": "assets/covers/radio_eua_EP04_03_Donna_Summer_I_Feel_Love.jpg"
+          },
+          {
+            "title": "The Clash Rock the Casbah",
+            "cover": "assets/covers/radio_eua_EP04_04_The_Clash_Rock_the_Casbah.jpg"
+          },
+          {
+            "title": "Michael Jackson Billie Jean",
+            "cover": "assets/covers/radio_eua_EP04_05_Michael_Jackson_Billie_Jean.jpg"
+          },
+          {
+            "title": "Prince When Doves Cry",
+            "cover": "assets/covers/radio_eua_EP04_06_Prince_When_Doves_Cry.jpg"
+          },
+          {
+            "title": "Cyndi Lauper Girls Just Want to Have Fun",
+            "cover": "assets/covers/radio_eua_EP04_07_Cyndi_Lauper_Girls_Just_Want_to_Have_Fun.jpg"
+          },
+          {
+            "title": "Run DMC Aerosmith Walk This Way",
+            "cover": "assets/covers/radio_eua_EP04_08_Run_DMC_Aerosmith_Walk_This_Way.jpg"
+          },
+          {
+            "title": "Guns N Roses Sweet Child o Mine",
+            "cover": "assets/covers/radio_eua_EP04_09_Guns_N_Roses_Sweet_Child_o_Mine.jpg"
+          }
+        ]
+      },
+      {
+        "code": "EP05",
+        "title": "História do Rádio Musical: Estados Unidos",
+        "cover": "assets/covers/radio_eua_EP05_01_Nirvana_Smells_Like_Teen_Spirit.jpg",
+        "items": [
+          {
+            "title": "Nirvana Smells Like Teen Spirit",
+            "cover": "assets/covers/radio_eua_EP05_01_Nirvana_Smells_Like_Teen_Spirit.jpg"
+          },
+          {
+            "title": "Garth Brooks Friends In Low Places",
+            "cover": "assets/covers/radio_eua_EP05_02_Garth_Brooks_Friends_In_Low_Places.jpg"
+          },
+          {
+            "title": "TLC Waterfalls",
+            "cover": "assets/covers/radio_eua_EP05_03_TLC_Waterfalls.jpg"
+          },
+          {
+            "title": "Alanis Morissette Ironic",
+            "cover": "assets/covers/radio_eua_EP05_04_Alanis_Morissette_Ironic.jpg"
+          },
+          {
+            "title": "Third Eye Blind Semi Charmed Life",
+            "cover": "assets/covers/radio_eua_EP05_05_Third_Eye_Blind_Semi_Charmed_Life.jpg"
+          },
+          {
+            "title": "Goo Goo Dolls Iris",
+            "cover": "assets/covers/radio_eua_EP05_06_Goo_Goo_Dolls_Iris.jpg"
+          },
+          {
+            "title": "Britney Spears Baby One More Time",
+            "cover": "assets/covers/radio_eua_EP05_07_Britney_Spears_Baby_One_More_Time.jpg"
+          },
+          {
+            "title": "Santana Rob Thomas Smooth",
+            "cover": "assets/covers/radio_eua_EP05_08_Santana_Rob_Thomas_Smooth.jpg"
+          },
+          {
+            "title": "Red Hot Chili Peppers Scar Tissue",
+            "cover": "assets/covers/radio_eua_EP05_09_Red_Hot_Chili_Peppers_Scar_Tissue.jpg"
+          }
+        ]
+      },
+      {
+        "code": "EP06",
+        "title": "Episódio 6 — SiriusXM, iPod e o Caso Eliot Spitzer (2000–2010)",
+        "cover": "assets/covers/radio_eua_EP06_01_Linkin_Park_In_the_End.jpg",
+        "items": [
+          {
+            "title": "Linkin Park In the End",
+            "cover": "assets/covers/radio_eua_EP06_01_Linkin_Park_In_the_End.jpg"
+          },
+          {
+            "title": "OutKast Hey Ya",
+            "cover": "assets/covers/radio_eua_EP06_02_OutKast_Hey_Ya.jpg"
+          },
+          {
+            "title": "Audioslave Like a Stone",
+            "cover": "assets/covers/radio_eua_EP06_03_Audioslave_Like_a_Stone.jpg"
+          },
+          {
+            "title": "Maroon 5 This Love",
+            "cover": "assets/covers/radio_eua_EP06_04_Maroon_5_This_Love.jpg"
+          },
+          {
+            "title": "Green Day Boulevard of Broken Dreams",
+            "cover": "assets/covers/radio_eua_EP06_05_Green_Day_Boulevard_of_Broken_Dreams.jpg"
+          },
+          {
+            "title": "Franz Ferdinand Take Me Out",
+            "cover": "assets/covers/radio_eua_EP06_06_Franz_Ferdinand_Take_Me_Out.jpg"
+          },
+          {
+            "title": "Gnarls Barkley Crazy",
+            "cover": "assets/covers/radio_eua_EP06_07_Gnarls_Barkley_Crazy.jpg"
+          },
+          {
+            "title": "Coldplay Viva la Vida",
+            "cover": "assets/covers/radio_eua_EP06_08_Coldplay_Viva_la_Vida.jpg"
+          },
+          {
+            "title": "The Black Eyed Peas I Gotta Feeling",
+            "cover": "assets/covers/radio_eua_EP06_09_The_Black_Eyed_Peas_I_Gotta_Feeling.jpg"
+          }
+        ]
+      },
+      {
+        "code": "EP07",
+        "title": "Roteiro Completo de Produção — Episódio 07",
+        "cover": "assets/covers/radio_eua_EP07_01_Adele_Rolling_in_the_Deep.jpg",
+        "items": [
+          {
+            "title": "Adele Rolling in the Deep",
+            "cover": "assets/covers/radio_eua_EP07_01_Adele_Rolling_in_the_Deep.jpg"
+          },
+          {
+            "title": "Gotye Somebody That I Used to Know",
+            "cover": "assets/covers/radio_eua_EP07_02_Gotye_Somebody_That_I_Used_to_Know.jpg"
+          },
+          {
+            "title": "Lorde Royals",
+            "cover": "assets/covers/radio_eua_EP07_03_Lorde_Royals.jpg"
+          },
+          {
+            "title": "Taylor Swift Blank Space",
+            "cover": "assets/covers/radio_eua_EP07_04_Taylor_Swift_Blank_Space.jpg"
+          },
+          {
+            "title": "The Weeknd Cant Feel My Face",
+            "cover": "assets/covers/radio_eua_EP07_05_The_Weeknd_Cant_Feel_My_Face.jpg"
+          },
+          {
+            "title": "The Chainsmokers Closer",
+            "cover": "assets/covers/radio_eua_EP07_06_The_Chainsmokers_Closer.jpg"
+          },
+          {
+            "title": "Luis Fonsi Despacito Remix",
+            "cover": "assets/covers/radio_eua_EP07_07_Luis_Fonsi_Despacito_Remix.jpg"
+          },
+          {
+            "title": "Drake Gods Plan",
+            "cover": "assets/covers/radio_eua_EP07_08_Drake_Gods_Plan.jpg"
+          },
+          {
+            "title": "Lil Nas X Old Town Road",
+            "cover": "assets/covers/radio_eua_EP07_09_Lil_Nas_X_Old_Town_Road.jpg"
+          }
+        ]
+      },
+      {
+        "code": "EP08",
+        "title": "Episódio 8 — Do Dial ao Algoritmo nos EUA: Carros Conectados, TikTok e o Novo Payola (2020–Hoje)",
+        "cover": "assets/covers/radio_eua_EP08_02_Olivia_Rodrigo_drivers_license.jpg",
+        "items": [
+          {
+            "title": "The Weeknd Blinding Lights",
+            "cover": ""
+          },
+          {
+            "title": "Olivia Rodrigo drivers license",
+            "cover": "assets/covers/radio_eua_EP08_02_Olivia_Rodrigo_drivers_license.jpg"
+          },
+          {
+            "title": "Dua Lipa Levitating",
+            "cover": "assets/covers/radio_eua_EP08_03_Dua_Lipa_Levitating.jpg"
+          },
+          {
+            "title": "Harry Styles As It Was",
+            "cover": "assets/covers/radio_eua_EP08_04_Harry_Styles_As_It_Was.jpg"
+          },
+          {
+            "title": "Morgan Wallen Last Night",
+            "cover": "assets/covers/radio_eua_EP08_05_Morgan_Wallen_Last_Night.jpg"
+          },
+          {
+            "title": "Miley Cyrus Flowers",
+            "cover": "assets/covers/radio_eua_EP08_06_Miley_Cyrus_Flowers.jpg"
+          },
+          {
+            "title": "Taylor Swift Cruel Summer",
+            "cover": "assets/covers/radio_eua_EP08_07_Taylor_Swift_Cruel_Summer.jpg"
+          },
+          {
+            "title": "Shaboozey A Bar Song Tipsy",
+            "cover": "assets/covers/radio_eua_EP08_08_Shaboozey_A_Bar_Song_Tipsy.jpg"
+          },
+          {
+            "title": "Billie Eilish Birds of a Feather",
+            "cover": "assets/covers/radio_eua_EP08_09_Billie_Eilish_Birds_of_a_Feather.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "radio_uk",
+    "title": "História do Rádio Musical — Inglaterra & Reino Unido",
+    "subtitle": "BBC, Navios Piratas, John Peel, Rinse FM e DAB (8 Episódios)",
+    "lang": "PT-BR & EN",
+    "legal_mode": "mixcloud_youtube",
+    "badge": "Série Internacional",
+    "description": "Do monopólio da BBC aos navios piratas no Mar do Norte (Radio Caroline e Big L), as lendárias Peel Sessions, rádios piratas nos conjuntos habitacionais, Acid House, Jungle, Grime e BBC 6 Music.",
+    "episodes": [
+      {
+        "code": "EP01",
+        "title": "História do Rádio Musical: Inglaterra & Reino Unido",
+        "cover": "assets/covers/radio_uk_EP01_01_Henry_Hall_The_Teddy_Bears_Picnic.jpg",
+        "items": [
+          {
+            "title": "Henry Hall The Teddy Bears Picnic",
+            "cover": "assets/covers/radio_uk_EP01_01_Henry_Hall_The_Teddy_Bears_Picnic.jpg"
+          },
+          {
+            "title": "The Ovaltineys We Are The Ovaltineys",
+            "cover": ""
+          },
+          {
+            "title": "Vera Lynn We ll Meet Again",
+            "cover": "assets/covers/radio_uk_EP01_03_Vera_Lynn_We_ll_Meet_Again.jpg"
+          },
+          {
+            "title": "Ted Heath Listen To My Music",
+            "cover": "assets/covers/radio_uk_EP01_04_Ted_Heath_Listen_To_My_Music.jpg"
+          },
+          {
+            "title": "Bill Haley Rock Around The Clock",
+            "cover": "assets/covers/radio_uk_EP01_05_Bill_Haley_Rock_Around_The_Clock.jpg"
+          },
+          {
+            "title": "Lonnie Donegan Rock Island Line",
+            "cover": "assets/covers/radio_uk_EP01_06_Lonnie_Donegan_Rock_Island_Line.jpg"
+          },
+          {
+            "title": "Elvis Presley Heartbreak Hotel",
+            "cover": "assets/covers/radio_uk_EP01_07_Elvis_Presley_Heartbreak_Hotel.jpg"
+          },
+          {
+            "title": "Cliff Richard Move It",
+            "cover": "assets/covers/radio_uk_EP01_08_Cliff_Richard_Move_It.jpg"
+          },
+          {
+            "title": "Buddy Holly That ll Be The Day",
+            "cover": "assets/covers/radio_uk_EP01_09_Buddy_Holly_That_ll_Be_The_Day.jpg"
+          }
+        ]
+      },
+      {
+        "code": "EP02",
+        "title": "História do Rádio Musical: Inglaterra & Reino Unido",
+        "cover": "assets/covers/radio_uk_EP02_01_The_Rolling_Stones_Not_Fade_Away.jpg",
+        "items": [
+          {
+            "title": "The Rolling Stones Not Fade Away",
+            "cover": "assets/covers/radio_uk_EP02_01_The_Rolling_Stones_Not_Fade_Away.jpg"
+          },
+          {
+            "title": "Georgie Fame Yeh Yeh",
+            "cover": "assets/covers/radio_uk_EP02_02_Georgie_Fame_Yeh_Yeh.jpg"
+          },
+          {
+            "title": "The Kinks You Really Got Me",
+            "cover": "assets/covers/radio_uk_EP02_03_The_Kinks_You_Really_Got_Me.jpg"
+          },
+          {
+            "title": "The Fortunes Caroline",
+            "cover": "assets/covers/radio_uk_EP02_04_The_Fortunes_Caroline.jpg"
+          },
+          {
+            "title": "The Who My Generation",
+            "cover": "assets/covers/radio_uk_EP02_05_The_Who_My_Generation.jpg"
+          },
+          {
+            "title": "The Spencer Davis Group Keep On Running",
+            "cover": "assets/covers/radio_uk_EP02_06_The_Spencer_Davis_Group_Keep_On_Running.jpg"
+          },
+          {
+            "title": "Small Faces All or Nothing",
+            "cover": "assets/covers/radio_uk_EP02_07_Small_Faces_All_or_Nothing.jpg"
+          },
+          {
+            "title": "Procol Harum A Whiter Shade of Pale",
+            "cover": "assets/covers/radio_uk_EP02_08_Procol_Harum_A_Whiter_Shade_of_Pale.jpg"
+          },
+          {
+            "title": "The Beatles A Day in the Life",
+            "cover": "assets/covers/radio_uk_EP02_09_The_Beatles_A_Day_in_the_Life.jpg"
+          }
+        ]
+      },
+      {
+        "code": "EP03",
+        "title": "História do Rádio Musical: Inglaterra & Reino Unido",
+        "cover": "assets/covers/radio_uk_EP03_01_The_Move_Flowers_in_the_Rain.jpg",
+        "items": [
+          {
+            "title": "The Move Flowers in the Rain",
+            "cover": "assets/covers/radio_uk_EP03_01_The_Move_Flowers_in_the_Rain.jpg"
+          },
+          {
+            "title": "Pink Floyd See Emily Play",
+            "cover": "assets/covers/radio_uk_EP03_02_Pink_Floyd_See_Emily_Play.jpg"
+          },
+          {
+            "title": "Led Zeppelin Communication Breakdown",
+            "cover": "assets/covers/radio_uk_EP03_03_Led_Zeppelin_Communication_Breakdown.jpg"
+          },
+          {
+            "title": "T Rex Ride a White Swan",
+            "cover": "assets/covers/radio_uk_EP03_04_T_Rex_Ride_a_White_Swan.jpg"
+          },
+          {
+            "title": "David Bowie Starman",
+            "cover": "assets/covers/radio_uk_EP03_05_David_Bowie_Starman.jpg"
+          },
+          {
+            "title": "Roxy Music Virginia Plain",
+            "cover": "assets/covers/radio_uk_EP03_06_Roxy_Music_Virginia_Plain.jpg"
+          },
+          {
+            "title": "Bob Marley and The Wailers Get Up Stand Up",
+            "cover": "assets/covers/radio_uk_EP03_07_Bob_Marley_and_The_Wailers_Get_Up_Stand_Up.jpg"
+          },
+          {
+            "title": "Queen Killer Queen",
+            "cover": "assets/covers/radio_uk_EP03_08_Queen_Killer_Queen.jpg"
+          },
+          {
+            "title": "The Damned New Rose",
+            "cover": "assets/covers/radio_uk_EP03_09_The_Damned_New_Rose.jpg"
+          }
+        ]
+      },
+      {
+        "code": "EP04",
+        "title": "Episódio 4 — Punk, Independent Local Radio e Piratas nos Prédios: 1977–1988",
+        "cover": "assets/covers/radio_uk_EP04_01_Sex_Pistols_God_Save_the_Queen.jpg",
+        "items": [
+          {
+            "title": "Sex Pistols God Save the Queen",
+            "cover": "assets/covers/radio_uk_EP04_01_Sex_Pistols_God_Save_the_Queen.jpg"
+          },
+          {
+            "title": "The Clash London Calling",
+            "cover": "assets/covers/radio_uk_EP04_02_The_Clash_London_Calling.jpg"
+          },
+          {
+            "title": "Joy Division Love Will Tear Us Apart",
+            "cover": "assets/covers/radio_uk_EP04_03_Joy_Division_Love_Will_Tear_Us_Apart.jpg"
+          },
+          {
+            "title": "The Specials Ghost Town",
+            "cover": "assets/covers/radio_uk_EP04_04_The_Specials_Ghost_Town.jpg"
+          },
+          {
+            "title": "Steel Pulse Ku Klux Klan",
+            "cover": "assets/covers/radio_uk_EP04_05_Steel_Pulse_Ku_Klux_Klan.jpg"
+          },
+          {
+            "title": "New Order Blue Monday",
+            "cover": "assets/covers/radio_uk_EP04_06_New_Order_Blue_Monday.jpg"
+          },
+          {
+            "title": "Loose Ends Hangin on a String",
+            "cover": "assets/covers/radio_uk_EP04_07_Loose_Ends_Hangin_on_a_String.jpg"
+          },
+          {
+            "title": "The Smiths This Charming Man",
+            "cover": "assets/covers/radio_uk_EP04_08_The_Smiths_This_Charming_Man.jpg"
+          },
+          {
+            "title": "MARRS Pump Up the Volume",
+            "cover": "assets/covers/radio_uk_EP04_09_MARRS_Pump_Up_the_Volume.jpg"
+          }
+        ]
+      },
+      {
+        "code": "EP05",
+        "title": "História do Rádio Musical: Inglaterra & Reino Unido",
+        "cover": "assets/covers/radio_uk_EP05_01_A_Guy_Called_Gerald_Voodoo_Ray.jpg",
+        "items": [
+          {
+            "title": "A Guy Called Gerald Voodoo Ray",
+            "cover": "assets/covers/radio_uk_EP05_01_A_Guy_Called_Gerald_Voodoo_Ray.jpg"
+          },
+          {
+            "title": "808 State Pacific State",
+            "cover": "assets/covers/radio_uk_EP05_02_808_State_Pacific_State.jpg"
+          },
+          {
+            "title": "The Prodigy Charly",
+            "cover": "assets/covers/radio_uk_EP05_03_The_Prodigy_Charly.jpg"
+          },
+          {
+            "title": "SL2 On A Ragga Tip",
+            "cover": "assets/covers/radio_uk_EP05_04_SL2_On_A_Ragga_Tip.jpg"
+          },
+          {
+            "title": "Omni Trio Renegade Snares Foul Play Remix",
+            "cover": "assets/covers/radio_uk_EP05_05_Omni_Trio_Renegade_Snares_Foul_Play_Remix.jpg"
+          },
+          {
+            "title": "Shy FX UK Apachi Original Nuttah",
+            "cover": "assets/covers/radio_uk_EP05_06_Shy_FX_UK_Apachi_Original_Nuttah.jpg"
+          },
+          {
+            "title": "Goldie Inner City Life",
+            "cover": "assets/covers/radio_uk_EP05_07_Goldie_Inner_City_Life.jpg"
+          },
+          {
+            "title": "Roni Size Reprazent Brown Paper Bag",
+            "cover": "assets/covers/radio_uk_EP05_08_Roni_Size_Reprazent_Brown_Paper_Bag.jpg"
+          },
+          {
+            "title": "Adam F Circles",
+            "cover": "assets/covers/radio_uk_EP05_09_Adam_F_Circles.jpg"
+          }
+        ]
+      },
+      {
+        "code": "EP06",
+        "title": "Roteiro Completo de Produção — Episódio 06",
+        "cover": "assets/covers/radio_uk_EP06_01_So_Solid_Crew_21_Seconds.jpg",
+        "items": [
+          {
+            "title": "So Solid Crew 21 Seconds",
+            "cover": "assets/covers/radio_uk_EP06_01_So_Solid_Crew_21_Seconds.jpg"
+          },
+          {
+            "title": "Dizzee Rascal I Luv U",
+            "cover": "assets/covers/radio_uk_EP06_02_Dizzee_Rascal_I_Luv_U.jpg"
+          },
+          {
+            "title": "Wiley Wot Do U Call It",
+            "cover": "assets/covers/radio_uk_EP06_03_Wiley_Wot_Do_U_Call_It.jpg"
+          },
+          {
+            "title": "Lethal Bizzle Pow Forward",
+            "cover": "assets/covers/radio_uk_EP06_04_Lethal_Bizzle_Pow_Forward.jpg"
+          },
+          {
+            "title": "Skream Midnight Request Line",
+            "cover": "assets/covers/radio_uk_EP06_05_Skream_Midnight_Request_Line.jpg"
+          },
+          {
+            "title": "Skepta Duppy",
+            "cover": "assets/covers/radio_uk_EP06_06_Skepta_Duppy.jpg"
+          },
+          {
+            "title": "Burial Archangel",
+            "cover": "assets/covers/radio_uk_EP06_07_Burial_Archangel.jpg"
+          },
+          {
+            "title": "Benga and Coki Night",
+            "cover": "assets/covers/radio_uk_EP06_08_Benga_and_Coki_Night.jpg"
+          },
+          {
+            "title": "Katy B Katy On A Mission",
+            "cover": "assets/covers/radio_uk_EP06_09_Katy_B_Katy_On_A_Mission.jpg"
+          }
+        ]
+      },
+      {
+        "code": "EP07",
+        "title": "História do Rádio Musical: Inglaterra & Reino Unido",
+        "cover": "assets/covers/radio_uk_EP07_01_Elbow_Lippy_Kids.jpg",
+        "items": [
+          {
+            "title": "Elbow Lippy Kids",
+            "cover": "assets/covers/radio_uk_EP07_01_Elbow_Lippy_Kids.jpg"
+          },
+          {
+            "title": "James Blake Limit To Your Love",
+            "cover": "assets/covers/radio_uk_EP07_02_James_Blake_Limit_To_Your_Love.jpg"
+          },
+          {
+            "title": "Disclosure Sam Smith Latch",
+            "cover": "assets/covers/radio_uk_EP07_03_Disclosure_Sam_Smith_Latch.jpg"
+          },
+          {
+            "title": "David Bowie Where Are We Now",
+            "cover": "assets/covers/radio_uk_EP07_04_David_Bowie_Where_Are_We_Now.jpg"
+          },
+          {
+            "title": "Jamie xx Gosh",
+            "cover": "assets/covers/radio_uk_EP07_05_Jamie_xx_Gosh.jpg"
+          },
+          {
+            "title": "Skepta Shutdown",
+            "cover": "assets/covers/radio_uk_EP07_06_Skepta_Shutdown.jpg"
+          },
+          {
+            "title": "Bicep Glue",
+            "cover": "assets/covers/radio_uk_EP07_07_Bicep_Glue.jpg"
+          },
+          {
+            "title": "Jorja Smith Blue Lights",
+            "cover": "assets/covers/radio_uk_EP07_08_Jorja_Smith_Blue_Lights.jpg"
+          },
+          {
+            "title": "IDLES Danny Nedelko",
+            "cover": "assets/covers/radio_uk_EP07_09_IDLES_Danny_Nedelko.jpg"
+          }
+        ]
+      },
+      {
+        "code": "EP08",
+        "title": "Episódio 8 — O Legado Britânico no Mundo: 2020–Hoje",
+        "cover": "assets/covers/radio_uk_EP08_01_Dua_Lipa_Physical.jpg",
+        "items": [
+          {
+            "title": "Dua Lipa Physical",
+            "cover": "assets/covers/radio_uk_EP08_01_Dua_Lipa_Physical.jpg"
+          },
+          {
+            "title": "SAULT Wildfires",
+            "cover": "assets/covers/radio_uk_EP08_02_SAULT_Wildfires.jpg"
+          },
+          {
+            "title": "Wet Leg Chaise Longue",
+            "cover": "assets/covers/radio_uk_EP08_03_Wet_Leg_Chaise_Longue.jpg"
+          },
+          {
+            "title": "Fred again Marea weve lost dancing",
+            "cover": "assets/covers/radio_uk_EP08_04_Fred_again_Marea_weve_lost_dancing.jpg"
+          },
+          {
+            "title": "Dave Central Cee Sprinter",
+            "cover": "assets/covers/radio_uk_EP08_05_Dave_Central_Cee_Sprinter.jpg"
+          },
+          {
+            "title": "Raye 070 Shake Escapism",
+            "cover": "assets/covers/radio_uk_EP08_06_Raye_070_Shake_Escapism.jpg"
+          },
+          {
+            "title": "The Last Dinner Party Nothing Matters",
+            "cover": "assets/covers/radio_uk_EP08_07_The_Last_Dinner_Party_Nothing_Matters.jpg"
+          },
+          {
+            "title": "Charli xcx 360",
+            "cover": "assets/covers/radio_uk_EP08_08_Charli_xcx_360.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lendas_br",
+    "title": "Arquivos Ocultos do Brasil",
+    "subtitle": "Lendas Urbanas, Imprensa Sensacionalista & Casos Inexplicados (6 Episódios)",
+    "lang": "PT-BR",
+    "legal_mode": "rss_direct",
+    "badge": "100% Narrado • RSS Livre",
+    "description": "Documentário 100% brasileiro e narrado com áudios de arquivo: Máscaras de Chumbo, Pico dos Marins, Castelinho da Rua Apa & Crime do Poço, Caso Carlinhos & Priscila Belfort, Serra do Roncador & Pedra do Ingá e a Fábrica do Medo (Loira do Banheiro, Notícias Populares e Bandido da Luz Vermelha).",
+    "episodes": [
+      {
+        "code": "EP01",
+        "title": "ARQUIVOS OCULTOS DO BRASIL: CASOS INEXPLICADOS E MISTÉRIOS NACIONAIS",
+        "cover": "",
+        "items": [
+          {
+            "title": "Abertura e reconstituição histórica dramatizada do programa Linha Direta (TV Globo) cobrindo a subida de Miguel e Manoel ao Morro do Vintém em 1966.",
+            "cover": ""
+          },
+          {
+            "title": "Depoimentos e relatos documentais detalhando as investigações do detetive Saulo Soares de Souza sobre a cena dos corpos, os ternos e o bilhete cifrado.",
+            "cover": ""
+          },
+          {
+            "title": "Registro documental sobre o depoimento de Dona Gracinda Barbosa Coutinho descrevendo o objeto circular luminoso e raios coloridos sobre o Morro do Vintém na noite do evento.",
+            "cover": ""
+          },
+          {
+            "title": "Trecho documental com análises periciais, o laudo necroscópico inconclusivo e a expedição investigativa do astrofísico Jacques Vallée ao Morro do Vintém.",
+            "cover": ""
+          }
+        ]
+      },
+      {
+        "code": "EP02",
+        "title": "ARQUIVOS OCULTOS DO BRASIL",
+        "cover": "",
+        "items": [
+          {
+            "title": "Entrevista emocionante com o jornalista Ivo Simon, pai do escoteiro Marco Aurélio, relembrando os dias de angústia na base do Pico dos Marins e a incansável busca pelo filho.",
+            "cover": ""
+          },
+          {
+            "title": "Reportagem televisiva de arquivo com relatos das equipes de resgate, bombeiros e voluntários sobre a misteriosa operação de busca na Serra da Mantiqueira em 1985.",
+            "cover": ""
+          },
+          {
+            "title": "Declarações do delegado de polícia Dr. Fábio Caboclo sobre a reabertura oficial do inquérito policial e as novas linhas de investigação com escavações em Piquete.",
+            "cover": ""
+          },
+          {
+            "title": "Depoimentos de socorristas, policiais militares e guias locais que participaram das varreduras na montanha e relatam fenômenos sonoros inexplicáveis nas noites de buscas.",
+            "cover": ""
+          }
+        ]
+      },
+      {
+        "code": "EP03",
+        "title": "Arquivos Ocultos do Brasil — Episódio 03",
+        "cover": "",
+        "items": [
+          {
+            "title": "Documentário histórico e reconstituição investigativa sobre o triplo homicídio no Castelinho da Rua Apa em 1937, analisando as contradições da perícia técnica na morte de Maria Cândida, Álvaro e Armando.",
+            "cover": ""
+          },
+          {
+            "title": "Reportagem investigativa e resgate de arquivos de época sobre o Crime do Poço de 1948, a escavação dos corpos da família Camargo na Rua Santo Antônio e o suicídio do professor da USP.",
+            "cover": ""
+          },
+          {
+            "title": "Gravações históricas de arquivo e reportagens sobre a tragédia do Edifício Joelma em 1º de fevereiro de 1974, destacando a ação desesperada dos bombeiros e o pânico no centro de São Paulo.",
+            "cover": ""
+          },
+          {
+            "title": "Documentário e relatos testemunhais abordando o enigma das Treze Almas carbonizadas no elevador do Edifício Joelma, o sepultamento conjunto no Cemitério São Pedro e a peregrinação de devoção popular.",
+            "cover": ""
+          }
+        ]
+      },
+      {
+        "code": "EP04",
+        "title": "Arquivos Ocultos do Brasil — Episódio 04",
+        "cover": "",
+        "items": [
+          {
+            "title": "Reportagem documental e reconstituição histórica sobre o sequestro de Carlinhos na Rua Alice em Laranjeiras no ano de 1973, com relatos do bilhete de resgate e o cerco policial na Zona Sul do Rio.",
+            "cover": ""
+          },
+          {
+            "title": "Análise investigativa e depoimentos de autoridades policiais sobre as pistas falsas, as cartas anônimas, os exames de DNA e o drama de Dona Maria da Conceição.",
+            "cover": ""
+          },
+          {
+            "title": "Registro histórico da exibição do programa Linha Direta da TV Globo (junho de 2007) reconstituindo o desaparecimento de Priscila no Centro do Rio e os apelos dramáticos por informações.",
+            "cover": ""
+          },
+          {
+            "title": "Depoimento comovente de Dona Jovita Belfort sobre a angústia da ausência da filha, as falsas confissões do caso e a mobilização nacional pelas famílias de desaparecidos.",
+            "cover": ""
+          }
+        ]
+      },
+      {
+        "code": "EP05",
+        "title": "Arquivos Ocultos do Brasil — Episódio 05",
+        "cover": "",
+        "items": [
+          {
+            "title": "Reportagem e documentário sobre o desaparecimento do Coronel britânico Percy Fawcett no Mato Grosso em 1925 em busca da Cidade Perdida 'Z', suas teorias místicas e as expedições de resgate.",
+            "cover": ""
+          },
+          {
+            "title": "Registro jornalístico e documental com relatos de moradores, pesquisadores e exploradores sobre os estrondos acústicos, anomalias magnéticas e cavernas inexploradas da Serra do Roncador (MT).",
+            "cover": ""
+          },
+          {
+            "title": "Documentário arqueológico sobre o Itacoatiara da Pedra do Ingá na Paraíba, destacando os monumentais petróglifos entalhados em baixo-relevo na rocha e as hipóteses astronômicas e xamânicas.",
+            "cover": ""
+          },
+          {
+            "title": "Depoimentos e relatos históricos sobre as investigações do paradeiro de Percy Fawcett junto aos povos indígenas Kalapalo e Kuikuro na região do Alto Xingu e Rio das Mortes.",
+            "cover": ""
+          }
+        ]
+      },
+      {
+        "code": "EP06",
+        "title": "ARQUIVOS OCULTOS DO BRASIL",
+        "cover": "",
+        "items": [
+          {
+            "title": "Reportagem histórica sobre a verdadeira origem da lenda da Loira do Banheiro: a vida, fuga para a Europa e morte trágica de Maria Augusta de Oliveira Borges em Guaratinguetá.",
+            "cover": ""
+          },
+          {
+            "title": "Registro documental com depoimentos de jornalistas da época relembrando a criação da famosa série sobre o Bebê Diabo no jornal Notícias Populares em 1975.",
+            "cover": ""
+          },
+          {
+            "title": "Documentário histórico e relatos sobre a Perna Cabeluda no Recife nos anos 70, revelando como o rádio e as redações criaram o mito para driblar a censura da ditadura.",
+            "cover": ""
+          },
+          {
+            "title": "Reportagem documental de arquivo sobre João Acácio Pereira da Costa, o Bandido da Luz Vermelha, mostrando como a cobertura policial sensacionalista transformou um assaltante em mito urbano.",
+            "cover": ""
+          }
+        ]
+      }
+    ]
+  }
+]
