@@ -739,6 +739,30 @@ body.is-inner .inner-topbar { display: flex; }
 .inner-brand { font-family: 'Oswald', sans-serif; font-size: 1.15rem; font-weight: 700; letter-spacing: 0.04em; color: var(--ink); }
 .inner-brand .pink { color: var(--pink); }
 .hero-nav a.active-nav { color: var(--pink); border-bottom: 2px solid var(--pink); padding-bottom: 2px; opacity: 1; }
+.hero-nav a.nav-priority {
+  position: relative;
+  opacity: 1;
+  padding-bottom: 5px;
+}
+.hero-nav a.nav-priority::after {
+  content: '';
+  position: absolute;
+  left: -2px;
+  right: -2px;
+  bottom: 0;
+  height: 3px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #ff5aa5, var(--pink), #ff5aa5);
+  box-shadow: 0 2px 10px rgba(230, 30, 107, 0.75);
+  transition: height 0.15s ease, box-shadow 0.15s ease;
+}
+.hero-nav a.nav-priority:hover::after {
+  box-shadow: 0 2px 14px rgba(255, 90, 165, 0.95);
+}
+.hero-nav a.nav-priority.active-nav {
+  border-bottom: none;
+  padding-bottom: 5px;
+}
 
 @media (max-width: 960px) {
   .thumb-strip { grid-template-columns: 1fr; }
@@ -3263,11 +3287,13 @@ body.is-inner .inner-topbar { display: flex; }
   width: 100%;
 }
 .hero-carousel-controls {
+  position: relative;
+  z-index: 6;
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 14px;
-  margin-top: 12px;
+  margin-top: 10px;
 }
 .hero-car-arrow {
   width: 30px;
@@ -3291,21 +3317,68 @@ body.is-inner .inner-topbar { display: flex; }
 .hero-car-dots {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
+  gap: 6px;
 }
 .hero-car-dot {
-  width: 24px;
-  height: 4px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 28px;
+  padding: 0 3px;
   border: 0;
-  padding: 0;
-  background: rgba(255, 255, 255, 0.3);
+  background: transparent;
   cursor: pointer;
-  transition: background 0.2s ease, width 0.2s ease;
 }
-.hero-car-dot.active {
-  width: 42px;
+.hero-car-dot::after {
+  content: '';
+  display: block;
+  width: 26px;
+  height: 5px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.36);
+  transition: background 0.2s ease, width 0.2s ease, box-shadow 0.2s ease;
+}
+.hero-car-dot:hover::after {
+  background: rgba(255, 255, 255, 0.85);
+}
+.hero-car-dot.active::after {
+  width: 44px;
   background: var(--pink);
-  box-shadow: 0 0 10px rgba(230, 30, 107, 0.75);
+  box-shadow: 0 0 10px rgba(230, 30, 107, 0.8);
+}
+
+/* Clickable Hero Category Tagline Links */
+.hero-sub-links {
+  position: relative;
+  z-index: 6;
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 4px 8px;
+  margin-top: 6px;
+}
+.hero-sub-link {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: rgba(255, 255, 255, 0.88);
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.65);
+  padding: 3px 5px;
+  border-bottom: 1px solid transparent;
+  cursor: pointer;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+.hero-sub-link:hover {
+  color: #ff5aa5;
+  border-bottom-color: var(--pink);
+}
+.hero-sub-sep {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.68rem;
+  color: rgba(255, 255, 255, 0.42);
+  user-select: none;
 }
 
 /* Circular Play Button Overlay on K7 Cassette Window */

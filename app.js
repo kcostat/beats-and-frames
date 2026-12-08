@@ -745,6 +745,31 @@ function applyStaticTranslations() {
   document.querySelectorAll('.lang-btn').forEach(btn => {
     btn.classList.toggle('active', btn.dataset.lang === currentLang);
   });
+
+  renderHeroSubLinks();
+}
+
+const HERO_SUB_CATS = ['all', 'conteudo', 'documentario', 'publicidade', 'series'];
+function renderHeroSubLinks() {
+  const container = document.getElementById('hero-sub-links');
+  if (!container) return;
+  const raw = (I18N[currentLang] && I18N[currentLang].hero_sub) || I18N.pt.hero_sub;
+  const labels = raw.split('/').map(s => s.trim()).filter(Boolean);
+  container.innerHTML = labels.map((label, i) => {
+    const cat = HERO_SUB_CATS[i] || 'all';
+    const sep = i < labels.length - 1 ? '<span class="hero-sub-sep" aria-hidden="true">/</span>' : '';
+    return `<a href="#work" class="hero-sub-link" data-cat="${cat}">${label}</a>${sep}`;
+  }).join('');
+  container.querySelectorAll('.hero-sub-link').forEach(link => {
+    link.addEventListener('click', e => {
+      e.preventDefault();
+      const cat = link.dataset.cat || 'all';
+      if (workApi && workApi.setFilter) {
+        workApi.setFilter(cat);
+      }
+      navigateTo('work');
+    });
+  });
 }
 
 function initWork() {

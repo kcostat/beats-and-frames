@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>BEATS AND FRAMES LAB — Kiko Costato • Diretor, Criador &amp; DJ</title>
   <meta name="description" content="Beats and Frames Lab (beatsandframes.com.br): Música, imagem e histórias em movimento. Direção, conteúdo customizado, documentário, publicidade e séries." />
-  <link rel="stylesheet" href="styles.css?v=17" />
+  <link rel="stylesheet" href="styles.css?v=18" />
 </head>
 <body>
   <div class="inner-topbar">
@@ -19,7 +19,7 @@
       <a href="#turistinha" data-page-link="turistinha" data-i18n="nav_turistinha">Turistinha</a>
       <a href="#produtora" data-page-link="produtora" data-i18n="nav_prod">Produtora</a>
       <a href="#sobre" data-page-link="sobre" data-i18n="nav_about">Sobre</a>
-      <a href="#audioseries" data-page-link="audioseries" data-i18n="nav_audio">Áudio-Séries</a>
+      <a href="#audioseries" data-page-link="audioseries" data-i18n="nav_audio" class="nav-priority">Áudio-Séries</a>
       <a href="#contato" data-page-link="contato" data-i18n="nav_contact">Contato</a>
     </nav>
     <div class="hero-right-hud">
@@ -50,7 +50,7 @@
         <a href="#turistinha" data-page-link="turistinha" data-i18n="nav_turistinha">Turistinha</a>
         <a href="#produtora" data-page-link="produtora" data-i18n="nav_prod">Produtora</a>
         <a href="#sobre" data-page-link="sobre" data-i18n="nav_about">Sobre</a>
-        <a href="#audioseries" data-page-link="audioseries" data-i18n="nav_audio">Áudio-Séries</a>
+        <a href="#audioseries" data-page-link="audioseries" data-i18n="nav_audio" class="nav-priority">Áudio-Séries</a>
         <a href="#contato" data-page-link="contato" data-i18n="nav_contact">Contato</a>
       </nav>
       <div class="hero-right-hud">
@@ -100,7 +100,17 @@
 
             <div class="hero-tagline">
               <strong data-i18n="hero_tagline">MÚSICA, IMAGEM E HISTÓRIAS EM MOVIMENTO.</strong>
-              <span data-i18n="hero_sub">DIREÇÃO / CONTEÚDO CUSTOMIZADO / DOCUMENTÁRIO / PUBLICIDADE / SÉRIES</span>
+              <nav class="hero-sub-links" id="hero-sub-links" aria-label="Categorias">
+                <a href="#work" class="hero-sub-link" data-cat="all">DIREÇÃO</a>
+                <span class="hero-sub-sep" aria-hidden="true">/</span>
+                <a href="#work" class="hero-sub-link" data-cat="conteudo">CONTEÚDO CUSTOMIZADO</a>
+                <span class="hero-sub-sep" aria-hidden="true">/</span>
+                <a href="#work" class="hero-sub-link" data-cat="documentario">DOCUMENTÁRIO</a>
+                <span class="hero-sub-sep" aria-hidden="true">/</span>
+                <a href="#work" class="hero-sub-link" data-cat="publicidade">PUBLICIDADE</a>
+                <span class="hero-sub-sep" aria-hidden="true">/</span>
+                <a href="#work" class="hero-sub-link" data-cat="series">SÉRIES</a>
+              </nav>
             </div>
           </div>
         </div>
@@ -290,6 +300,6 @@
   </footer>
 
   <script src="environments.js?v=13"></script>
-  <script src="app.js?v=13"></script>
+  <script src="app.js?v=14"></script>
 </body>
 </html>
