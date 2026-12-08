@@ -708,8 +708,22 @@ const CATALOG_I18N = {
   }
 };
 
-let currentLang = localStorage.getItem('bf_lang') || 'pt';
-if (!I18N[currentLang]) currentLang = 'pt';
+function detectInitialLang() {
+  const urlLang = new URLSearchParams(window.location.search).get('lang');
+  if (urlLang && I18N[urlLang]) {
+    localStorage.setItem('bf_lang', urlLang);
+    return urlLang;
+  }
+  const saved = localStorage.getItem('bf_lang');
+  if (saved && I18N[saved]) return saved;
+  const nav = (navigator.language || '').toLowerCase();
+  if (nav.startsWith('en')) return 'en';
+  if (nav.startsWith('es')) return 'es';
+  if (nav.startsWith('fr')) return 'fr';
+  if (nav.startsWith('ja')) return 'ja';
+  return 'pt';
+}
+let currentLang = detectInitialLang();
 
 let workApi = null;
 let catalogApi = null;
@@ -764,10 +778,10 @@ function renderHeroSubLinks() {
     link.addEventListener('click', e => {
       e.preventDefault();
       const cat = link.dataset.cat || 'all';
+      navigateTo('work');
       if (workApi && workApi.setFilter) {
         workApi.setFilter(cat);
       }
-      navigateTo('work');
     });
   });
 }
@@ -817,7 +831,7 @@ function initWork() {
       </div>
       <div class="featured-media ${playing ? 'is-playing' : ''}" id="stage-media">
         ${playing
-          ? `<iframe src="https://www.youtube.com/embed/${item.id}?autoplay=1" title="${loc.title}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>`
+          ? `<iframe src="https://www.youtube.com/embed/${item.id}?autoplay=1&amp;hl=${currentLang}&amp;cc_lang_pref=${currentLang}" title="${loc.title}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>`
           : `<img src="https://i.ytimg.com/vi/${item.id}/hqdefault.jpg" alt="${loc.title}" />`
         }
         <div class="stage-controls">
@@ -905,6 +919,77 @@ async function initCatalog() {
   const tabsEl = document.getElementById('series-tabs');
   const detailEl = document.getElementById('series-detail');
   let activeSeriesIdx = 0;
+  let openDossierState = null;
+
+  const langPackCache = { pt: null, en: null, es: null, fr: null, ja: null };
+  async function ensureLangPack(lang) {
+    if (lang !== 'en' && lang !== 'es') return null;
+    if (langPackCache[lang]) return langPackCache[lang];
+    try {
+      const r = await fetch(`data/voltagem_t1_${lang}.json?v=1`);
+      if (r.ok) langPackCache[lang] = await r.json();
+    } catch (_) {}
+    return langPackCache[lang];
+  }
+
+  function getActiveLangBadge() {
+    if (currentLang === 'en') return 'EN';
+    if (currentLang === 'es') return 'ES';
+    if (currentLang === 'fr') return 'FR';
+    if (currentLang === 'ja') return 'JP';
+    return 'PT-BR';
+  }
+
+  function getEpMixcloudEmbed(ep) {
+    if (!ep) return '';
+    const langKey = `mixcloud_embed_${currentLang}`;
+    if (ep[langKey]) return ep[langKey];
+    if (ep.mixcloud_embeds && ep.mixcloud_embeds[currentLang]) return ep.mixcloud_embeds[currentLang];
+    return ep.mixcloud_embed || '';
+  }
+
+  function localizeEpisode(ep) {
+    const pack = (currentLang === 'en' || currentLang === 'es') ? langPackCache[currentLang] : null;
+    const loc = pack && pack[ep.code] ? pack[ep.code] : null;
+    const codeDisplay = (loc && loc.code_display) ? loc.code_display : ep.code.replace('_EXTRA_', ' EXTRA — ');
+    const activeEmbed = getEpMixcloudEmbed(ep);
+    if (!loc) {
+      return { ...ep, codeDisplay, active_mixcloud_embed: activeEmbed };
+    }
+    return {
+      ...ep,
+      codeDisplay,
+      active_mixcloud_embed: activeEmbed,
+      note: loc.note !== undefined ? loc.note : (ep.note || ''),
+      chapters: (ep.chapters || []).map((c, i) => ({
+        ...c,
+        label: (loc.chapters && loc.chapters[i] && loc.chapters[i].label) || c.label,
+        title: (loc.chapters && loc.chapters[i] && loc.chapters[i].title) || c.title
+      })),
+      sound_examples: (loc.sound_examples && loc.sound_examples.length) ? loc.sound_examples : (ep.sound_examples || []),
+      photos: (ep.photos || []).map((p, i) => ({
+        ...p,
+        title: (loc.photos && loc.photos[i] && loc.photos[i].title) || p.title,
+        caption: (loc.photos && loc.photos[i] && loc.photos[i].caption) || p.caption,
+        source: (loc.photos && loc.photos[i] && loc.photos[i].source) || p.source,
+        license: (loc.photos && loc.photos[i] && loc.photos[i].license) || p.license
+      })),
+      videos: (ep.videos || []).map((v, i) => ({
+        ...v,
+        title: (loc.videos && loc.videos[i] && loc.videos[i].title) || v.title,
+        channel: (loc.videos && loc.videos[i] && loc.videos[i].channel) || v.channel,
+        note: (loc.videos && loc.videos[i] && loc.videos[i].note) || v.note
+      })),
+      archive_refs: (ep.archive_refs || []).map((r, i) => ({
+        ...r,
+        title: (loc.archive_refs && loc.archive_refs[i] && loc.archive_refs[i].title) || r.title,
+        type: (loc.archive_refs && loc.archive_refs[i] && loc.archive_refs[i].type) || r.type,
+        note: (loc.archive_refs && loc.archive_refs[i] && loc.archive_refs[i].note) || r.note
+      }))
+    };
+  }
+
+  await ensureLangPack(currentLang);
 
   function escHtml(str) {
     return String(str || '')
@@ -1057,7 +1142,9 @@ async function initCatalog() {
     } catch (_) {}
   }
 
-  function openEpisodeDossier(series, ep, initialTab = 'script') {
+  function openEpisodeDossier(series, rawEp, initialTab = 'script') {
+    const ep = localizeEpisode(rawEp);
+    openDossierState = { series, ep: rawEp, tab: initialTab };
     const t = I18N[currentLang];
     const modal = document.getElementById('ep-dossier-modal');
     const epTitle = getEpTitle(ep);
@@ -1158,7 +1245,7 @@ async function initCatalog() {
           poster.onclick = () => {
             const vid = stage.dataset.ytId;
             const vtitle = stage.dataset.ytTitle;
-            stage.innerHTML = `<iframe src="https://www.youtube.com/embed/${encodeURIComponent(vid)}?autoplay=1" title="${escHtml(vtitle)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>`;
+            stage.innerHTML = `<iframe src="https://www.youtube.com/embed/${encodeURIComponent(vid)}?autoplay=1&amp;hl=${currentLang}&amp;cc_lang_pref=${currentLang}" title="${escHtml(vtitle)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>`;
           };
         });
       } else if (tabId === 'tracks') {
@@ -1224,7 +1311,7 @@ async function initCatalog() {
       </div>
     ` : '';
 
-    const mixcloudDossierHtml = ep.mixcloud_embed ? `
+    const mixcloudDossierHtml = ep.active_mixcloud_embed ? `
       <div class="k7-deck-unit">
         <div class="k7-deck-unit-label">${dLbl.deckA}</div>
         <div class="k7-cassette k7-cassette-dossier" id="k7-dossier-deck">
@@ -1234,7 +1321,7 @@ async function initCatalog() {
             <div class="k7-label-top">
               <span class="k7-side">SIDE A</span>
               <span class="k7-brand">VOLTAGEM • C-60 HI-BIAS</span>
-              <span class="k7-code">${escHtml(ep.code)}</span>
+              <span class="k7-code">${escHtml(ep.codeDisplay || ep.code)}</span>
             </div>
             <div class="k7-handwritten">${escHtml(epShortTitle)}</div>
             <div class="k7-window">
@@ -1244,7 +1331,7 @@ async function initCatalog() {
             </div>
           </div>
           <div class="k7-deck-slot">
-            <iframe id="k7-mixcloud-iframe" width="100%" height="60" src="${escHtml(ep.mixcloud_embed)}" frameborder="0" allow="encrypted-media; fullscreen; autoplay; idle-detection; speaker-selection; web-share;" title="${escHtml(epTitle)} — Player"></iframe>
+            <iframe id="k7-mixcloud-iframe" width="100%" height="60" src="${escHtml(ep.active_mixcloud_embed)}" frameborder="0" allow="encrypted-media; fullscreen; autoplay; idle-detection; speaker-selection; web-share;" title="${escHtml(epTitle)} — Player"></iframe>
           </div>
           ${transportHtml}
         </div>
@@ -1441,7 +1528,9 @@ async function initCatalog() {
       audioSection.className = `audio-section page-view ${audioSection.classList.contains('active') ? 'active' : ''} theme-${s.id}`;
     }
 
-    const epsHtml = (s.episodes || []).map((ep, epIdx) => {
+    const langBadge = getActiveLangBadge();
+    const epsHtml = (s.episodes || []).map((rawEp, epIdx) => {
+      const ep = localizeEpisode(rawEp);
       const photos = ep.photos || [];
       const videos = ep.videos || [];
       const refs = ep.archive_refs || [];
@@ -1480,7 +1569,7 @@ async function initCatalog() {
               <span>• ${videos.length} ${t.dossier_videos_word}</span>
               <span>• ${refs.length} ${t.dossier_docs_word}</span>
             </div>
-            ${ep.mixcloud_embed ? `
+            ${ep.active_mixcloud_embed ? `
               <div class="k7-cassette">
                 <div class="k7-screw tl"></div><div class="k7-screw tr"></div>
                 <div class="k7-screw bl"></div><div class="k7-screw br"></div>
@@ -1488,18 +1577,18 @@ async function initCatalog() {
                   <div class="k7-label-top">
                     <span class="k7-side">SIDE A</span>
                     <span class="k7-brand">VOLTAGEM • C-60 HI-BIAS</span>
-                    <span class="k7-code">${escHtml(ep.code)}</span>
+                    <span class="k7-code">${escHtml(ep.codeDisplay || ep.code)}</span>
                   </div>
                   <div class="k7-handwritten">${escHtml(epTitle.replace(/^Episódio\s+\d+\s*[—-]\s*/i, '').replace(/^Episode\s+\d+\s*[—-]\s*/i, '').replace(/^Episodio\s+\d+\s*[—-]\s*/i, ''))}</div>
                   <div class="k7-window">
                     <span class="k7-spool"><i class="k7-hub"></i></span>
-                    <button type="button" class="k7-play-overlay" data-open-dossier="${epIdx}" data-open-tab="script" aria-label="Abrir episódio ${escHtml(epTitle)}" title="${t.dossier_open}">▶</button>
+                    <button type="button" class="k7-play-overlay" data-open-dossier="${epIdx}" data-open-tab="script" aria-label="${escHtml(epTitle)}" title="${t.dossier_open}">▶</button>
                     <span class="k7-tape-bar"><i></i></span>
                     <span class="k7-spool"><i class="k7-hub"></i></span>
                   </div>
                 </div>
                 <div class="k7-deck-slot">
-                  <iframe width="100%" height="60" loading="lazy" src="${escHtml(ep.mixcloud_embed)}" frameborder="0" allow="encrypted-media; fullscreen; autoplay; idle-detection; speaker-selection; web-share;" title="${escHtml(epTitle)} — Player"></iframe>
+                  <iframe width="100%" height="60" loading="lazy" src="${escHtml(ep.active_mixcloud_embed)}" frameborder="0" allow="encrypted-media; fullscreen; autoplay; idle-detection; speaker-selection; web-share;" title="${escHtml(epTitle)} — Player"></iframe>
                 </div>
               </div>
             ` : ''}
@@ -1513,7 +1602,7 @@ async function initCatalog() {
     detailEl.innerHTML = `
       <div class="series-banner voltagem-hero-banner">
         <div class="voltagem-banner-top">
-          <span class="badge">${st.badge} • ${s.lang}</span>
+          <span class="badge">${st.badge} • ${langBadge}</span>
           <span class="on-air-sign" aria-label="On Air"><i></i> ON AIR</span>
         </div>
         <div class="voltagem-banner-body">
@@ -1581,10 +1670,14 @@ async function initCatalog() {
   }
 
   return {
-    refreshLang() {
+    async refreshLang() {
       if (!catalog.length) return;
+      await ensureLangPack(currentLang);
       renderTabs();
       renderSeries(activeSeriesIdx);
+      if (openDossierState && !dossierBackdrop.hidden) {
+        openEpisodeDossier(openDossierState.series, openDossierState.ep, openDossierState.tab);
+      }
     },
     selectById(id) {
       const idx = catalog.findIndex(s => s.id === id);
@@ -1933,7 +2026,7 @@ function initTuristinha() {
           <div class="turi-cinema">
             <div class="turi-cinema-screen">
               ${playingHoriz
-                ? `<iframe src="https://www.youtube.com/embed/${feat.id}?autoplay=1&amp;rel=0" title="${featLoc.title}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>`
+                ? `<iframe src="https://www.youtube.com/embed/${feat.id}?autoplay=1&amp;rel=0&amp;hl=${currentLang}&amp;cc_lang_pref=${currentLang}" title="${featLoc.title}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>`
                 : `<button type="button" class="turi-poster-btn" id="turi-play-featured">
                      <img src="${feat.thumb}" alt="${featLoc.title}" />
                      <span class="turi-play-orb">▶</span>
@@ -1988,7 +2081,7 @@ function initTuristinha() {
                   <div class="phone-notch" aria-hidden="true"></div>
                   <div class="phone-screen turi-short-screen">
                     ${isPlaying
-                      ? `<iframe src="https://www.youtube.com/embed/${sh.id}?autoplay=1&amp;rel=0" title="${loc.title}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>`
+                      ? `<iframe src="https://www.youtube.com/embed/${sh.id}?autoplay=1&amp;rel=0&amp;hl=${currentLang}&amp;cc_lang_pref=${currentLang}" title="${loc.title}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>`
                       : `<button type="button" class="turi-short-poster" data-short-play="${sh.id}">
                            <img src="${sh.thumb}" alt="${loc.title}" loading="lazy" />
                            <span class="turi-short-play-badge">${c.play_short}</span>
@@ -2156,7 +2249,87 @@ function initTuristinha() {
   };
 }
 
+let envScriptPromise = null;
+function loadEnvironmentsScript() {
+  if (window.renderSeriesEnvironment) return Promise.resolve();
+  if (!envScriptPromise) {
+    envScriptPromise = new Promise(resolve => {
+      const s = document.createElement('script');
+      s.src = 'environments.js?v=13';
+      s.onload = () => resolve();
+      s.onerror = () => resolve();
+      document.body.appendChild(s);
+    });
+  }
+  return envScriptPromise;
+}
+
+function ensureWork() {
+  if (!workApi) workApi = initWork();
+  return workApi;
+}
+
+function ensureTuristinha() {
+  if (!turistinhaApi) turistinhaApi = initTuristinha();
+  return turistinhaApi;
+}
+
+let catalogInitPromise = null;
+function ensureCatalog(seriesId) {
+  if (catalogApi) {
+    if (seriesId) catalogApi.selectById(seriesId);
+    return Promise.resolve(catalogApi);
+  }
+  if (!catalogInitPromise) {
+    catalogInitPromise = loadEnvironmentsScript().then(() => initCatalog()).then(api => {
+      catalogApi = api;
+      return api;
+    });
+  }
+  return catalogInitPromise.then(api => {
+    if (seriesId && api) api.selectById(seriesId);
+    return api;
+  });
+}
+
+function activateVerticalIframes() {
+  document.querySelectorAll('#verticais iframe[data-src]').forEach(iframe => {
+    if (!iframe.getAttribute('src')) {
+      iframe.setAttribute('src', iframe.dataset.src);
+    }
+  });
+}
+
+const mobileDrawer = document.getElementById('mobile-drawer');
+const mobileDrawerClose = document.getElementById('mobile-drawer-close');
+const mobileMenuBtns = document.querySelectorAll('.mobile-menu-btn');
+
+function setMobileDrawer(open) {
+  if (!mobileDrawer) return;
+  mobileDrawer.hidden = !open;
+  document.body.classList.toggle('drawer-open', open);
+  mobileMenuBtns.forEach(btn => btn.setAttribute('aria-expanded', open ? 'true' : 'false'));
+}
+
+mobileMenuBtns.forEach(btn => {
+  btn.addEventListener('click', () => setMobileDrawer(mobileDrawer ? mobileDrawer.hidden : false));
+});
+if (mobileDrawerClose) {
+  mobileDrawerClose.addEventListener('click', () => setMobileDrawer(false));
+}
+if (mobileDrawer) {
+  mobileDrawer.addEventListener('click', e => {
+    if (e.target === mobileDrawer) setMobileDrawer(false);
+  });
+}
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape' && mobileDrawer && !mobileDrawer.hidden) {
+    setMobileDrawer(false);
+  }
+});
+
 function navigateTo(pageId, updateHash = true) {
+  setMobileDrawer(false);
   let targetPage = pageId || 'home';
   let seriesId = null;
   if (targetPage.startsWith('serie-')) {
@@ -2166,6 +2339,11 @@ function navigateTo(pageId, updateHash = true) {
   const views = document.querySelectorAll('.page-view');
   const valid = Array.from(views).some(v => v.dataset.page === targetPage);
   if (!valid) targetPage = 'home';
+
+  if (targetPage === 'work') ensureWork();
+  else if (targetPage === 'turistinha') ensureTuristinha();
+  else if (targetPage === 'audioseries') ensureCatalog(seriesId);
+  else if (targetPage === 'verticais') activateVerticalIframes();
 
   views.forEach(v => v.classList.toggle('active', v.dataset.page === targetPage));
   document.body.classList.toggle('is-inner', targetPage !== 'home');
@@ -2672,13 +2850,6 @@ document.querySelectorAll('.lang-btn').forEach(btn => {
 });
 
 applyStaticTranslations();
-workApi = initWork();
-turistinhaApi = initTuristinha();
 heroCarouselApi = initHeroCarousel();
 voiceRecorderApi = initVoiceRecorder();
-initCatalog().then(api => {
-  catalogApi = api;
-  const initialHash = window.location.hash.replace('#', '') || 'home';
-  navigateTo(initialHash, false);
-});
 navigateTo(window.location.hash.replace('#', '') || 'home', false);

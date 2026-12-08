@@ -2,10 +2,15 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b0d10" />
   <title>BEATS AND FRAMES LAB — Kiko Costato • Diretor, Criador &amp; DJ</title>
   <meta name="description" content="Beats and Frames Lab (beatsandframes.com.br): Música, imagem e histórias em movimento. Direção, conteúdo customizado, documentário, publicidade e séries." />
-  <link rel="stylesheet" href="styles.css?v=22" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Oswald:wght@600;700&family=Permanent+Marker&display=swap" />
+  <link rel="preload" as="image" href="assets/brand/hero_kiko_studio.png?v=2" fetchpriority="high" />
+  <link rel="stylesheet" href="styles.css?v=23" />
 </head>
 <body>
   <div class="inner-topbar">
@@ -35,6 +40,44 @@
         <button type="button" class="lang-btn" data-lang="ja">JP</button>
       </div>
       <span class="rec-badge">REC <i></i></span>
+      <button type="button" class="mobile-menu-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-drawer">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <div id="mobile-drawer" class="mobile-drawer" hidden role="dialog" aria-modal="true" aria-label="Menu de navegação">
+    <div class="mobile-drawer-panel">
+      <div class="mobile-drawer-head">
+        <a href="#home" class="topbar-brand" data-page-link="home" aria-label="Beats and Frames Lab — Home">
+          <img src="assets/brand/logo_transparent.png" alt="BEATS AND FRAMES LAB" class="topbar-logo-img" decoding="async" />
+        </a>
+        <button type="button" class="mobile-drawer-close" id="mobile-drawer-close" aria-label="Fechar menu">×</button>
+      </div>
+      <nav class="mobile-drawer-nav">
+        <a href="#home" data-page-link="home">Home</a>
+        <a href="#work" data-page-link="work" data-i18n="nav_work">Work</a>
+        <a href="#verticais" data-page-link="verticais" data-i18n="nav_vertical">Vertical 9:16</a>
+        <a href="#turistinha" data-page-link="turistinha" data-i18n="nav_turistinha">Turistinha</a>
+        <a href="#produtora" data-page-link="produtora" data-i18n="nav_prod">Produtora</a>
+        <a href="#sobre" data-page-link="sobre" data-i18n="nav_about">Sobre</a>
+        <a href="#audioseries" data-page-link="audioseries" data-i18n="nav_audio" class="nav-priority">Áudio-Séries</a>
+        <a href="#contato" data-page-link="contato" data-i18n="nav_contact">Contato</a>
+      </nav>
+      <div class="mobile-drawer-foot">
+        <div class="lang-switcher" role="group" aria-label="Language selector">
+          <button type="button" class="lang-btn active" data-lang="pt">PT</button>
+          <span class="lang-sep">/</span>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+          <span class="lang-sep">/</span>
+          <button type="button" class="lang-btn" data-lang="es">ES</button>
+          <span class="lang-sep">/</span>
+          <button type="button" class="lang-btn" data-lang="fr">FR</button>
+          <span class="lang-sep">/</span>
+          <button type="button" class="lang-btn" data-lang="ja">JP</button>
+        </div>
+        <span class="rec-badge">REC <i></i></span>
+      </div>
     </div>
   </div>
 
@@ -66,6 +109,9 @@
           <button type="button" class="lang-btn" data-lang="ja">JP</button>
         </div>
         <span class="rec-badge">REC <i></i></span>
+        <button type="button" class="mobile-menu-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <span></span><span></span><span></span>
+        </button>
       </div>
     </div>
 
@@ -74,7 +120,7 @@
         <div class="vf-inner">
           <div class="vf-center">
             <div class="brand-hero">
-              <img src="assets/brand/logo_transparent.png" alt="BEATS AND FRAMES LAB" class="brand-logo-img" />
+              <img src="assets/brand/logo_transparent.png" alt="BEATS AND FRAMES LAB" class="brand-logo-img" fetchpriority="high" decoding="async" />
             </div>
 
             <div class="hero-carousel" id="hero-carousel">
@@ -149,7 +195,7 @@
         <div class="phone-frame">
           <div class="phone-notch" aria-hidden="true"></div>
           <div class="phone-screen">
-            <iframe src="https://www.tiktok.com/player/v1/7678216585844165909?music_info=1&amp;description=1" title="Barata Piseira — Vídeo 01" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            <iframe data-src="https://www.tiktok.com/player/v1/7678216585844165909?music_info=1&amp;description=1" title="Barata Piseira — Vídeo 01" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
           </div>
           <div class="phone-caption">
             <strong data-i18n="vert_cap1">@baratapiseira • Vídeo 01</strong>
@@ -159,7 +205,7 @@
         <div class="phone-frame">
           <div class="phone-notch" aria-hidden="true"></div>
           <div class="phone-screen">
-            <iframe src="https://www.tiktok.com/player/v1/7678517652633029908?music_info=1&amp;description=1" title="Barata Piseira — Vídeo 02" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            <iframe data-src="https://www.tiktok.com/player/v1/7678517652633029908?music_info=1&amp;description=1" title="Barata Piseira — Vídeo 02" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
           </div>
           <div class="phone-caption">
             <strong data-i18n="vert_cap2">@baratapiseira • Vídeo 02</strong>
@@ -323,7 +369,6 @@
   </footer>
 
   <script src="https://widget.mixcloud.com/media/js/widgetApi.js" defer></script>
-  <script src="environments.js?v=13"></script>
-  <script src="app.js?v=18"></script>
+  <script src="app.js?v=19" defer></script>
 </body>
 </html>

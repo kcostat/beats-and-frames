@@ -1,0 +1,374 @@
+{
+  "EP01": {
+    "code_display": "EP01",
+    "note": "",
+    "chapters": [
+      { "label": "Apertura", "title": "Cómo válvulas, transistores y cables pelados se convirtieron en pura emoción" },
+      { "label": "Historia 1", "title": "Theremin (1920), Ondas Martenot (1928) y el Electro-Theremin de Paul Tanner" },
+      { "label": "Historia 2", "title": "Cinta magnética, BBC Radiophonic Workshop (Delia Derbyshire) y Clavioline" },
+      { "label": "Historia 3", "title": "Mellotron (1963): una cinta magnética debajo de cada tecla" },
+      { "label": "Historia 4", "title": "1964: Robert Moog, Don Buchla y el Control por Voltaje (Costa Este vs. Oeste)" },
+      { "label": "Historia 5", "title": "Monterey Pop (1967): Paul Beaver, Bernie Krause y el Moog conoce al rock" }
+    ],
+    "sound_examples": [
+      "1A — Glissando de theremin",
+      "1B — Misma nota en las Ondas Martenot",
+      "2A — Oscilador sinusoidal puro (BBC)",
+      "2B — Timbre del Clavioline",
+      "3 — Flauta y cuerdas del Mellotron",
+      "4A/4B — Onda diente de sierra cruda vs. filtro ladder abriendo y cerrando",
+      "5 — Moog modular procesando voz humana"
+    ],
+    "photos": [
+      { "title": "Delia Derbyshire", "caption": "Pionera de la música electrónica en el BBC Radiophonic Workshop (tema de Doctor Who, 1963).", "source": "Archivo Investigación Voltagem T1", "license": "Investigación Editorial" },
+      { "title": "Léon Theremin", "caption": "Inventor ruso del theremin (1920), primer instrumento electrónico tocado sin contacto físico.", "source": "Archivo Investigación Voltagem T1", "license": "Investigación Editorial" },
+      { "title": "Monterey Pop Festival (1967)", "caption": "Escenario histórico donde el Moog modular encontró al rock por primera vez con Paul Beaver y Bernie Krause.", "source": "Archivo Investigación Voltagem T1", "license": "Investigación Editorial" },
+      { "title": "Moog Modular Synthesizer", "caption": "Sistema modular controlado por voltaje creado por Robert Moog en 1964.", "source": "Archivo Investigación Voltagem T1", "license": "Investigación Editorial" },
+      { "title": "Dr. Robert Moog", "caption": "Ingeniero e inventor del sintetizador controlado por voltaje y del célebre filtro ladder.", "source": "Wikimedia Commons", "license": "Dominio público" },
+      { "title": "Mellotron M400 (Mecanismo de Cintas)", "caption": "Teclado electromecánico de 1963 que acciona cintas magnéticas individuales bajo cada tecla (usado en 'Strawberry Fields Forever').", "source": "Wikimedia Commons", "license": "CC BY-SA 4.0" },
+      { "title": "Ondas Martenot (1928)", "caption": "Instrumento electrónico francés creado por Maurice Martenot, famoso por su anillo de glissando expresivo.", "source": "Wikimedia Commons", "license": "CC BY-SA 2.0" },
+      { "title": "Manual Original Buchla 100", "caption": "Portada del manual original del sistema modular Buchla 100 (Síntesis Costa Oeste). Acervo Archive.org.", "source": "Archive.org", "license": "Archivo Histórico / Archive.org" },
+      { "title": "Scanimate y Moog Modular (1971)", "caption": "Sistema analógico Moog Modular integrado a equipo de video Scanimate (1971). Acervo Archive.org.", "source": "Archive.org", "license": "CC BY-NC-SA 4.0" }
+    ],
+    "videos": [
+      { "title": "Léon Theremin tocando su propio instrumento (archivo histórico)", "channel": "Archivo Histórico", "note": "Demostración poco común del inventor ruso controlando afinación y volumen sin contacto físico." },
+      { "title": "Creating the Theme — BBC Radiophonic Workshop & Delia Derbyshire", "channel": "Doctor Who (Oficial)", "note": "Los bastidores del montaje en cinta magnética del tema de Doctor Who en 1963." },
+      { "title": "The Mellotron: A Keyboard with the Power of an Orchestra (1965)", "channel": "British Pathé", "note": "Noticiero original de 1965 mostrando las cintas debajo de cada tecla del Mellotron." },
+      { "title": "1969: Introducing the Moog Synthesiser — BBC Tomorrow's World", "channel": "BBC Archive", "note": "Presentación histórica del Moog modular en la televisión británica." }
+    ],
+    "archive_refs": [
+      { "title": "Discovering Electronic Music (1970 — Documental)", "type": "Película • Archive.org", "note": "Documental educativo de 1970 con Paul Beaver demostrando el Moog Modular." },
+      { "title": "Scanimate & Moog Modular (1971)", "type": "Foto CC • Archive.org", "note": "Registro fotográfico histórico de 1971 de un sistema modular Moog." },
+      { "title": "Buchla 100 Owner's Manual", "type": "Manual • Archive.org", "note": "Documentación original del sistema modular Costa Oeste creado por Don Buchla." },
+      { "title": "Analog Days: The Invention and Impact of the Moog Synthesizer", "type": "Libro • Archive.org", "note": "Obra de referencia de Trevor Pinch y Frank Trocco sobre Robert Moog y Don Buchla." }
+    ]
+  },
+  "EP02": {
+    "code_display": "EP02",
+    "note": "Nota de producción: el catálogo de Wendy Carlos (Switched-On Bach, 1968) no está disponible en plataformas de streaming; en la edición de radio FM/licenciada se utiliza el fonograma original, y en versiones digitales entra un análisis didáctico con referencia alternativa.",
+    "chapters": [
+      { "label": "Apertura", "title": "Del laboratorio al disco de oro: tres Grammys con cables y osciladores" },
+      { "label": "Historia 1", "title": "Wendy Carlos y Switched-On Bach (1968), grabado línea por línea" },
+      { "label": "Historia 2", "title": "El nacimiento del Minimoog Model D (1970): quitar los cables y subir al escenario" },
+      { "label": "Historia 3", "title": "El rock progresivo abraza la máquina (Keith Emerson y Rick Wakeman)" },
+      { "label": "Historia 4", "title": "Pink Floyd, EMS VCS3 y la textura espacial en The Dark Side of the Moon" },
+      { "label": "Historia 5", "title": "Stevie Wonder y TONTO: el sintetizador gana swing y soul" }
+    ],
+    "sound_examples": [
+      "1 — Timbre barroco en el Moog (onda pulso/cuadrada con envolvente rápida)",
+      "2 — Solo de Minimoog con portamento (glide) y pitch bend",
+      "3 — 1 oscilador vs. 3 osciladores desafinados (unison gordo) en el Minimoog",
+      "4 — Secuencia analógica de 8 notas en el EMS VCS3 con barrido de filtro",
+      "5 — Bajo funk sintetizado (estilo Moog/ARP) con filtro percusivo"
+    ],
+    "photos": [
+      { "title": "Pink Floyd", "caption": "Banda británica que usó el EMS VCS3 / Synthi AKS para crear la secuencia de 'On the Run' (1973).", "source": "Archivo Investigación Voltagem T1", "license": "Investigación Editorial" },
+      { "title": "EMS Synthi VCS3", "caption": "Sintetizador británico con matriz de pines usado por Pink Floyd y el BBC Radiophonic Workshop.", "source": "Wikimedia Commons", "license": "CC BY-SA 2.0" },
+      { "title": "Keith Emerson y su Moog Modular", "caption": "El virtuosismo del rock progresivo con el gigantesco sistema modular Moog en el escenario.", "source": "Wikimedia Commons", "license": "Dominio público" },
+      { "title": "Minimoog Model D", "caption": "Lanzado en 1970, eliminó los cables de patch para llevar la síntesis sustractiva a los escenarios.", "source": "Wikimedia Commons", "license": "CC BY 2.0" },
+      { "title": "Stevie Wonder (1973)", "caption": "Pionero al llevar swing negro y emoción soul a los sintetizadores con Malcolm Cecil y TONTO.", "source": "Wikimedia Commons", "license": "Dominio público" },
+      { "title": "Manual Original Moog Minimoog Model D", "caption": "Manual del propietario del Minimoog Model D, el sintetizador portátil que llevó el Moog a los escenarios en 1970.", "source": "Archive.org", "license": "Archivo Histórico / Archive.org" }
+    ],
+    "videos": [
+      { "title": "1970: Wendy Carlos and her Moog Synthesiser — BBC Music Now", "channel": "BBC Archive", "note": "Wendy Carlos explicando y demostrando cómo grabó a Bach nota por nota en el Moog." },
+      { "title": "The Sound That Shaped Music — Minimoog Model D", "channel": "Moog Music", "note": "La creación del primer sintetizador portátil de escenario que cambió el rock y el soul." },
+      { "title": "David Gilmour demostrando el EMS Synthi AKS en 'On the Run'", "channel": "Archivo Pink Floyd", "note": "Cómo una secuencia de 8 pasos del Synthi se volvió uno de los pasajes más famosos del rock." },
+      { "title": "TONTO y Stevie Wonder — Malcolm Cecil y Robert Margouleff", "channel": "Analog Archives", "note": "El colosal sintetizador modular TONTO en los álbumes clásicos de Stevie Wonder." }
+    ],
+    "archive_refs": [
+      { "title": "Moog Minimoog Owner's Manual (Original)", "type": "Manual • Archive.org", "note": "Manual oficial de operación y hojas de patches del Minimoog Model D." },
+      { "title": "The Synthesizer Sound Machine — The Fantastic Pikes (1972)", "type": "Película • Archive.org", "note": "Corto documental de 1972 mostrando sintetizadores Moog en acción." },
+      { "title": "Playboy Interview: Wendy Carlos (1979)", "type": "Archivo • Archive.org", "note": "Entrevista histórica profunda sobre Switched-On Bach y La Naranja Mecánica." }
+    ]
+  },
+  "EP03": {
+    "code_display": "EP03",
+    "note": "",
+    "chapters": [
+      { "label": "Apertura", "title": "La carretera europea y el sonido sin blues: cuarta marcha en la Autobahn" },
+      { "label": "Historia 1", "title": "Kling Klang Studio: Kraftwerk y 'Autobahn' (1974)" },
+      { "label": "Historia 2", "title": "Tangerine Dream y la Escuela de Berlín (secuenciador Moog 960)" },
+      { "label": "Historia 3", "title": "El romanticismo cósmico: Jean-Michel Jarre y Vangelis" },
+      { "label": "Historia 4", "title": "Berlín, 1977: Kraftwerk robótico, David Bowie y Brian Eno" },
+      { "label": "Historia 5", "title": "Múnich, 1977: Giorgio Moroder, Donna Summer y 'I Feel Love'" }
+    ],
+    "sound_examples": [
+      "1 — Efecto de auto pasando (ruido blanco + filtro) y bajo motorik",
+      "2 — Secuenciador analógico de 8 pasos (Moog 960) con modulación de filtro",
+      "3 — Cuerdas analógicas (Eminent/Solina) con Phaser lento",
+      "4 — Vocoder robótico estilo Kraftwerk",
+      "5 — Línea de bajo pulsante en semicorcheas con delay sincronizado ('I Feel Love')"
+    ],
+    "photos": [
+      { "title": "Brian Eno", "caption": "Productor y músico que transformó el sintetizador en instrumento de textura y música ambient en Berlín.", "source": "Archivo Investigación Voltagem T1", "license": "Investigación Editorial" },
+      { "title": "David Bowie", "caption": "En la Trilogía de Berlín (1977), Bowie integró sintetizadores analógicos y estética electrónica al art-rock.", "source": "Archivo Investigación Voltagem T1", "license": "Investigación Editorial" },
+      { "title": "Jean-Michel Jarre", "caption": "Creador de 'Oxygène' (1976), hito del romanticismo cósmico europeo con Eminent 310 y VCS3.", "source": "Archivo Investigación Voltagem T1", "license": "Investigación Editorial" },
+      { "title": "Tangerine Dream", "caption": "Pioneros de la Escuela de Berlín que hipnotizaron a Europa con el secuenciador analógico Moog 960.", "source": "Archivo Investigación Voltagem T1", "license": "Investigación Editorial" },
+      { "title": "Vangelis", "caption": "Maestro griego del Yamaha CS-80 y de los paisajes sonoros cinematográficos.", "source": "Archivo Investigación Voltagem T1", "license": "Investigación Editorial" },
+      { "title": "Kraftwerk (1975)", "caption": "Estética hombre-máquina nacida en Kling Klang Studio, en Düsseldorf.", "source": "Wikimedia Commons", "license": "Dominio público" },
+      { "title": "Sistema Moog Modular (1973)", "caption": "Muro de osciladores, filtros y secuenciadores que moldeó la Escuela de Berlín y la música electrónica.", "source": "Wikimedia Commons", "license": "CC BY-SA 4.0" },
+      { "title": "Moog Modular System — Notas Técnicas", "caption": "Documentación técnica de los sistemas modulares Moog usados en la Escuela de Berlín y por Giorgio Moroder.", "source": "Archive.org", "license": "Archivo Histórico / Archive.org" }
+    ],
+    "videos": [
+      { "title": "Kraftwerk en BBC Tomorrow's World (1975)", "channel": "The Kraftwerk Database", "note": "Reportaje de 1975 dentro del universo electrónico de Düsseldorf y 'Autobahn'." },
+      { "title": "Giorgio Moroder explica la creación de 'I Feel Love' (1977)", "channel": "Archivo Disco/Synth", "note": "Cómo el clic sincronizado en el Moog Modular inventó el futuro de la música dance." },
+      { "title": "Oxygène: decodificando los sintetizadores de Jean-Michel Jarre", "channel": "Doctor Mix", "note": "Análisis técnico del Eminent 310, phaser Small Stone y VCS3 usados en 'Oxygène'." }
+    ],
+    "archive_refs": [
+      { "title": "Moog Modular System Service Notes", "type": "Manual Técnico • Archive.org", "note": "Diagramas de los módulos y secuenciadores Moog de la era Escuela de Berlín." },
+      { "title": "Krautrocksampler (Julian Cope, 1995)", "type": "Libro • Archive.org", "note": "Guía clásica sobre Kraftwerk, Tangerine Dream y la escena electrónica alemana." },
+      { "title": "Kraftwerk — Special MTV2 Archive", "type": "Video • Archive.org", "note": "Especial documental sobre el legado de Kling Klang Studio." }
+    ]
+  },
+  "EP04": {
+    "code_display": "EP04",
+    "note": "",
+    "chapters": [
+      { "label": "Apertura", "title": "El fin de una nota a la vez: acordes a dos manos y presets en memoria" },
+      { "label": "Historia 1", "title": "1978: Sequential Circuits Prophet-5, Oberheim y el microprocesador" },
+      { "label": "Historia 2", "title": "Funk y groove analógico: Bernie Worrell ('Mago de Woo') en el Minimoog" },
+      { "label": "Historia 3", "title": "Gary Numan y el Polymoog: la soledad eléctrica llega al nº 1" },
+      { "label": "Historia 4", "title": "Tokio, 1978: Yellow Magic Orchestra y el pop británico" },
+      { "label": "Historia 5", "title": "1983: Eurythmics y New Order conquistan el mundo" }
+    ],
+    "sound_examples": [
+      "1 — Acorde polifónico robusto en el Prophet-5 (brass/pad analógico)",
+      "2 — Bajo funk estilo Bernie Worrell ('Flash Light') en el Minimoog",
+      "3 — Preset 'Vox Humana' estilo Polymoog (Gary Numan)",
+      "4 — Arpegio rápido polifónico + percusión electrónica estilo YMO",
+      "5 — Bajo en octavas secuenciado estilo synth-pop 1983"
+    ],
+    "photos": [
+      { "title": "Sequential Circuits Prophet-5", "caption": "Primer sintetizador analógico polifónico programable con memoria de patches (1978).", "source": "Archivo Investigación Voltagem T1", "license": "Investigación Editorial" },
+      { "title": "Yamaha CS-80", "caption": "Legendario sintetizador polifónico expresivo con aftertouch polifónico (1977).", "source": "Archivo Investigación Voltagem T1", "license": "Investigación Editorial" },
+      { "title": "Gary Numan", "caption": "Pionero del synth-pop británico que llevó la alienación electrónica al nº 1 en 1979.", "source": "Wikimedia Commons", "license": "CC BY 2.0" },
+      { "title": "Moog Polymoog", "caption": "Sintetizador polifónico inmortalizado por el preset 'Vox Humana' de Gary Numan en 'Cars' (1979).", "source": "Wikimedia Commons", "license": "CC BY 2.0" },
+      { "title": "Oberheim OB-Xa", "caption": "Clásico polifónico analógico famoso por sus timbres potentes de brass y pads.", "source": "Wikimedia Commons", "license": "CC BY-SA 4.0" },
+      { "title": "Yellow Magic Orchestra (1981)", "caption": "Ryuichi Sakamoto, Haruomi Hosono y Yukihiro Takahashi anticiparon el pop electrónico global desde Tokio.", "source": "Wikimedia Commons", "license": "Dominio público" },
+      { "title": "Manual Original Oberheim", "caption": "Documentación histórica de la línea polifónica analógica Oberheim. Acervo Archive.org.", "source": "Archive.org", "license": "Archivo Histórico / Archive.org" },
+      { "title": "Manual Original Sequential Circuits Prophet-5 (1978)", "caption": "Manual del primer sintetizador polifónico programable con memoria de patches. Acervo Archive.org.", "source": "Archive.org", "license": "Archivo Histórico / Archive.org" }
+    ],
+    "videos": [
+      { "title": "Sequential Prophet-5: la historia de la revolución polifónica", "channel": "Sequential (Oficial)", "note": "Dave Smith y músicos cuentan cómo el Prophet-5 cambió el estudio y el escenario en 1978." },
+      { "title": "Los timbres de sintetizador de Bernie Worrell en Parliament-Funkadelic", "channel": "Reverb", "note": "Recreación detallada del bajo de Minimoog que sustituyó al bajo eléctrico en 'Flash Light'." },
+      { "title": "Yellow Magic Orchestra — Live at the Greek Theatre (1979)", "channel": "ALFA MUSIC (Oficial)", "note": "Registro histórico de 1979 de YMO en vivo con un muro de sintetizadores analógicos." },
+      { "title": "That Gary Numan Synth — la historia del Polymoog y 'Vox Humana'", "channel": "Alex Ball", "note": "Cómo el preset Vox Humana definió la sonoridad fría e icónica de 'Cars'." }
+    ],
+    "archive_refs": [
+      { "title": "Sequential Circuits Prophet-5 Owner's Manual", "type": "Manual • Archive.org", "note": "Manual original completo del legendario polifónico de 5 voces de Sequential Circuits." },
+      { "title": "Oberheim Xpander Owner's Manual", "type": "Manual • Archive.org", "note": "Documentación original de la ingeniería analógica polifónica de Tom Oberheim." },
+      { "title": "Smash Hits (1980) — La explosión synth-pop en las revistas", "type": "Revista • Archive.org", "note": "Archivo de época retratando a Gary Numan y el nacimiento de la cultura synth-pop." }
+    ]
+  },
+  "EP05": {
+    "code_display": "EP05",
+    "note": "",
+    "chapters": [
+      { "label": "Apertura", "title": "1983: vidrio, silicio y el salto del analógico al chip digital" },
+      { "label": "Historia 1", "title": "Fairlight CMI (1979) y Synclavier: el sueño del sampler en disquete" },
+      { "label": "Historia 2", "title": "Roland TR-808 (1980) y LinnDrum (1982): la batería sin baterista" },
+      { "label": "Historia 3", "title": "Yamaha DX7 (1983): la fiebre de la síntesis FM de John Chowning" },
+      { "label": "Historia 4", "title": "NAMM 1983: Dave Smith, Ikutaro Kakehashi y el protocolo MIDI" },
+      { "label": "Historia 5", "title": "Del synth-pop a las workstations digitales (1987–1992)" }
+    ],
+    "sound_examples": [
+      "5A — Orchestra Hit estilo Fairlight CMI (8-bit)",
+      "5B — Comparación rápida: LinnDrum vs. Roland TR-808",
+      "5C — Piano eléctrico FM (E.PIANO 1) y bajo metálico del Yamaha DX7",
+      "5D — Secuencia de bajo, arpegio y batería sincronizados por MIDI en tiempo real"
+    ],
+    "photos": [
+      { "title": "Conector MIDI de 5 Pines", "caption": "El estándar universal de 1983 que permitió que sintetizadores de marcas rivales conversaran entre sí.", "source": "Wikimedia Commons", "license": "Dominio público" },
+      { "title": "Fairlight CMI-IIx", "caption": "Estación digital australiana de 1979 con pantalla CRT y lápiz óptico que inventó el sampling moderno.", "source": "Wikimedia Commons", "license": "CC BY-SA 4.0" },
+      { "title": "LinnDrum — Folleto Original", "caption": "Caja de ritmos con samples digitales creada por Roger Linn (1982).", "source": "Wikimedia Commons", "license": "CC BY-SA 3.0" },
+      { "title": "Yamaha DX7", "caption": "El sintetizador digital FM de 1983 que vendió más de 200 mil unidades y definió los años 80.", "source": "Wikimedia Commons", "license": "Dominio público" },
+      { "title": "Especificación Oficial MIDI 1.0", "caption": "Documento técnico del protocolo MIDI 1.0 creado por Dave Smith e Ikutaro Kakehashi (1983).", "source": "Archive.org", "license": "Archivo Histórico / Archive.org" },
+      { "title": "Manual Original Fairlight CMI", "caption": "Manual del Fairlight CMI (Computer Musical Instrument), pionero del sampling digital en 1979.", "source": "Archive.org", "license": "Archivo Histórico / Archive.org" },
+      { "title": "Manual Original LinnDrum (1982)", "caption": "Manual oficial de la caja de ritmos digital LinnDrum diseñada por Roger Linn.", "source": "Archive.org", "license": "Archivo Histórico / Archive.org" }
+    ],
+    "videos": [
+      { "title": "Peter Vogel demuestra el Fairlight CMI (1980)", "channel": "Archivo Fairlight", "note": "El cocreador australiano mostrando el lápiz óptico y el sampling en 1980." },
+      { "title": "Yamaha DX7 — el sintetizador que definió los años 80", "channel": "Polyphonic", "note": "Cómo la síntesis FM cristalina conquistó a más de 200 mil músicos y desplazó a los analógicos." },
+      { "title": "Cómo las cajas de ritmos de Roger Linn moldearon cinco décadas", "channel": "Loop Kitchen", "note": "La revolución de la Linn LM-1 y la LinnDrum en el pop, de Prince a Marvin Gaye." },
+      { "title": "John Chowning: el descubrimiento de la síntesis FM y el nacimiento del DX7", "channel": "Anthony Marinelli", "note": "Entrevista con el propio investigador de Stanford que inventó la síntesis FM." }
+    ],
+    "archive_refs": [
+      { "title": "Fairlight CMI Page R Owner's Manual", "type": "Manual • Archive.org", "note": "Documentación original del revolucionario secuenciador Page R del Fairlight CMI." },
+      { "title": "LinnDrum Owner's Manual (1982)", "type": "Manual • Archive.org", "note": "Manual oficial de programación de la caja de ritmos digital LinnDrum." },
+      { "title": "Complete MIDI 1.0 Detailed Specification", "type": "Especificación • Archive.org", "note": "El documento técnico que estandarizó la comunicación entre instrumentos electrónicos." },
+      { "title": "Yamaha DX7 Voicing Program Manual (1984)", "type": "Manual • Archive.org", "note": "Documentación para programar operadores y algoritmos FM del Yamaha DX7." }
+    ]
+  },
+  "EP06": {
+    "code_display": "EP06",
+    "note": "",
+    "chapters": [
+      { "label": "Apertura", "title": "Cuando el 'fracaso comercial' cae en los sótanos y se vuelve revolución en la pista" },
+      { "label": "Historia 1", "title": "Bronx, 1982: Afrika Bambaataa, la TR-808 y 'Planet Rock'" },
+      { "label": "Historia 2", "title": "Chicago House: el pulso 4x4, Frankie Knuckles y la Roland TR-909" },
+      { "label": "Historia 3", "title": "El accidente de la Roland TB-303: Phuture crea el Acid House y cruza el Atlántico" },
+      { "label": "Historia 4", "title": "Detroit Techno: Juan Atkins, Derrick May y Kevin Saunderson" },
+      { "label": "Historia 5", "title": "1989: samplers, Korg M1 y la explosión rave" }
+    ],
+    "sound_examples": [
+      "6A — Bombo sub-grave largo de la Roland TR-808 con cencerro",
+      "6B — Línea de Roland TB-303 abriendo filtro y resonancia (Acid)",
+      "6C — Piano brillante estilo Korg M1 tocando acordes de house"
+    ],
+    "photos": [
+      { "title": "Juan Atkins", "caption": "Uno de los 'Belleville Three', pionero del Detroit Techno y de la fusión futurista entre máquinas y soul.", "source": "Archivo Investigación Voltagem T1", "license": "Investigación Editorial" },
+      { "title": "Korg M1 Workstation", "caption": "Workstation digital de 1988 famosa por el timbre 'Piano 16' que dominó el house y la cultura rave.", "source": "Wikimedia Commons", "license": "CC BY 2.0" },
+      { "title": "Roland TB-303 Bass Line", "caption": "Diseñado para reemplazar bajistas, se convirtió en el corazón burbujeante del Acid House.", "source": "Wikimedia Commons", "license": "CC BY-SA 2.0" },
+      { "title": "Roland TR-808", "caption": "Caja de ritmos analógica (1980) cuyo bombo sub-grave moldeó el hip-hop, el electro y el funk carioca.", "source": "Wikimedia Commons", "license": "CC BY-SA 2.0" },
+      { "title": "Roland TR-909", "caption": "Caja de ritmos híbrida (analógica + platillos digitales) que definió el pulso 4x4 del House y Techno.", "source": "Wikimedia Commons", "license": "CC BY-SA 3.0" },
+      { "title": "Manual Original Roland TB-303", "caption": "Manual del Bass Line Roland TB-303 (1981), cuyo uso subversivo originó el Acid House en Chicago.", "source": "Archive.org", "license": "Archivo Histórico / Archive.org" },
+      { "title": "Manual Original Roland TR-808", "caption": "Manual de la Roland TR-808 Rhythm Composer (1980), base del electro, hip-hop y funk carioca.", "source": "Archive.org", "license": "Archivo Histórico / Archive.org" },
+      { "title": "Manual Original Roland TR-909", "caption": "Manual de la caja de ritmos híbrida Roland TR-909, motor del Chicago House y Detroit Techno.", "source": "Archive.org", "license": "Archivo Histórico / Archive.org" }
+    ],
+    "videos": [
+      { "title": "DJ Pierre (Phuture) sobre la Roland TB-303 y el origen de 'Acid Tracks'", "channel": "Reverb", "note": "Relato directo del creador del Acid House sobre girar los potenciómetros de la TB-303 en Chicago." },
+      { "title": "Juan Atkins, Derrick May y Kevin Saunderson en conversación (MOCAD)", "channel": "Museum of Contemporary Art Detroit", "note": "Los tres fundadores del Detroit Techno hablando sobre máquinas, futurismo e identidad." },
+      { "title": "La historia de la Roland TB-303 en 12 temas", "channel": "Captain Pikant", "note": "Cómo el 'fracaso comercial' de Roland se convirtió en el sonido más reconocible de la electrónica." },
+      { "title": "Korg M1 Piano & Organ — los timbres clásicos del House", "channel": "Woody Piano Shack", "note": "Demostración del preset 'Piano 16' que encendió la cultura rave en 1989." }
+    ],
+    "archive_refs": [
+      { "title": "Roland TR-808 Owner's Manual (1980)", "type": "Manual • Archive.org", "note": "Manual original de la caja de ritmos analógica más influyente de la historia." },
+      { "title": "Roland TB-303 Owner's Manual (1981)", "type": "Manual • Archive.org", "note": "Manual del Bass Line que fundó accidentalmente el Acid House." },
+      { "title": "Roland TR-909 Owner's Manual (1983)", "type": "Manual • Archive.org", "note": "Manual de la caja de ritmos híbrida analógico-digital del House y el Techno." },
+      { "title": "260 Drum Machine Patterns (René-Pierre Bardet, 1987)", "type": "Libro • Archive.org", "note": "Clásico libro de programación rítmica de 1987 usado por productores de la era TR-808/909." }
+    ]
+  },
+  "EP07": {
+    "code_display": "EP07",
+    "note": "",
+    "chapters": [
+      { "label": "Apertura", "title": "El mito de Brasil 'solo guitarra y percusión' y el ingenio bajo reserva de mercado" },
+      { "label": "Historia 1", "title": "José Roberto Bertrami y Azymuth (1975–1979): ARP 2600, Moog y Oberheim" },
+      { "label": "Historia 2", "title": "Rita Lee, Lincoln Olivetti y Robson Jorge (1980–1982)" },
+      { "label": "Historia 3", "title": "Marcos Valle y el boogie playero de 'Estrelar' (1983)" },
+      { "label": "Historia 4", "title": "Tim Maia y Marcos Augusto en el Korg Polysix (1983)" },
+      { "label": "Historia 5", "title": "São Paulo, 1985: Luiz Schiavon y RPM llevan los synths a los estadios" }
+    ],
+    "sound_examples": [
+      "7A — Acordes de Fender Rhodes con solo de ARP 2600 / Minimoog estilo Bertrami",
+      "7B — Bajo de Minimoog con metales sintetizados de Oberheim estilo Olivetti",
+      "7C — Pad analógico con efecto Ensemble del Korg Polysix (Tim Maia)",
+      "7D — Synth brass analógico estilo Roland Juno-106 / Prophet-5 (RPM)"
+    ],
+    "photos": [
+      { "title": "Azymuth", "caption": "Trío carioca creador del 'Samba Doido', uniendo Fender Rhodes, ARP 2600 y Minimoog desde los años 70.", "source": "Archivo Investigación Voltagem T1", "license": "Investigación Editorial" },
+      { "title": "José Roberto Bertrami", "caption": "Tecladista y visionario de Azymuth, pionero en el uso de sintetizadores analógicos en la música brasileña.", "source": "Archivo Investigación Voltagem T1", "license": "Investigación Editorial" },
+      { "title": "Lincoln Olivetti", "caption": "Arreglista, tecladista y productor conocido como 'El Mago del Pop' brasileño en los años 70 y 80.", "source": "Archivo Investigación Voltagem T1", "license": "Investigación Editorial" },
+      { "title": "Luiz Schiavon", "caption": "Tecladista y arquitecto sonoro de RPM, referente del uso de Juno-106, Prophet-5 y DX7 en Brasil.", "source": "Archivo Investigación Voltagem T1", "license": "Investigación Editorial" },
+      { "title": "Marcos Valle", "caption": "Llevó el Minimoog y el boogie futurista a la MPB en clásicos como 'Mentira' (1973) y 'Estrelar' (1983).", "source": "Archivo Investigación Voltagem T1", "license": "Investigación Editorial" },
+      { "title": "RPM", "caption": "Fenómeno del rock brasileño de los 80 cuya firma sonora nacía del muro de teclados de Luiz Schiavon.", "source": "Archivo Investigación Voltagem T1", "license": "Investigación Editorial" },
+      { "title": "Rita Lee", "caption": "Con Tutti Frutti y luego con Roberto de Carvalho y Lincoln Olivetti, llevó el Moog y los synths al rock/pop brasileño.", "source": "Archivo Investigación Voltagem T1", "license": "Investigación Editorial" },
+      { "title": "Tim Maia", "caption": "Incorporó Minimoog y Korg Polysix en su etapa disco/soul ('Sossego' y 'Descobridor dos Sete Mares').", "source": "Archivo Investigación Voltagem T1", "license": "Investigación Editorial" },
+      { "title": "ARP 2600", "caption": "Sintetizador semimodular versátil muy utilizado por José Roberto Bertrami (Azymuth) y Stevie Wonder.", "source": "Wikimedia Commons", "license": "CC BY-SA 2.0" },
+      { "title": "Korg Polysix", "caption": "Polifónico analógico de 6 voces célebre por el efecto Ensemble escuchado en Tim Maia (1983).", "source": "Wikimedia Commons", "license": "CC BY-SA 3.0" },
+      { "title": "Roland Juno-106 en Estudio", "caption": "Polifónico accesible con chorus analógico icónico, omnipresente en el pop y rock brasileño de 1984–85.", "source": "Wikimedia Commons", "license": "CC BY-SA 2.0" },
+      { "title": "Manual Original ARP 2600", "caption": "Manual del sintetizador semimodular ARP 2600, instrumento insignia de José Roberto Bertrami (Azymuth).", "source": "Archive.org", "license": "Archivo Histórico / Archive.org" },
+      { "title": "Manual Original Korg Polysix", "caption": "Manual del Korg Polysix (1981), célebre por el efecto Ensemble en 'Descobridor dos Sete Mares' (Tim Maia).", "source": "Archive.org", "license": "Archivo Histórico / Archive.org" },
+      { "title": "Manual Original Roland Juno-106 (1984)", "caption": "Manual del Roland Juno-106, uno de los sintetizadores más presentes en el rock y pop brasileño de los 80.", "source": "Archive.org", "license": "Archivo Histórico / Archive.org" }
+    ],
+    "videos": [
+      { "title": "Marcos Valle y el Sintetizador Brasileño", "channel": "Claquete de Papel", "note": "Minidocumental sobre el uso pionero de sintetizadores por Marcos Valle en la MPB." },
+      { "title": "Quién fue Lincoln Olivetti, la máquina de crear éxitos", "channel": "Nexo Jornal", "note": "La historia del arreglista que revolucionó el sonido pop y electrónico en los estudios cariocas." },
+      { "title": "Lincoln Olivetti en estudio con DJ Memê produciendo a Lulu Santos", "channel": "Archivo de Estudio", "note": "Registro poco común entre bastidores mostrando a Lincoln Olivetti creando arreglos de teclado." },
+      { "title": "Especial Luiz Schiavon — RPM, teclados y sintetizadores en el rock brasileño", "channel": "Júlio Ettore", "note": "Entrevistas y bastidores de la arquitectura de teclados de RPM en los años 80." }
+    ],
+    "archive_refs": [
+      { "title": "ARP 2600 Owner's Manual", "type": "Manual • Archive.org", "note": "Manual del sintetizador semimodular célebre en manos de José Roberto Bertrami." },
+      { "title": "Korg Polysix Owner's Manual", "type": "Manual • Archive.org", "note": "Manual del Korg Polysix y de su icónico circuito Ensemble." },
+      { "title": "Roland Juno-106 Owner's Manual (1984)", "type": "Manual • Archive.org", "note": "Manual oficial del polifónico analógico que definió el pop brasileño de 1984–85." }
+    ]
+  },
+  "EP08": {
+    "code_display": "EP08",
+    "note": "",
+    "chapters": [
+      { "label": "Apertura", "title": "Todo cabe en un portátil — ¿por qué volvieron los cables reales?" },
+      { "label": "Historia 1", "title": "Virtual Analog (Nord Lead, Virus) y el nacimiento de los plugins VST (1995–1999)" },
+      { "label": "Historia 2", "title": "Año 2001: Daft Punk y el corazón humano dentro de la computadora y el vocoder" },
+      { "label": "Historia 3", "title": "La década 'in the box': wavetables, Massive, Serum y emoción sintética" },
+      { "label": "Historia 4", "title": "El regreso del analógico y la fiebre modular Eurorack (Dieter Doepfer)" },
+      { "label": "Historia 5", "title": "El presente híbrido: analógico, digital y software en el mismo proyecto" }
+    ],
+    "sound_examples": [
+      "8A — Acorde analógico vs. emulación en plugin VST",
+      "8B — Vocoder estilo Daft Punk sobre acorde sintético",
+      "8C — Modulación de wavetable moderna (de suave a agresiva)",
+      "8D — Patch generativo de sintetizador modular Eurorack"
+    ],
+    "photos": [
+      { "title": "Radiohead", "caption": "En 'Kid A' (2000), la banda reinventó el rock con Prophet-5, Ondas Martenot y manipulación digital.", "source": "Archivo Investigación Voltagem T1", "license": "Investigación Editorial" },
+      { "title": "Tame Impala", "caption": "Kevin Parker representa el estudio híbrido contemporáneo, combinando synths vintage Roland/Sequential y DAW.", "source": "Archivo Investigación Voltagem T1", "license": "Investigación Editorial" },
+      { "title": "Clavia Nord Lead", "caption": "Inauguró la era Virtual Analog en 1995, devolviendo los controles físicos al universo digital.", "source": "Wikimedia Commons", "license": "CC BY-SA 3.0" },
+      { "title": "Doepfer A-100 (Eurorack)", "caption": "Sistema modular creado por Dieter Doepfer en 1995 que disparó el renacimiento analógico.", "source": "Wikimedia Commons", "license": "CC BY 3.0" },
+      { "title": "Sintetizador Modular Eurorack", "caption": "El retorno táctil de los cables de patch y módulos híbridos en el siglo XXI.", "source": "Wikimedia Commons", "license": "CC BY-SA 4.0" },
+      { "title": "Catálogo Doepfer A-100 (Estándar Eurorack)", "caption": "Catálogo del sistema Doepfer A-100 (1995), que estableció el estándar modular Eurorack mundial.", "source": "Archive.org", "license": "Archivo Histórico / Archive.org" }
+    ],
+    "videos": [
+      { "title": "Dieter Doepfer: la historia y el futuro de los modulares Eurorack", "channel": "DivKid", "note": "El ingeniero alemán explica cómo el sistema A-100 creó el estándar modular moderno." },
+      { "title": "Prophet-5 en 'Everything In Its Right Place' (Radiohead)", "channel": "Alex Ball", "note": "La combinación de analógico vintage y manipulación digital que abrió el siglo XXI." },
+      { "title": "Dentro del estudio híbrido de Tame Impala (Kevin Parker)", "channel": "Mix with the Masters", "note": "Cómo el hardware vintage y la producción digital conviven en el mismo flujo creativo." }
+    ],
+    "archive_refs": [
+      { "title": "Doepfer A-100 Eurorack Catalogue", "type": "Catálogo • Archive.org", "note": "Catálogo del sistema modular A-100 que dio origen al formato Eurorack." },
+      { "title": "Doepfer A-100 Owner's Manual", "type": "Manual • Archive.org", "note": "Manual técnico original del ecosistema modular Doepfer." },
+      { "title": "User Manual Clavia Nord Lead 2X", "type": "Manual • Archive.org", "note": "Documentación de la familia Nord Lead que inauguró la síntesis Virtual Analog." },
+      { "title": "Modulations: A History of Electronic Music (2000)", "type": "Libro • Archive.org", "note": "Panorama editorial de la música electrónica en el cambio al siglo XXI." }
+    ]
+  },
+  "EP09_EXTRA_Brasil": {
+    "code_display": "EP09 EXTRA — Brasil",
+    "note": "",
+    "chapters": [
+      { "label": "Bloque 1", "title": "La llegada física: dictadura militar, Reserva de Mercado y técnicos artesanales (CCDB, Sigla, Odeon)" },
+      { "label": "Bloques 2–3", "title": "Azymuth ('Samba Doido') y Marcos Valle en el bossa-funk futurista" },
+      { "label": "Bloques 4–5", "title": "Psicodelia y Soul Cósmico: Rita Lee & Tutti Frutti y Tim Maia" },
+      { "label": "Bloques 6–7", "title": "Lincoln Olivetti & Robson Jorge ('El Mago del Pop') y Guilherme Arantes" },
+      { "label": "Bloques 8–9", "title": "La fiebre del synth-pop: Ritchie ('Menina Veneno') y Lulu Santos" },
+      { "label": "Bloques 10–11", "title": "La catedral de teclados del rock brasileño: RPM (Luiz Schiavon) y Metrô" },
+      { "label": "Bloques 12–14", "title": "Revolución periférica y legado: DJ Marlboro (TR-808), Fernanda Abreu, Manguebeat y Suba" }
+    ],
+    "sound_examples": [
+      "9A — Línea de bajo de Minimoog con pitch-bend elástico",
+      "9B — Solo cortante de Minimoog con filtro ladder",
+      "9C — Acordes staccato y brass percusivo de Prophet-5",
+      "9D — Piano eléctrico digital FM cristalino del Yamaha DX7",
+      "9E — Brass analógico con cuerpo y chorus del Roland Juno-106",
+      "9F — Bombo sub-grave resonante de la Roland TR-808"
+    ],
+    "photos": [
+      { "title": "Azymuth", "caption": "Trío carioca creador del 'Samba Doido', uniendo Fender Rhodes, ARP 2600 y Minimoog desde los años 70.", "source": "Archivo Investigación Voltagem T1", "license": "Investigación Editorial" },
+      { "title": "DJ Marlboro", "caption": "Pionero del funk carioca al introducir el sub-grave de la Roland TR-808 en los bailes de Río.", "source": "Archivo Investigación Voltagem T1", "license": "Investigación Editorial" },
+      { "title": "Fernanda Abreu", "caption": "Inauguró la era del sampling, groove electrónico y pop carioca moderno en 'Rio 40 Graus' (1992).", "source": "Archivo Investigación Voltagem T1", "license": "Investigación Editorial" },
+      { "title": "Guilherme Arantes", "caption": "Maestro de las melodías pop brasileñas guiadas por Prophet-5, Oberheim y Yamaha DX7.", "source": "Archivo Investigación Voltagem T1", "license": "Investigación Editorial" },
+      { "title": "José Roberto Bertrami", "caption": "Tecladista y visionario de Azymuth, pionero en el uso de sintetizadores analógicos en la música brasileña.", "source": "Archivo Investigación Voltagem T1", "license": "Investigación Editorial" },
+      { "title": "Lincoln Olivetti", "caption": "Arreglista, tecladista y productor conocido como 'El Mago del Pop' brasileño en los años 70 y 80.", "source": "Archivo Investigación Voltagem T1", "license": "Investigación Editorial" },
+      { "title": "Luiz Schiavon", "caption": "Tecladista y arquitecto sonoro de RPM, referente del uso de Juno-106, Prophet-5 y DX7 en Brasil.", "source": "Archivo Investigación Voltagem T1", "license": "Investigación Editorial" },
+      { "title": "Lulu Santos", "caption": "En 'Tempos Modernos' (1982), unió guitarra pop y arreglos electrónicos firmados junto a Liminha.", "source": "Archivo Investigación Voltagem T1", "license": "Investigación Editorial" },
+      { "title": "Marcos Valle", "caption": "Llevó el Minimoog y el boogie futurista a la MPB en clásicos como 'Mentira' (1973) y 'Estrelar' (1983).", "source": "Archivo Investigación Voltagem T1", "license": "Investigación Editorial" },
+      { "title": "Metrô", "caption": "Grupo paulista de synth-pop elegante responsable de 'Beat Acelerado' (1985).", "source": "Archivo Investigación Voltagem T1", "license": "Investigación Editorial" },
+      { "title": "Minimoog Model D", "caption": "El sintetizador analógico monofónico portátil de 1970 que definió solos y bajos en todo el mundo.", "source": "Archivo Investigación Voltagem T1", "license": "Investigación Editorial" },
+      { "title": "RPM", "caption": "Fenómeno del rock brasileño de los 80 cuya firma sonora nacía del muro de teclados de Luiz Schiavon.", "source": "Archivo Investigación Voltagem T1", "license": "Investigación Editorial" },
+      { "title": "Rita Lee", "caption": "Con Tutti Frutti y luego con Roberto de Carvalho y Lincoln Olivetti, llevó el Moog y los synths al rock/pop brasileño.", "source": "Archivo Investigación Voltagem T1", "license": "Investigación Editorial" },
+      { "title": "Ritchie", "caption": "Ícono del synth-pop brasileño en 1983 con 'Menina Veneno' y timbres memorables de sintetizador.", "source": "Archivo Investigación Voltagem T1", "license": "Investigación Editorial" },
+      { "title": "Roland TR-808", "caption": "Caja de ritmos analógica (1980) cuyo bombo sub-grave moldeó el hip-hop, el electro y el funk carioca.", "source": "Archivo Investigación Voltagem T1", "license": "Investigación Editorial" },
+      { "title": "Sequential Circuits Prophet-5", "caption": "Primer sintetizador analógico polifónico programable con memoria de patches (1978).", "source": "Archivo Investigación Voltagem T1", "license": "Investigación Editorial" },
+      { "title": "Tim Maia", "caption": "Incorporó Minimoog y Korg Polysix en su etapa disco/soul ('Sossego' y 'Descobridor dos Sete Mares').", "source": "Archivo Investigación Voltagem T1", "license": "Investigación Editorial" },
+      { "title": "Yamaha DX7", "caption": "El sintetizador digital FM de 1983 que vendió más de 200 mil unidades y definió los años 80.", "source": "Archivo Investigación Voltagem T1", "license": "Investigación Editorial" }
+    ],
+    "videos": [
+      { "title": "Documental: Lincoln Olivetti — El Mago del Pop Brasileño", "channel": "Archivo Documental BR", "note": "Teaser/estreno del documental dedicado al maestro de los sintetizadores en Brasil." },
+      { "title": "El legado sonoro de José Roberto Bertrami (Azymuth)", "channel": "DiGi2 Filmes", "note": "Tributo a la genialidad armónica y electrónica del fundador de Azymuth." },
+      { "title": "Ritchie — Menina Veneno (Videoclip Original de 1983)", "channel": "Archivo TV 1983", "note": "El hito visual y sonoro de la fiebre del synth-pop brasileño en 1983." }
+    ],
+    "archive_refs": [
+      { "title": "Moog Minimoog Schematics", "type": "Esquemático • Archive.org", "note": "Diagramas electrónicos esenciales para el mantenimiento artesanal de synths en el Brasil de los 70/80." },
+      { "title": "Roland TR-808 Service Notes (1983)", "type": "Notas Técnicas • Archive.org", "note": "Circuitos originales de la caja de ritmos que fundó el Miami Bass y el Funk Carioca." },
+      { "title": "Sequential Circuits Prophet-5 Service Manual", "type": "Manual Técnico • Archive.org", "note": "Documentación del polifónico favorito de Guilherme Arantes, Lincoln Olivetti y Luiz Schiavon." }
+    ]
+  }
+}
