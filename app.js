@@ -516,6 +516,14 @@ const FILTERS = {
 
 const WORKS = [
   {
+    id: '_sOtOC1IOZw', cat: 'publicidade',
+    pt: { label: 'REEL • DIREÇÃO', title: 'REEL DE DIREÇÃO — KIKO COSTATO', client: 'PORTFÓLIO COMERCIAL & DIREÇÃO', specs: ['DIREÇÃO', 'MONTAGEM', 'REEL', 'PUBLICIDADE'] },
+    en: { label: 'REEL • DIRECTING', title: 'DIRECTING REEL — KIKO COSTATO', client: 'COMMERCIAL & DIRECTING REEL', specs: ['DIRECTION', 'EDITING', 'REEL', 'ADVERTISING'] },
+    es: { label: 'REEL • DIRECCIÓN', title: 'REEL DE DIRECCIÓN — KIKO COSTATO', client: 'PORTAFOLIO COMERCIAL & DIRECCIÓN', specs: ['DIRECCIÓN', 'MONTAJE', 'REEL', 'PUBLICIDAD'] },
+    fr: { label: 'REEL • RÉALISATION', title: 'REEL DE RÉALISATION — KIKO COSTATO', client: 'PORTFOLIO COMMERCIAL & RÉALISATION', specs: ['RÉALISATION', 'MONTAGE', 'REEL', 'PUBLICITÉ'] },
+    ja: { label: 'REEL • 監督作品', title: 'ディレクション・リール — KIKO COSTATO', client: 'コマーシャル＆監督リール', specs: ['監督', '編集', 'REEL', '広告'] }
+  },
+  {
     id: 'iRX4hQe8Kf8', cat: 'series',
     pt: { label: 'SÉRIES', title: 'MASTERCHEF BRASIL', client: 'BAND / ENDEMOL SHINE', specs: ['DIREÇÃO', 'ABERTURAS', '2023–2024', 'TV / STREAMING'] },
     en: { label: 'SERIES', title: 'MASTERCHEF BRAZIL', client: 'BAND / ENDEMOL SHINE', specs: ['DIRECTION', 'OPENING TITLES', '2023–2024', 'TV / STREAMING'] },
@@ -538,12 +546,6 @@ const WORKS = [
     pt: { label: 'CONTEÚDO', title: 'LABORATÓRIO DA LUTA — PROMO 1ª TEMP.', client: 'MIXER FILMS / COMBATE', specs: ['DIREÇÃO', '1ª TEMPORADA', 'PROMO', 'COMBATE'] },
     en: { label: 'CONTENT', title: 'FIGHT LAB — SEASON 1 PROMO', client: 'MIXER FILMS / COMBATE', specs: ['DIRECTION', 'SEASON 1', 'PROMO', 'COMBATE'] },
     es: { label: 'CONTENIDO', title: 'LABORATORIO DE LA LUCHA — PROMO T1', client: 'MIXER FILMS / COMBATE', specs: ['DIRECCIÓN', 'TEMPORADA 1', 'PROMO', 'COMBATE'] }
-  },
-  {
-    id: '_sOtOC1IOZw', cat: 'publicidade',
-    pt: { label: 'PUBLICIDADE', title: 'BEST COMMERCIAL WORK', client: 'PORTFÓLIO COMERCIAL', specs: ['DIREÇÃO', 'MONTAGEM', 'REEL', 'PUBLICIDADE'] },
-    en: { label: 'ADVERTISING', title: 'BEST COMMERCIAL WORK', client: 'COMMERCIAL REEL', specs: ['DIRECTION', 'EDITING', 'REEL', 'ADVERTISING'] },
-    es: { label: 'PUBLICIDAD', title: 'BEST COMMERCIAL WORK', client: 'PORTAFOLIO COMERCIAL', specs: ['DIRECCIÓN', 'MONTAJE', 'REEL', 'PUBLICIDAD'] }
   },
   {
     id: 'OvWO7CfaYr8', cat: 'publicidade',
@@ -878,7 +880,7 @@ function initWork() {
         <article class="thumb-card ${idx === currentIndex ? 'active' : ''}" data-idx="${idx}">
           <div class="thumb-img-wrap">
             <span class="thumb-num">${num}</span>
-            <img src="https://i.ytimg.com/vi/${w.id}/hqdefault.jpg" alt="${loc.title}" loading="lazy" />
+            <img src="https://i.ytimg.com/vi/${w.id}/hqdefault.jpg" alt="${loc.title}" loading="lazy" decoding="async" />
           </div>
           <div class="thumb-client">${loc.client}</div>
           <div class="thumb-sub">${loc.title}</div>
@@ -894,6 +896,43 @@ function initWork() {
         stageEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
       };
     });
+
+    const dotsEl = document.getElementById('work-car-dots');
+    if (dotsEl) {
+      dotsEl.innerHTML = currentList.map((_, i) =>
+        `<button type="button" class="work-car-dot ${i === currentIndex ? 'active' : ''}" data-widx="${i}" aria-label="${i + 1}"></button>`
+      ).join('');
+      dotsEl.querySelectorAll('.work-car-dot').forEach(dot => {
+        dot.onclick = () => {
+          currentIndex = Number(dot.dataset.widx);
+          renderStage(false);
+          renderThumbs();
+        };
+      });
+    }
+
+    const activeCard = stripEl.querySelector(`.thumb-card[data-idx="${currentIndex}"]`);
+    if (activeCard) {
+      const left = activeCard.offsetLeft - Math.max(0, (stripEl.clientWidth - activeCard.clientWidth) / 2);
+      stripEl.scrollTo({ left, behavior: 'smooth' });
+    }
+  }
+
+  const workPrevBtn = document.getElementById('work-car-prev');
+  const workNextBtn = document.getElementById('work-car-next');
+  if (workPrevBtn) {
+    workPrevBtn.onclick = () => {
+      currentIndex = (currentIndex - 1 + currentList.length) % currentList.length;
+      renderStage(false);
+      renderThumbs();
+    };
+  }
+  if (workNextBtn) {
+    workNextBtn.onclick = () => {
+      currentIndex = (currentIndex + 1) % currentList.length;
+      renderStage(false);
+      renderThumbs();
+    };
   }
 
   function setFilter(catId) {

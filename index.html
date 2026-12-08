@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Oswald:wght@600;700&family=Permanent+Marker&display=swap" />
   <link rel="preload" as="image" href="assets/brand/hero_kiko_studio.png?v=2" fetchpriority="high" />
-  <link rel="stylesheet" href="styles.css?v=24" />
+  <link rel="stylesheet" href="styles.css?v=25" />
 </head>
 <body>
   <div class="inner-topbar">
@@ -177,7 +177,6 @@
       </div>
 
       <div id="featured-stage" class="featured-stage"></div>
-      <div id="thumb-strip" class="thumb-strip"></div>
 
       <article class="work-manifesto" aria-labelledby="work-manifesto-title">
         <div class="work-manifesto-head">
@@ -193,6 +192,15 @@
           <p class="work-manifesto-closing">Mais do que uma produtora, a Beats and Frames é uma parceira no desenvolvimento de conteúdo: entende o desafio, ajuda a definir o caminho e transforma ideias em narrativas feitas para conectar marcas e pessoas.</p>
         </div>
       </article>
+
+      <div class="work-carousel" id="work-carousel">
+        <div id="thumb-strip" class="thumb-strip work-carousel-track"></div>
+        <div class="work-carousel-controls">
+          <button type="button" class="work-car-arrow" id="work-car-prev" aria-label="Anterior">‹</button>
+          <div class="work-car-dots" id="work-car-dots"></div>
+          <button type="button" class="work-car-arrow" id="work-car-next" aria-label="Próximo">›</button>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -386,6 +394,6 @@
   </footer>
 
   <script src="https://widget.mixcloud.com/media/js/widgetApi.js" defer></script>
-  <script src="app.js?v=20" defer></script>
+  <script src="app.js?v=21" defer></script>
 </body>
 </html>
