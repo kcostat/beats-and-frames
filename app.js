@@ -1187,6 +1187,16 @@ async function initCatalog() {
     const nextEp = curIdx < episodes.length - 1 ? episodes[curIdx + 1] : null;
     const prevLabel = prevEp ? `${prevEp.code} — ${getEpTitle(prevEp)}` : '';
     const nextLabel = nextEp ? `${nextEp.code} — ${getEpTitle(nextEp)}` : '';
+    const autoNextOn = localStorage.getItem('bf_voltagem_autonext') !== '0';
+
+    const deckLabels = {
+      pt: { host: 'COM KIKO COSTATO • PODCAST ORIGINAL', deckA: 'DECK A • NO AR', deckB: 'DECK B • PRÓXIMA FITA', loadNext: 'CARREGAR FITA ⏭', autoNext: 'AUTO PRÓXIMA', rack: 'TODAS AS FITAS DA TEMPORADA', playing: 'NO DECK' },
+      en: { host: 'WITH KIKO COSTATO • ORIGINAL PODCAST', deckA: 'DECK A • ON AIR', deckB: 'DECK B • NEXT TAPE', loadNext: 'LOAD TAPE ⏭', autoNext: 'AUTO NEXT', rack: 'ALL SEASON TAPES', playing: 'IN DECK' },
+      es: { host: 'CON KIKO COSTATO • PODCAST ORIGINAL', deckA: 'DECK A • AL AIRE', deckB: 'DECK B • PRÓXIMA CINTA', loadNext: 'CARGAR CINTA ⏭', autoNext: 'AUTO SIGUIENTE', rack: 'TODAS LAS CINTAS', playing: 'EN DECK' },
+      fr: { host: 'AVEC KIKO COSTATO • PODCAST ORIGINAL', deckA: 'DECK A • À L’ANTENNE', deckB: 'DECK B • CASSETTE SUIVANTE', loadNext: 'CHARGER ⏭', autoNext: 'AUTO SUIVANT', rack: 'TOUTES LES CASSETTES', playing: 'EN LECTURE' },
+      ja: { host: 'KIKO COSTATO • オリジナルポッドキャスト', deckA: 'DECK A • 再生中', deckB: 'DECK B • 次のテープ', loadNext: '次を再生 ⏭', autoNext: '自動連続再生', rack: '全エピソードテープ', playing: '再生中' }
+    };
+    const dLbl = deckLabels[currentLang] || deckLabels.pt;
 
     const transportHtml = episodes.length > 1 ? `
       <div class="k7-transport-deck" role="group" aria-label="Tape Deck Controls">
@@ -1207,44 +1217,71 @@ async function initCatalog() {
           <span class="k7-key-label">EJECT</span>
         </button>
       </div>
+      <div class="k7-auto-row">
+        <button type="button" class="k7-auto-toggle ${autoNextOn ? 'is-on' : ''}" id="k7-btn-autonext" aria-pressed="${autoNextOn ? 'true' : 'false'}">
+          <i></i> ${dLbl.autoNext}: <strong>${autoNextOn ? 'ON' : 'OFF'}</strong>
+        </button>
+      </div>
     ` : '';
 
     const mixcloudDossierHtml = ep.mixcloud_embed ? `
-      <div class="k7-cassette k7-cassette-dossier" id="k7-dossier-deck">
-        <div class="k7-screw tl"></div><div class="k7-screw tr"></div>
-        <div class="k7-screw bl"></div><div class="k7-screw br"></div>
-        <div class="k7-label">
-          <div class="k7-label-top">
-            <span class="k7-side">SIDE A</span>
-            <span class="k7-brand">VOLTAGEM • C-60 HI-BIAS</span>
-            <span class="k7-code">${escHtml(ep.code)}</span>
+      <div class="k7-deck-unit">
+        <div class="k7-deck-unit-label">${dLbl.deckA}</div>
+        <div class="k7-cassette k7-cassette-dossier" id="k7-dossier-deck">
+          <div class="k7-screw tl"></div><div class="k7-screw tr"></div>
+          <div class="k7-screw bl"></div><div class="k7-screw br"></div>
+          <div class="k7-label">
+            <div class="k7-label-top">
+              <span class="k7-side">SIDE A</span>
+              <span class="k7-brand">VOLTAGEM • C-60 HI-BIAS</span>
+              <span class="k7-code">${escHtml(ep.code)}</span>
+            </div>
+            <div class="k7-handwritten">${escHtml(epShortTitle)}</div>
+            <div class="k7-window">
+              <span class="k7-spool"><i class="k7-hub"></i></span>
+              <span class="k7-tape-bar"><i></i></span>
+              <span class="k7-spool"><i class="k7-hub"></i></span>
+            </div>
           </div>
-          <div class="k7-handwritten">${escHtml(epShortTitle)}</div>
-          <div class="k7-window">
-            <span class="k7-spool"><i class="k7-hub"></i></span>
-            <span class="k7-tape-bar"><i></i></span>
-            <span class="k7-spool"><i class="k7-hub"></i></span>
+          <div class="k7-deck-slot">
+            <iframe id="k7-mixcloud-iframe" width="100%" height="60" src="${escHtml(ep.mixcloud_embed)}" frameborder="0" allow="encrypted-media; fullscreen; autoplay; idle-detection; speaker-selection; web-share;" title="${escHtml(epTitle)} — Player"></iframe>
           </div>
+          ${transportHtml}
         </div>
-        <div class="k7-deck-slot">
-          <iframe width="100%" height="60" src="${escHtml(ep.mixcloud_embed)}" frameborder="0" allow="encrypted-media; fullscreen; autoplay; idle-detection; speaker-selection; web-share;" title="${escHtml(epTitle)} — Player"></iframe>
-        </div>
-        ${transportHtml}
       </div>
     ` : transportHtml;
 
-    const rackLabels = {
-      pt: { title: 'OUTRAS FITAS DA TEMPORADA', playing: 'NO DECK' },
-      en: { title: 'SEASON TAPE RACK', playing: 'IN DECK' },
-      es: { title: 'OTRAS CINTAS DE LA TEMPORADA', playing: 'EN DECK' },
-      fr: { title: 'AUTRES CASSETTES DE LA SAISON', playing: 'EN LECTURE' },
-      ja: { title: 'シーズンの他のテープ', playing: '再生中' }
-    };
-    const rLbl = rackLabels[currentLang] || rackLabels.pt;
+    const nextEpShortTitle = nextEp ? getEpTitle(nextEp)
+      .replace(/^Episódio\s+\d+\s*[—-]\s*/i, '')
+      .replace(/^Episode\s+\d+\s*[—-]\s*/i, '')
+      .replace(/^Episodio\s+\d+\s*[—-]\s*/i, '') : '';
+
+    const nextTapeHtml = nextEp ? `
+      <div class="k7-deck-unit k7-deck-unit-next">
+        <div class="k7-deck-unit-label">${dLbl.deckB}</div>
+        <button type="button" class="k7-cassette k7-cassette-next" id="k7-next-cassette-btn" title="${escHtml(nextLabel)}">
+          <div class="k7-screw tl"></div><div class="k7-screw tr"></div>
+          <div class="k7-screw bl"></div><div class="k7-screw br"></div>
+          <div class="k7-label">
+            <div class="k7-label-top">
+              <span class="k7-side">SIDE B</span>
+              <span class="k7-brand">VOLTAGEM • C-60 HI-BIAS</span>
+              <span class="k7-code">${escHtml(nextEp.code)}</span>
+            </div>
+            <div class="k7-handwritten">${escHtml(nextEpShortTitle)}</div>
+            <div class="k7-window">
+              <span class="k7-spool"><i class="k7-hub"></i></span>
+              <span class="k7-next-cta-pill">${dLbl.loadNext}</span>
+              <span class="k7-spool"><i class="k7-hub"></i></span>
+            </div>
+          </div>
+        </button>
+      </div>
+    ` : '';
 
     const tapeRackHtml = episodes.length > 1 ? `
       <div class="dossier-tape-rack">
-        <div class="dossier-rack-title">${rLbl.title} (${episodes.length})</div>
+        <div class="dossier-rack-title">${dLbl.rack} (${episodes.length})</div>
         <div class="dossier-rack-list">
           ${episodes.map((itemEp, i) => {
             const isCurrent = i === curIdx;
@@ -1259,7 +1296,7 @@ async function initCatalog() {
                   <span class="dossier-rack-code">${escHtml(itemEp.code)}${itemEp.duration ? ` • ${escHtml(itemEp.duration)}` : ''}</span>
                   <span class="dossier-rack-name">${escHtml(itemTitle)}</span>
                 </span>
-                ${isCurrent ? `<span class="dossier-rack-badge">${rLbl.playing}</span>` : `<span class="dossier-rack-go">▶</span>`}
+                ${isCurrent ? `<span class="dossier-rack-badge">${dLbl.playing}</span>` : `<span class="dossier-rack-go">▶</span>`}
               </button>
             `;
           }).join('')}
@@ -1268,19 +1305,29 @@ async function initCatalog() {
     ` : '';
 
     modal.innerHTML = `
+      <div class="dossier-brand-bar">
+        <div class="dossier-brand-left">
+          <img src="assets/brand/logo_transparent.png" alt="BEATS AND FRAMES LAB" class="dossier-bf-logo" />
+          <div class="dossier-voltagem-lockup">
+            <span class="dossier-voltagem-word">VOLTAGEM</span>
+            <span class="dossier-voltagem-host">${dLbl.host}</span>
+          </div>
+        </div>
+        <button type="button" class="dossier-close" id="dossier-close-btn" aria-label="Fechar">×</button>
+      </div>
       <div class="dossier-workspace">
         <aside class="dossier-left-pane">
-          <div class="dossier-left-head">
-            <div class="dossier-eyebrow">${escHtml(ep.code)} • ${escHtml(ep.period || '')}${ep.duration ? ` • ${escHtml(ep.duration)}` : ''} • ${escHtml(series.lang)}</div>
-            <button type="button" class="dossier-close dossier-close-mobile" id="dossier-close-btn-mobile" aria-label="Fechar">×</button>
-          </div>
-          <h3>${escHtml(epTitle)}</h3>
-          <p class="dossier-synopsis">${escHtml(epSynopsis)}</p>
-          ${synths.length ? `<div class="ep-tags">${synths.map(x => `<span class="ep-tag">${escHtml(x)}</span>`).join('')}</div>` : ''}
           ${mixcloudDossierHtml}
+          ${nextTapeHtml}
           ${tapeRackHtml}
         </aside>
         <section class="dossier-right-pane">
+          <div class="dossier-ep-intro">
+            <div class="dossier-eyebrow">${escHtml(ep.code)} • ${escHtml(ep.period || '')}${ep.duration ? ` • ${escHtml(ep.duration)}` : ''} • ${escHtml(series.lang)}</div>
+            <h3>${escHtml(epTitle)}</h3>
+            <p class="dossier-synopsis">${escHtml(epSynopsis)}</p>
+            ${synths.length ? `<div class="ep-tags">${synths.map(x => `<span class="ep-tag">${escHtml(x)}</span>`).join('')}</div>` : ''}
+          </div>
           <div class="dossier-tabs" role="tablist">
             <div class="dossier-tabs-group">
               <button type="button" class="dossier-tab" data-tab="script">${t.dossier_tab_script} (${chapters.length})</button>
@@ -1288,17 +1335,14 @@ async function initCatalog() {
               <button type="button" class="dossier-tab" data-tab="refs">${t.dossier_tab_refs} (${videos.length + refs.length})</button>
               <button type="button" class="dossier-tab" data-tab="tracks">${t.dossier_tab_tracks} (${items.length})</button>
             </div>
-            <button type="button" class="dossier-close dossier-close-desktop" id="dossier-close-btn" aria-label="Fechar">×</button>
           </div>
           <div class="dossier-body" id="dossier-body"></div>
         </section>
       </div>
     `;
 
-    const closeBtnDesktop = modal.querySelector('#dossier-close-btn');
-    const closeBtnMobile = modal.querySelector('#dossier-close-btn-mobile');
-    if (closeBtnDesktop) closeBtnDesktop.onclick = closeDossier;
-    if (closeBtnMobile) closeBtnMobile.onclick = closeDossier;
+    const closeBtn = modal.querySelector('#dossier-close-btn');
+    if (closeBtn) closeBtn.onclick = closeDossier;
 
     modal.querySelectorAll('.dossier-tab').forEach(btn => {
       btn.onclick = () => renderTabContent(btn.dataset.tab);
@@ -1319,13 +1363,43 @@ async function initCatalog() {
     const rewBtn = modal.querySelector('#k7-btn-rew');
     const ffBtn = modal.querySelector('#k7-btn-ff');
     const ejectBtn = modal.querySelector('#k7-btn-eject');
+    const nextCardBtn = modal.querySelector('#k7-next-cassette-btn');
+    const autoBtn = modal.querySelector('#k7-btn-autonext');
+
     if (rewBtn && prevEp) rewBtn.onclick = () => switchTape(prevEp, 'rew');
     if (ffBtn && nextEp) ffBtn.onclick = () => switchTape(nextEp, 'ff');
+    if (nextCardBtn && nextEp) nextCardBtn.onclick = () => switchTape(nextEp, 'ff');
     if (ejectBtn) {
       ejectBtn.onclick = () => {
         playDeckClick();
         closeDossier();
       };
+    }
+    if (autoBtn) {
+      autoBtn.onclick = () => {
+        const nextState = localStorage.getItem('bf_voltagem_autonext') === '0';
+        localStorage.setItem('bf_voltagem_autonext', nextState ? '1' : '0');
+        autoBtn.classList.toggle('is-on', nextState);
+        autoBtn.setAttribute('aria-pressed', nextState ? 'true' : 'false');
+        autoBtn.innerHTML = `<i></i> ${dLbl.autoNext}: <strong>${nextState ? 'ON' : 'OFF'}</strong>`;
+      };
+    }
+
+    // Mixcloud Widget API: auto-advance to next tape when current episode ends
+    if (nextEp && window.Mixcloud && window.Mixcloud.PlayerWidget) {
+      const iframeEl = modal.querySelector('#k7-mixcloud-iframe');
+      if (iframeEl) {
+        try {
+          const widget = window.Mixcloud.PlayerWidget(iframeEl);
+          widget.ready.then(() => {
+            widget.events.ended.on(() => {
+              if (!dossierBackdrop.hidden && localStorage.getItem('bf_voltagem_autonext') !== '0') {
+                switchTape(nextEp, 'ff');
+              }
+            });
+          }).catch(() => {});
+        } catch (_) {}
+      }
     }
 
     modal.querySelectorAll('.dossier-rack-item').forEach(btn => {

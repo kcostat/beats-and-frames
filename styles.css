@@ -3536,48 +3536,217 @@ body.is-inner .inner-topbar { display: flex; }
   width: min(1460px, 96vw);
   height: 92vh;
   max-height: 92vh;
+  display: flex;
+  flex-direction: column;
   overflow: hidden;
 }
+
+/* Top Brand Testeira with Kiko Costato Studio Photo + VOLTAGEM + Beats and Frames */
+.dossier-brand-bar {
+  position: relative;
+  flex-shrink: 0;
+  min-height: 118px;
+  padding: 16px 26px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+  background:
+    linear-gradient(90deg, rgba(10, 12, 17, 0.94) 0%, rgba(10, 12, 17, 0.78) 42%, rgba(10, 12, 17, 0.22) 72%, rgba(10, 12, 17, 0.65) 100%),
+    url('assets/brand/voltagem_banner.png?v=1') 66% 18% / cover no-repeat;
+}
+.dossier-brand-left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  z-index: 2;
+}
+.dossier-bf-logo {
+  height: 36px;
+  width: auto;
+  display: block;
+  object-fit: contain;
+  filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.65));
+}
+.dossier-voltagem-lockup {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding-left: 18px;
+  border-left: 2px solid var(--pink);
+}
+.dossier-voltagem-word {
+  font-family: 'Oswald', sans-serif;
+  font-size: clamp(1.5rem, 2.4vw, 2.1rem);
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  line-height: 0.98;
+  color: #fff;
+  text-shadow: 0 2px 14px rgba(230, 30, 107, 0.45);
+}
+.dossier-voltagem-host {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.64rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #ff5aa5;
+}
+.dossier-brand-bar .dossier-close {
+  z-index: 2;
+  background: rgba(10, 12, 17, 0.72);
+  backdrop-filter: blur(4px);
+}
+
 .dossier-workspace {
+  flex: 1 1 auto;
   display: grid;
-  grid-template-columns: minmax(380px, 460px) 1fr;
-  height: 100%;
+  grid-template-columns: minmax(380px, 435px) 1fr;
   min-height: 0;
   overflow: hidden;
 }
 .dossier-left-pane {
-  padding: 24px 26px 28px;
+  padding: 20px 22px 26px;
   border-right: 1px solid rgba(255, 255, 255, 0.12);
-  background: linear-gradient(160deg, rgba(230, 30, 107, 0.13), rgba(15, 18, 25, 0.98) 44%);
+  background: linear-gradient(180deg, #11141c 0%, #0b0d13 100%);
   overflow-y: auto;
   min-height: 0;
 }
-.dossier-left-head {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
+
+/* Properly Proportioned Dual K7 Cassette Deck Units */
+.k7-deck-unit {
+  max-width: 390px;
+  margin: 0 auto 16px;
 }
-.dossier-left-pane h3 {
-  margin: 0 0 8px;
-  font-family: 'Oswald', sans-serif;
-  font-size: clamp(1.3rem, 2.1vw, 1.75rem);
-  letter-spacing: 0.02em;
-  line-height: 1.12;
-  color: #fff;
+.k7-deck-unit-label {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.64rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #ff5aa5;
+  margin-bottom: 6px;
+}
+.k7-deck-unit-next .k7-deck-unit-label {
+  color: #94a3b8;
 }
 .dossier-left-pane .k7-cassette.k7-cassette-dossier {
-  max-width: 100%;
-  margin-top: 14px;
+  max-width: 390px;
+  margin: 0 auto;
+  padding: 14px 12px 12px;
 }
+.dossier-left-pane .k7-cassette .k7-label {
+  padding: 11px 13px 13px;
+}
+.dossier-left-pane .k7-cassette .k7-window {
+  padding: 8px 16px;
+  margin-top: 4px;
+}
+.dossier-left-pane .k7-cassette .k7-spool {
+  width: 28px;
+  height: 28px;
+}
+
+/* Deck B — Second Cassette Ready to Load */
+.k7-cassette.k7-cassette-next {
+  width: 100%;
+  max-width: 390px;
+  margin: 0 auto;
+  padding: 12px 12px 11px;
+  text-align: left;
+  cursor: pointer;
+  opacity: 0.88;
+  transition: transform 0.16s ease, opacity 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+}
+.k7-cassette.k7-cassette-next:hover {
+  opacity: 1;
+  transform: translateY(-2px);
+  border-color: var(--pink);
+  box-shadow: 0 10px 26px rgba(230, 30, 107, 0.25);
+}
+.k7-cassette.k7-cassette-next .k7-spool {
+  animation: none;
+  opacity: 0.72;
+}
+.k7-cassette.k7-cassette-next:hover .k7-spool {
+  animation: k7Spin 1.8s linear infinite;
+  opacity: 1;
+}
+.k7-next-cta-pill {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.64rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: #fff;
+  background: var(--pink);
+  padding: 4px 10px;
+  border-radius: 999px;
+  box-shadow: 0 2px 10px rgba(230, 30, 107, 0.55);
+}
+
+/* Auto-Next Toggle Row */
+.k7-auto-row {
+  margin-top: 7px;
+  display: flex;
+  justify-content: flex-end;
+}
+.k7-auto-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 9px;
+  border-radius: 4px;
+  border: 1px solid #35322e;
+  background: #121110;
+  color: #94a3b8;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: border-color 0.15s ease, color 0.15s ease;
+}
+.k7-auto-toggle i {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #52525b;
+  display: inline-block;
+}
+.k7-auto-toggle.is-on {
+  border-color: rgba(16, 185, 129, 0.55);
+  color: #d1fae5;
+}
+.k7-auto-toggle.is-on i {
+  background: #10b981;
+  box-shadow: 0 0 8px rgba(16, 185, 129, 0.9);
+}
+
+/* Right Pane: Episode Intro + Wide Archive */
 .dossier-right-pane {
   display: flex;
   flex-direction: column;
   min-width: 0;
   min-height: 0;
   height: 100%;
-  overflow: hidden;
+  overflow-y: auto;
   background: #0d1017;
+}
+.dossier-ep-intro {
+  padding: 22px 34px 18px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  background: linear-gradient(180deg, rgba(230, 30, 107, 0.08), transparent);
+}
+.dossier-ep-intro h3 {
+  margin: 0 0 8px;
+  font-family: 'Oswald', sans-serif;
+  font-size: clamp(1.4rem, 2.2vw, 1.95rem);
+  letter-spacing: 0.02em;
+  line-height: 1.1;
+  color: #fff;
 }
 .dossier-right-pane .dossier-tabs {
   position: sticky;
@@ -3587,7 +3756,7 @@ body.is-inner .inner-topbar { display: flex; }
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  padding: 14px 28px;
+  padding: 13px 34px;
 }
 .dossier-tabs-group {
   display: flex;
@@ -3595,23 +3764,20 @@ body.is-inner .inner-topbar { display: flex; }
   gap: 8px;
 }
 .dossier-right-pane .dossier-body {
-  flex: 1 1 auto;
-  overflow-y: auto;
-  padding: 28px 34px 40px;
-}
-.dossier-close-mobile {
-  display: none;
+  flex: 1 0 auto;
+  padding: 26px 34px 40px;
 }
 
 /* Season Tape Rack inside Left Pane */
 .dossier-tape-rack {
-  margin-top: 20px;
-  padding-top: 16px;
+  max-width: 390px;
+  margin: 18px auto 0;
+  padding-top: 14px;
   border-top: 1px solid rgba(255, 255, 255, 0.1);
 }
 .dossier-rack-title {
   font-family: 'JetBrains Mono', monospace;
-  font-size: 0.66rem;
+  font-size: 0.64rem;
   font-weight: 700;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -3702,6 +3868,17 @@ body.is-inner .inner-topbar { display: flex; }
     max-height: 92vh;
     overflow-y: auto;
   }
+  .dossier-brand-bar {
+    min-height: 92px;
+    padding: 14px 16px;
+    background-position: 72% 18%;
+  }
+  .dossier-bf-logo {
+    height: 26px;
+  }
+  .dossier-voltagem-lockup {
+    padding-left: 12px;
+  }
   .dossier-workspace {
     grid-template-columns: 1fr;
     height: auto;
@@ -3717,20 +3894,15 @@ body.is-inner .inner-topbar { display: flex; }
     height: auto;
     overflow: visible;
   }
+  .dossier-ep-intro {
+    padding: 18px 16px 14px;
+  }
   .dossier-right-pane .dossier-tabs {
     padding: 12px 16px;
   }
   .dossier-right-pane .dossier-body {
-    overflow-y: visible;
     padding: 18px 16px 28px;
   }
-  .dossier-close-mobile {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-  }
-  .dossier-close-desktop {
-    display: none;
-  }
 }
+
 
