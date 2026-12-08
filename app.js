@@ -74,7 +74,7 @@ const I18N = {
     dossier_open_source: 'Ver fonte original ↗',
     fb_eyebrow: 'COMUNIDADE VOLTAGEM',
     fb_title: 'COMENTÁRIOS & SUGESTÕES',
-    fb_desc: 'Ouvindo a temporada? Mande sua impressão sobre os episódios, indique sintetizadores, artistas ou temas para a próxima temporada.',
+    fb_desc: 'Ouvindo a temporada? Mande sua impressão sobre os episódios, indique sintetizadores, artistas ou temas para a próxima temporada — a sua mensagem pode entrar no próximo programa!',
     fb_ep_all: 'Geral / Toda a Temporada',
     fb_name: 'Seu nome',
     fb_email: 'Seu e-mail (opcional)',
@@ -165,7 +165,7 @@ const I18N = {
     dossier_open_source: 'View original source ↗',
     fb_eyebrow: 'VOLTAGEM COMMUNITY',
     fb_title: 'COMMENTS & SUGGESTIONS',
-    fb_desc: 'Listening to the season? Share your thoughts on the episodes or suggest synthesizers, artists and topics for Season 2.',
+    fb_desc: 'Listening to the season? Share your thoughts on the episodes or suggest synthesizers, artists and topics for Season 2 — your message may be featured on the next episode!',
     fb_ep_all: 'General / Full Season',
     fb_name: 'Your name',
     fb_email: 'Your email (optional)',
@@ -256,7 +256,7 @@ const I18N = {
     dossier_open_source: 'Ver fuente original ↗',
     fb_eyebrow: 'COMUNIDAD VOLTAGEM',
     fb_title: 'COMENTARIOS Y SUGERENCIAS',
-    fb_desc: '¿Escuchando la temporada? Envía tus impresiones sobre los episodios o sugiere sintetizadores, artistas y temas para la próxima temporada.',
+    fb_desc: '¿Escuchando la temporada? Envía tus impresiones sobre los episodios o sugiere sintetizadores, artistas y temas para la próxima temporada — ¡tu mensaje puede entrar en el próximo programa!',
     fb_ep_all: 'General / Toda la Temporada',
     fb_name: 'Tu nombre',
     fb_email: 'Tu correo (opcional)',
@@ -347,7 +347,7 @@ const I18N = {
     dossier_open_source: 'Voir la source originale ↗',
     fb_eyebrow: 'COMMUNAUTÉ VOLTAGEM',
     fb_title: 'COMMENTAIRES & SUGGESTIONS',
-    fb_desc: 'Vous écoutez la saison ? Partagez vos impressions sur les épisodes ou proposez des synthétiseurs, artistes et thèmes pour la saison 2.',
+    fb_desc: 'Vous écoutez la saison ? Partagez vos impressions sur les épisodes ou proposez des synthétiseurs, artistes et thèmes pour la saison 2 — votre message pourrait passer dans la prochaine émission !',
     fb_ep_all: 'Général / Toute la Saison',
     fb_name: 'Votre nom',
     fb_email: 'Votre e-mail (optionnel)',
@@ -438,7 +438,7 @@ const I18N = {
     dossier_open_source: '出典を見る ↗',
     fb_eyebrow: 'VOLTAGEM コミュニティ',
     fb_title: 'コメント＆リクエスト',
-    fb_desc: '番組の感想や、シーズン2で取り上げてほしいシンセサイザー・アーティスト・テーマをぜひお送りください。',
+    fb_desc: '番組の感想や、シーズン2で取り上げてほしいシンセサイザー・アーティスト・テーマをぜひお送りください。あなたのメッセージが次回の番組で紹介されるかも！',
     fb_ep_all: '全般 / シーズン全体',
     fb_name: 'お名前',
     fb_email: 'メールアドレス（任意）',
@@ -1014,8 +1014,48 @@ async function initCatalog() {
       else if (e.key === 'ArrowRight') document.getElementById('lb-next').click();
       return;
     }
-    if (!dossierBackdrop.hidden && e.key === 'Escape') closeDossier();
+    if (!dossierBackdrop.hidden) {
+      if (e.key === 'Escape') {
+        closeDossier();
+      } else if (!/^(INPUT|TEXTAREA|SELECT)$/.test((document.activeElement && document.activeElement.tagName) || '')) {
+        if (e.key === 'ArrowLeft') {
+          const rewBtn = document.getElementById('k7-btn-rew');
+          if (rewBtn && !rewBtn.disabled) rewBtn.click();
+        } else if (e.key === 'ArrowRight') {
+          const ffBtn = document.getElementById('k7-btn-ff');
+          if (ffBtn && !ffBtn.disabled) ffBtn.click();
+        }
+      }
+    }
   });
+
+  function playDeckClick() {
+    try {
+      const Ctx = window.AudioContext || window.webkitAudioContext;
+      if (!Ctx) return;
+      const ctx = new Ctx();
+      const dur = 0.032;
+      const buf = ctx.createBuffer(1, Math.floor(ctx.sampleRate * dur), ctx.sampleRate);
+      const data = buf.getChannelData(0);
+      for (let i = 0; i < data.length; i++) {
+        const env = Math.exp(-i / (data.length * 0.22));
+        data[i] = (Math.random() * 2 - 1) * env * 0.45;
+      }
+      const src = ctx.createBufferSource();
+      src.buffer = buf;
+      const filter = ctx.createBiquadFilter();
+      filter.type = 'bandpass';
+      filter.frequency.value = 1150;
+      filter.Q.value = 1.6;
+      const gain = ctx.createGain();
+      gain.gain.value = 0.35;
+      src.connect(filter);
+      filter.connect(gain);
+      gain.connect(ctx.destination);
+      src.start();
+      src.onended = () => { try { ctx.close(); } catch (_) {} };
+    } catch (_) {}
+  }
 
   function openEpisodeDossier(series, ep, initialTab = 'script') {
     const t = I18N[currentLang];
@@ -1029,6 +1069,9 @@ async function initCatalog() {
     const examples = ep.sound_examples || [];
     const items = ep.items || [];
     const synths = ep.synths || [];
+    const episodes = series.episodes || [];
+    const curIdx = Math.max(0, episodes.indexOf(ep));
+    let activeTab = initialTab;
 
     function originBadge(origin) {
       if (origin === 'archive') return `<span class="dossier-origin-badge archive">${t.dossier_badge_archive}</span>`;
@@ -1037,6 +1080,7 @@ async function initCatalog() {
     }
 
     function renderTabContent(tabId) {
+      activeTab = tabId;
       const body = modal.querySelector('#dossier-body');
       if (!body) return;
       modal.querySelectorAll('.dossier-tab').forEach(b => b.classList.toggle('active', b.dataset.tab === tabId));
@@ -1139,8 +1183,34 @@ async function initCatalog() {
       .replace(/^Episode\s+\d+\s*[—-]\s*/i, '')
       .replace(/^Episodio\s+\d+\s*[—-]\s*/i, '');
 
+    const prevEp = curIdx > 0 ? episodes[curIdx - 1] : null;
+    const nextEp = curIdx < episodes.length - 1 ? episodes[curIdx + 1] : null;
+    const prevLabel = prevEp ? `${prevEp.code} — ${getEpTitle(prevEp)}` : '';
+    const nextLabel = nextEp ? `${nextEp.code} — ${getEpTitle(nextEp)}` : '';
+
+    const transportHtml = episodes.length > 1 ? `
+      <div class="k7-transport-deck" role="group" aria-label="Tape Deck Controls">
+        <button type="button" class="k7-key k7-key-rew" id="k7-btn-rew" ${prevEp ? '' : 'disabled'} title="${prevEp ? escHtml(prevLabel) : ''}">
+          <span class="k7-key-icon">⏮</span>
+          <span class="k7-key-label">REW${prevEp ? ` · ${escHtml(prevEp.code)}` : ''}</span>
+        </button>
+        <div class="k7-deck-display">
+          <span class="k7-play-led" id="k7-deck-status"><i></i> PLAY</span>
+          <span class="k7-tape-counter">TAPE ${String(curIdx + 1).padStart(2, '0')}/${String(episodes.length).padStart(2, '0')}</span>
+        </div>
+        <button type="button" class="k7-key k7-key-ff" id="k7-btn-ff" ${nextEp ? '' : 'disabled'} title="${nextEp ? escHtml(nextLabel) : ''}">
+          <span class="k7-key-icon">⏭</span>
+          <span class="k7-key-label">FF${nextEp ? ` · ${escHtml(nextEp.code)}` : ''}</span>
+        </button>
+        <button type="button" class="k7-key k7-key-eject" id="k7-btn-eject" title="Eject">
+          <span class="k7-key-icon">⏏</span>
+          <span class="k7-key-label">EJECT</span>
+        </button>
+      </div>
+    ` : '';
+
     const mixcloudDossierHtml = ep.mixcloud_embed ? `
-      <div class="k7-cassette k7-cassette-dossier">
+      <div class="k7-cassette k7-cassette-dossier" id="k7-dossier-deck">
         <div class="k7-screw tl"></div><div class="k7-screw tr"></div>
         <div class="k7-screw bl"></div><div class="k7-screw br"></div>
         <div class="k7-label">
@@ -1159,8 +1229,9 @@ async function initCatalog() {
         <div class="k7-deck-slot">
           <iframe width="100%" height="60" src="${escHtml(ep.mixcloud_embed)}" frameborder="0" allow="encrypted-media; fullscreen; autoplay; idle-detection; speaker-selection; web-share;" title="${escHtml(epTitle)} — Player"></iframe>
         </div>
+        ${transportHtml}
       </div>
-    ` : '';
+    ` : transportHtml;
 
     modal.innerHTML = `
       <div class="dossier-header">
@@ -1186,6 +1257,30 @@ async function initCatalog() {
     modal.querySelectorAll('.dossier-tab').forEach(btn => {
       btn.onclick = () => renderTabContent(btn.dataset.tab);
     });
+
+    function switchTape(targetEp, dir) {
+      if (!targetEp) return;
+      playDeckClick();
+      const deckEl = modal.querySelector('#k7-dossier-deck');
+      const statusEl = modal.querySelector('#k7-deck-status');
+      if (deckEl) deckEl.classList.add(dir === 'ff' ? 'is-ff' : 'is-rew');
+      if (statusEl) statusEl.innerHTML = dir === 'ff' ? '<i></i> FF &gt;&gt;' : '<i></i> &lt;&lt; REW';
+      setTimeout(() => {
+        openEpisodeDossier(series, targetEp, activeTab);
+      }, 260);
+    }
+
+    const rewBtn = modal.querySelector('#k7-btn-rew');
+    const ffBtn = modal.querySelector('#k7-btn-ff');
+    const ejectBtn = modal.querySelector('#k7-btn-eject');
+    if (rewBtn && prevEp) rewBtn.onclick = () => switchTape(prevEp, 'rew');
+    if (ffBtn && nextEp) ffBtn.onclick = () => switchTape(nextEp, 'ff');
+    if (ejectBtn) {
+      ejectBtn.onclick = () => {
+        playDeckClick();
+        closeDossier();
+      };
+    }
 
     dossierBackdrop.hidden = false;
     document.body.style.overflow = 'hidden';

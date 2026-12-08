@@ -3413,10 +3413,120 @@ body.is-inner .inner-topbar { display: flex; }
   box-shadow: 0 6px 20px rgba(230, 30, 107, 0.9), 0 0 0 3px rgba(0, 0, 0, 0.65);
 }
 
-
-
-
-
-
-
-
+/* Analog Cassette Tape Deck Transport Bar */
+.k7-cassette.is-ff .k7-spool {
+  animation: k7Spin 0.22s linear infinite;
+}
+.k7-cassette.is-rew .k7-spool {
+  animation: k7Spin 0.22s linear infinite reverse;
+}
+.k7-transport-deck {
+  margin-top: 10px;
+  padding: 8px;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr auto;
+  gap: 6px;
+  align-items: stretch;
+  background: linear-gradient(180deg, #121110 0%, #1d1b19 100%);
+  border: 1px solid #3c3834;
+  border-radius: 6px;
+  box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.85);
+}
+.k7-key {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 8px 10px;
+  border-radius: 4px;
+  border: 1px solid #4b4640;
+  border-top-color: #6b655e;
+  border-bottom-width: 3px;
+  border-bottom-color: #0b0a09;
+  background: linear-gradient(180deg, #35322e 0%, #24211e 55%, #191715 100%);
+  color: #f5f0e1;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.14);
+  transition: transform 0.08s ease, background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+.k7-key:hover:not(:disabled) {
+  background: linear-gradient(180deg, #433f3a 0%, #2c2824 55%, #1e1b18 100%);
+  border-color: var(--pink);
+  color: #fff;
+}
+.k7-key:active:not(:disabled) {
+  transform: translateY(2px);
+  border-bottom-width: 1px;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.7);
+}
+.k7-key:disabled {
+  opacity: 0.34;
+  cursor: not-allowed;
+}
+.k7-key-icon {
+  font-size: 0.86rem;
+  line-height: 1;
+}
+.k7-key-ff:hover:not(:disabled) .k7-key-icon,
+.k7-key-rew:hover:not(:disabled) .k7-key-icon {
+  color: var(--pink);
+}
+.k7-key-eject {
+  padding: 8px 11px;
+  color: #d6d3d1;
+}
+.k7-deck-display {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  padding: 5px 12px;
+  background: #070809;
+  border: 1px solid #2b2927;
+  border-radius: 4px;
+  box-shadow: inset 0 2px 8px rgba(0, 0, 0, 0.95);
+  min-width: 96px;
+}
+.k7-play-led {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: #ff5aa5;
+}
+.k7-play-led i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--pink);
+  box-shadow: 0 0 8px rgba(230, 30, 107, 0.95);
+  display: inline-block;
+}
+.k7-tape-counter {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: #f59e0b;
+  text-shadow: 0 0 6px rgba(245, 158, 11, 0.45);
+}
+@media (max-width: 540px) {
+  .k7-transport-deck {
+    grid-template-columns: 1fr 1fr;
+  }
+  .k7-deck-display {
+    grid-column: 1 / -1;
+    order: -1;
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}
