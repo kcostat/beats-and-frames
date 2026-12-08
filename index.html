@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Oswald:wght@600;700&family=Permanent+Marker&display=swap" />
   <link rel="preload" as="image" href="assets/brand/hero_kiko_studio.png?v=2" fetchpriority="high" />
-  <link rel="stylesheet" href="styles.css?v=25" />
+  <link rel="stylesheet" href="styles.css?v=26" />
 </head>
 <body>
   <div class="inner-topbar">
@@ -180,8 +180,16 @@
 
       <article class="work-manifesto" aria-labelledby="work-manifesto-title">
         <div class="work-manifesto-head">
-          <span class="work-manifesto-kicker" data-i18n="work_about_kicker">PARCEIRA DE CONTEÚDO &amp; NARRATIVA</span>
-          <h3 id="work-manifesto-title" class="work-manifesto-title" data-i18n="work_about_title">BEATS AND FRAMES</h3>
+          <div class="work-manifesto-brand">
+            <img src="assets/brand/logo_transparent.png" alt="Beats and Frames" class="work-manifesto-logo" loading="lazy" decoding="async" />
+            <h3 id="work-manifesto-title" class="sr-only" data-i18n="work_about_title">BEATS AND FRAMES</h3>
+          </div>
+          <div class="work-manifesto-meta">
+            <span class="work-manifesto-kicker" data-i18n="work_about_kicker">PARCEIRA DE CONTEÚDO &amp; NARRATIVA</span>
+            <div class="brand-color-dots" aria-hidden="true">
+              <i class="dot-orange"></i><i class="dot-green"></i><i class="dot-pink"></i>
+            </div>
+          </div>
         </div>
         <div class="work-manifesto-body" data-i18n-html="work_about_body">
           <p>A Beats and Frames é uma parceira de conteúdo que acompanha marcas desde o entendimento do desafio até a escolha da melhor forma de se comunicar. Antes de definir um formato, buscamos compreender a marca, o público com quem ela quer conversar e o que precisa dizer. A partir daí, criamos ideias e conteúdos sob medida, escolhendo os meios e as linguagens mais adequados para cada projeto.</p>
@@ -394,6 +402,6 @@
   </footer>
 
   <script src="https://widget.mixcloud.com/media/js/widgetApi.js" defer></script>
-  <script src="app.js?v=21" defer></script>
+  <script src="app.js?v=22" defer></script>
 </body>
 </html>

@@ -2401,6 +2401,7 @@ function navigateTo(pageId, updateHash = true) {
 
   views.forEach(v => v.classList.toggle('active', v.dataset.page === targetPage));
   document.body.classList.toggle('is-inner', targetPage !== 'home');
+  document.body.dataset.activePage = targetPage;
   document.querySelectorAll('[data-page-link]').forEach(a => {
     a.classList.toggle('active-nav', a.dataset.pageLink === targetPage);
   });
