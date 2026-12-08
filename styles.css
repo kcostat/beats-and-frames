@@ -3530,3 +3530,207 @@ body.is-inner .inner-topbar { display: flex; }
     justify-content: space-between;
   }
 }
+
+/* 2-Column Desktop Studio Workspace for Episode Dossier */
+.dossier-modal {
+  width: min(1460px, 96vw);
+  height: 92vh;
+  max-height: 92vh;
+  overflow: hidden;
+}
+.dossier-workspace {
+  display: grid;
+  grid-template-columns: minmax(380px, 460px) 1fr;
+  height: 100%;
+  min-height: 0;
+  overflow: hidden;
+}
+.dossier-left-pane {
+  padding: 24px 26px 28px;
+  border-right: 1px solid rgba(255, 255, 255, 0.12);
+  background: linear-gradient(160deg, rgba(230, 30, 107, 0.13), rgba(15, 18, 25, 0.98) 44%);
+  overflow-y: auto;
+  min-height: 0;
+}
+.dossier-left-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.dossier-left-pane h3 {
+  margin: 0 0 8px;
+  font-family: 'Oswald', sans-serif;
+  font-size: clamp(1.3rem, 2.1vw, 1.75rem);
+  letter-spacing: 0.02em;
+  line-height: 1.12;
+  color: #fff;
+}
+.dossier-left-pane .k7-cassette.k7-cassette-dossier {
+  max-width: 100%;
+  margin-top: 14px;
+}
+.dossier-right-pane {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #0d1017;
+}
+.dossier-right-pane .dossier-tabs {
+  position: sticky;
+  top: 0;
+  z-index: 6;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 28px;
+}
+.dossier-tabs-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.dossier-right-pane .dossier-body {
+  flex: 1 1 auto;
+  overflow-y: auto;
+  padding: 28px 34px 40px;
+}
+.dossier-close-mobile {
+  display: none;
+}
+
+/* Season Tape Rack inside Left Pane */
+.dossier-tape-rack {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+.dossier-rack-title {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #94a3b8;
+  margin-bottom: 10px;
+}
+.dossier-rack-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.dossier-rack-item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 10px;
+  text-align: left;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 6px;
+  color: #e2e8f0;
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease, transform 0.12s ease;
+}
+.dossier-rack-item:hover:not(.is-current) {
+  background: rgba(230, 30, 107, 0.12);
+  border-color: rgba(230, 30, 107, 0.55);
+  transform: translateX(2px);
+}
+.dossier-rack-item.is-current {
+  background: rgba(230, 30, 107, 0.16);
+  border-color: var(--pink);
+  cursor: default;
+}
+.dossier-rack-thumb {
+  width: 44px;
+  height: 30px;
+  object-fit: cover;
+  border-radius: 3px;
+  flex-shrink: 0;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+.dossier-rack-meta {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  flex: 1;
+}
+.dossier-rack-code {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #ff5aa5;
+}
+.dossier-rack-name {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #f8fafc;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.dossier-rack-badge {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.58rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  padding: 3px 6px;
+  border-radius: 3px;
+  background: var(--pink);
+  color: #fff;
+  flex-shrink: 0;
+}
+.dossier-rack-go {
+  font-size: 0.72rem;
+  color: #94a3b8;
+  flex-shrink: 0;
+}
+.dossier-rack-item:hover:not(.is-current) .dossier-rack-go {
+  color: var(--pink);
+}
+
+@media (max-width: 1023px) {
+  .dossier-modal {
+    height: auto;
+    max-height: 92vh;
+    overflow-y: auto;
+  }
+  .dossier-workspace {
+    grid-template-columns: 1fr;
+    height: auto;
+    overflow: visible;
+  }
+  .dossier-left-pane {
+    border-right: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    overflow-y: visible;
+    padding: 18px 16px 20px;
+  }
+  .dossier-right-pane {
+    height: auto;
+    overflow: visible;
+  }
+  .dossier-right-pane .dossier-tabs {
+    padding: 12px 16px;
+  }
+  .dossier-right-pane .dossier-body {
+    overflow-y: visible;
+    padding: 18px 16px 28px;
+  }
+  .dossier-close-mobile {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .dossier-close-desktop {
+    display: none;
+  }
+}
+

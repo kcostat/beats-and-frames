@@ -1233,27 +1233,73 @@ async function initCatalog() {
       </div>
     ` : transportHtml;
 
+    const rackLabels = {
+      pt: { title: 'OUTRAS FITAS DA TEMPORADA', playing: 'NO DECK' },
+      en: { title: 'SEASON TAPE RACK', playing: 'IN DECK' },
+      es: { title: 'OTRAS CINTAS DE LA TEMPORADA', playing: 'EN DECK' },
+      fr: { title: 'AUTRES CASSETTES DE LA SAISON', playing: 'EN LECTURE' },
+      ja: { title: 'シーズンの他のテープ', playing: '再生中' }
+    };
+    const rLbl = rackLabels[currentLang] || rackLabels.pt;
+
+    const tapeRackHtml = episodes.length > 1 ? `
+      <div class="dossier-tape-rack">
+        <div class="dossier-rack-title">${rLbl.title} (${episodes.length})</div>
+        <div class="dossier-rack-list">
+          ${episodes.map((itemEp, i) => {
+            const isCurrent = i === curIdx;
+            const itemTitle = getEpTitle(itemEp)
+              .replace(/^Episódio\s+\d+\s*[—-]\s*/i, '')
+              .replace(/^Episode\s+\d+\s*[—-]\s*/i, '')
+              .replace(/^Episodio\s+\d+\s*[—-]\s*/i, '');
+            return `
+              <button type="button" class="dossier-rack-item ${isCurrent ? 'is-current' : ''}" data-rack-idx="${i}" ${isCurrent ? 'aria-current="true"' : ''}>
+                ${itemEp.cover ? `<img class="dossier-rack-thumb" src="${escHtml(itemEp.cover)}" alt="" loading="lazy" />` : ''}
+                <span class="dossier-rack-meta">
+                  <span class="dossier-rack-code">${escHtml(itemEp.code)}${itemEp.duration ? ` • ${escHtml(itemEp.duration)}` : ''}</span>
+                  <span class="dossier-rack-name">${escHtml(itemTitle)}</span>
+                </span>
+                ${isCurrent ? `<span class="dossier-rack-badge">${rLbl.playing}</span>` : `<span class="dossier-rack-go">▶</span>`}
+              </button>
+            `;
+          }).join('')}
+        </div>
+      </div>
+    ` : '';
+
     modal.innerHTML = `
-      <div class="dossier-header">
-        <div>
-          <div class="dossier-eyebrow">${escHtml(ep.code)} • ${escHtml(ep.period || '')}${ep.duration ? ` • ${escHtml(ep.duration)}` : ''} • ${escHtml(series.lang)}</div>
+      <div class="dossier-workspace">
+        <aside class="dossier-left-pane">
+          <div class="dossier-left-head">
+            <div class="dossier-eyebrow">${escHtml(ep.code)} • ${escHtml(ep.period || '')}${ep.duration ? ` • ${escHtml(ep.duration)}` : ''} • ${escHtml(series.lang)}</div>
+            <button type="button" class="dossier-close dossier-close-mobile" id="dossier-close-btn-mobile" aria-label="Fechar">×</button>
+          </div>
           <h3>${escHtml(epTitle)}</h3>
           <p class="dossier-synopsis">${escHtml(epSynopsis)}</p>
           ${synths.length ? `<div class="ep-tags">${synths.map(x => `<span class="ep-tag">${escHtml(x)}</span>`).join('')}</div>` : ''}
           ${mixcloudDossierHtml}
-        </div>
-        <button type="button" class="dossier-close" id="dossier-close-btn" aria-label="Fechar">×</button>
+          ${tapeRackHtml}
+        </aside>
+        <section class="dossier-right-pane">
+          <div class="dossier-tabs" role="tablist">
+            <div class="dossier-tabs-group">
+              <button type="button" class="dossier-tab" data-tab="script">${t.dossier_tab_script} (${chapters.length})</button>
+              <button type="button" class="dossier-tab" data-tab="photos">${t.dossier_tab_photos} (${photos.length})</button>
+              <button type="button" class="dossier-tab" data-tab="refs">${t.dossier_tab_refs} (${videos.length + refs.length})</button>
+              <button type="button" class="dossier-tab" data-tab="tracks">${t.dossier_tab_tracks} (${items.length})</button>
+            </div>
+            <button type="button" class="dossier-close dossier-close-desktop" id="dossier-close-btn" aria-label="Fechar">×</button>
+          </div>
+          <div class="dossier-body" id="dossier-body"></div>
+        </section>
       </div>
-      <div class="dossier-tabs" role="tablist">
-        <button type="button" class="dossier-tab" data-tab="script">${t.dossier_tab_script} (${chapters.length})</button>
-        <button type="button" class="dossier-tab" data-tab="photos">${t.dossier_tab_photos} (${photos.length})</button>
-        <button type="button" class="dossier-tab" data-tab="refs">${t.dossier_tab_refs} (${videos.length + refs.length})</button>
-        <button type="button" class="dossier-tab" data-tab="tracks">${t.dossier_tab_tracks} (${items.length})</button>
-      </div>
-      <div class="dossier-body" id="dossier-body"></div>
     `;
 
-    modal.querySelector('#dossier-close-btn').onclick = closeDossier;
+    const closeBtnDesktop = modal.querySelector('#dossier-close-btn');
+    const closeBtnMobile = modal.querySelector('#dossier-close-btn-mobile');
+    if (closeBtnDesktop) closeBtnDesktop.onclick = closeDossier;
+    if (closeBtnMobile) closeBtnMobile.onclick = closeDossier;
+
     modal.querySelectorAll('.dossier-tab').forEach(btn => {
       btn.onclick = () => renderTabContent(btn.dataset.tab);
     });
@@ -1281,6 +1327,14 @@ async function initCatalog() {
         closeDossier();
       };
     }
+
+    modal.querySelectorAll('.dossier-rack-item').forEach(btn => {
+      btn.onclick = () => {
+        const targetIdx = Number(btn.dataset.rackIdx);
+        if (targetIdx === curIdx || !episodes[targetIdx]) return;
+        switchTape(episodes[targetIdx], targetIdx > curIdx ? 'ff' : 'rew');
+      };
+    });
 
     dossierBackdrop.hidden = false;
     document.body.style.overflow = 'hidden';
