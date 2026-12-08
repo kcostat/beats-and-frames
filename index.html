@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>BEATS AND FRAMES LAB — Kiko Costato • Diretor, Criador &amp; DJ</title>
   <meta name="description" content="Beats and Frames Lab (beatsandframes.com.br): Música, imagem e histórias em movimento. Direção, conteúdo customizado, documentário, publicidade e séries." />
-  <link rel="stylesheet" href="styles.css?v=21" />
+  <link rel="stylesheet" href="styles.css?v=22" />
 </head>
 <body>
   <div class="inner-topbar">
@@ -246,8 +246,8 @@
           <h3 class="vf-fb-title" data-i18n="fb_title">COMENTÁRIOS &amp; SUGESTÕES</h3>
           <p class="vf-fb-desc" data-i18n="fb_desc">Ouvindo a temporada? Mande sua impressão sobre os episódios, indique sintetizadores, artistas ou temas para a próxima temporada — a sua mensagem pode entrar no próximo programa!</p>
         </div>
-        <form class="vf-fb-form" action="https://formsubmit.co/contato@beatsandframes.com.br" method="POST">
-          <input type="hidden" name="_subject" value="Comentário / Sugestão — Podcast Voltagem" />
+        <form class="vf-fb-form" id="vf-fb-form" action="https://formsubmit.co/contato@beatsandframes.com.br" method="POST" enctype="multipart/form-data">
+          <input type="hidden" name="_subject" value="Comentário / Mensagem de Voz — Podcast Voltagem" />
           <input type="hidden" name="_captcha" value="false" />
           <div class="vf-fb-row">
             <input type="text" name="name" placeholder="Seu nome" data-i18n-placeholder="fb_name" required />
@@ -265,7 +265,30 @@
               <option value="EP09 EXTRA — Sintetizadores na Música Brasileira">EP09 EXTRA — Sintetizadores no Brasil</option>
             </select>
           </div>
-          <textarea name="message" rows="4" placeholder="Escreva seu comentário, lembrança musical ou sugestão de pauta..." data-i18n-placeholder="fb_msg" required></textarea>
+          <textarea name="message" id="vf-fb-message" rows="4" placeholder="Escreva seu comentário, lembrança musical ou sugestão de pauta..." data-i18n-placeholder="fb_msg"></textarea>
+
+          <div class="vf-voice-box" id="vf-voice-box">
+            <div class="vf-voice-head">
+              <span class="vf-voice-badge"><i></i> <span id="vf-voice-title">MENSAGEM DE VOZ PARA O AUTOR (ATÉ 10s)</span></span>
+              <span class="vf-voice-timer" id="vf-voice-timer">00:00 / 00:10</span>
+            </div>
+            <div class="vf-voice-controls">
+              <button type="button" class="vf-voice-rec-btn" id="vf-voice-btn">
+                <span class="vf-rec-dot"></span>
+                <span id="vf-voice-btn-label">GRAVAR ÁUDIO (10s)</span>
+              </button>
+              <div class="vf-voice-meter" aria-hidden="true">
+                <div class="vf-voice-meter-fill" id="vf-voice-bar"></div>
+              </div>
+            </div>
+            <div class="vf-voice-status" id="vf-voice-status">Aperte para gravar um recado de até 10 segundos — ele segue anexado direto para o autor e pode entrar no próximo programa!</div>
+            <div class="vf-voice-preview" id="vf-voice-preview" hidden>
+              <audio id="vf-voice-audio" controls preload="metadata"></audio>
+              <button type="button" class="vf-voice-clear-btn" id="vf-voice-clear">✕ Apagar</button>
+            </div>
+            <input type="file" name="attachment" id="vf-voice-file" accept="audio/*" hidden />
+          </div>
+
           <button type="submit" class="vf-fb-submit" data-i18n-html="fb_btn">Enviar comentário &gt;&gt;</button>
         </form>
       </div>
@@ -301,6 +324,6 @@
 
   <script src="https://widget.mixcloud.com/media/js/widgetApi.js" defer></script>
   <script src="environments.js?v=13"></script>
-  <script src="app.js?v=17"></script>
+  <script src="app.js?v=18"></script>
 </body>
 </html>

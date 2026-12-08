@@ -2358,6 +2358,303 @@ function initHeroCarousel() {
   };
 }
 
+let voiceRecorderApi = null;
+function initVoiceRecorder() {
+  const form = document.getElementById('vf-fb-form');
+  const box = document.getElementById('vf-voice-box');
+  const btn = document.getElementById('vf-voice-btn');
+  const btnLabel = document.getElementById('vf-voice-btn-label');
+  const titleEl = document.getElementById('vf-voice-title');
+  const timerEl = document.getElementById('vf-voice-timer');
+  const barEl = document.getElementById('vf-voice-bar');
+  const statusEl = document.getElementById('vf-voice-status');
+  const previewEl = document.getElementById('vf-voice-preview');
+  const audioEl = document.getElementById('vf-voice-audio');
+  const clearBtn = document.getElementById('vf-voice-clear');
+  const fileInput = document.getElementById('vf-voice-file');
+  const msgInput = document.getElementById('vf-fb-message');
+  if (!form || !box || !btn || !fileInput) return null;
+
+  const MAX_SEC = 10;
+  const VOICE_I18N = {
+    pt: {
+      title: 'MENSAGEM DE VOZ PARA O AUTOR (ATÉ 10s)',
+      rec: 'GRAVAR ÁUDIO (10s)',
+      rerec: 'GRAVAR NOVAMENTE (10s)',
+      stop: 'PARAR GRAVAÇÃO',
+      clear: '✕ Apagar',
+      idle: 'Aperte para gravar um recado de até 10 segundos — ele segue anexado direto para o autor e pode entrar no próximo programa!',
+      recording: 'Gravando... fale perto do microfone (limite automático de 10 segundos).',
+      ready: sec => `Áudio gravado (${sec}s) pronto! Ouça abaixo e clique em "Enviar comentário" para mandar no e-mail do autor.`,
+      denied: 'Permissão de microfone negada ou indisponível neste navegador. Você ainda pode enviar sua mensagem por texto.',
+      needOne: 'Escreva um comentário ou grave um áudio de até 10 segundos antes de enviar.',
+      autoMsg: sec => `[Mensagem de voz anexada — ${sec}s]`
+    },
+    en: {
+      title: 'VOICE MESSAGE TO THE HOST (UP TO 10s)',
+      rec: 'RECORD AUDIO (10s)',
+      rerec: 'RECORD AGAIN (10s)',
+      stop: 'STOP RECORDING',
+      clear: '✕ Clear',
+      idle: 'Press to record a voice note up to 10 seconds — it goes straight to the author’s email and may be featured on the next episode!',
+      recording: 'Recording... speak clearly (auto-stops at 10 seconds).',
+      ready: sec => `Voice message (${sec}s) ready! Preview below and click submit to send it to the host.`,
+      denied: 'Microphone permission denied or unavailable. You can still send a text message.',
+      needOne: 'Please write a comment or record a voice message (up to 10s) before sending.',
+      autoMsg: sec => `[Voice message attached — ${sec}s]`
+    },
+    es: {
+      title: 'MENSAJE DE VOZ PARA EL AUTOR (HASTA 10s)',
+      rec: 'GRABAR AUDIO (10s)',
+      rerec: 'GRABAR DE NUEVO (10s)',
+      stop: 'DETENER',
+      clear: '✕ Borrar',
+      idle: 'Pulsa para grabar un mensaje de hasta 10 segundos — llega adjunto directo al correo del autor y puede entrar en el próximo programa.',
+      recording: 'Grabando... habla cerca del micrófono (límite automático de 10 segundos).',
+      ready: sec => `¡Audio grabado (${sec}s) listo! Escúchalo abajo y haz clic en enviar.`,
+      denied: 'Permiso de micrófono denegado o no disponible. Aún puedes enviar tu mensaje por texto.',
+      needOne: 'Escribe un comentario o graba un audio de hasta 10 segundos antes de enviar.',
+      autoMsg: sec => `[Mensaje de voz adjunto — ${sec}s]`
+    },
+    fr: {
+      title: 'MESSAGE VOCAL POUR L’AUTEUR (10s MAX)',
+      rec: 'ENREGISTRER (10s)',
+      rerec: 'RÉENREGISTRER (10s)',
+      stop: 'ARRÊTER',
+      clear: '✕ Effacer',
+      idle: 'Appuyez pour enregistrer un message jusqu’à 10 secondes — envoyé directement par e-mail à l’auteur, il pourrait passer dans la prochaine émission !',
+      recording: 'Enregistrement... parlez près du micro (limite automatique de 10 secondes).',
+      ready: sec => `Message vocal (${sec}s) prêt ! Écoutez-le ci-dessous puis cliquez sur envoyer.`,
+      denied: 'Accès au micro refusé ou indisponible. Vous pouvez toujours envoyer un message écrit.',
+      needOne: 'Écrivez un commentaire ou enregistrez un message vocal (10s max) avant d’envoyer.',
+      autoMsg: sec => `[Message vocal joint — ${sec}s]`
+    },
+    ja: {
+      title: 'ホストへ音声メッセージ（最大10秒）',
+      rec: '録音する (10秒)',
+      rerec: '録り直す (10秒)',
+      stop: '録音停止',
+      clear: '✕ 削除',
+      idle: 'ボタンを押して最大10秒の音声メッセージを録音できます。ホストのメールに直接届き、次回の番組で紹介されるかも！',
+      recording: '録音中... マイクに向かってお話しください（10秒で自動停止）。',
+      ready: sec => `音声メッセージ（${sec}秒）を録音しました！下で試聴してから送信してください。`,
+      denied: 'マイクの許可がないか利用できません。テキストメッセージはそのまま送信できます。',
+      needOne: 'コメントを入力するか、10秒以内の音声を録音してから送信してください。',
+      autoMsg: sec => `[音声メッセージ添付 — ${sec}秒]`
+    }
+  };
+
+  let mediaRecorder = null;
+  let stream = null;
+  let chunks = [];
+  let isRecording = false;
+  let startTs = 0;
+  let tickTimer = null;
+  let autoStopTimer = null;
+  let previewUrl = null;
+  let recordedSeconds = 0;
+  let hasRecording = false;
+
+  function vl() {
+    return VOICE_I18N[currentLang] || VOICE_I18N.pt;
+  }
+
+  function fmtSec(s) {
+    const n = Math.min(MAX_SEC, Math.max(0, Math.round(s)));
+    return `00:${String(n).padStart(2, '0')}`;
+  }
+
+  function refreshLang() {
+    const l = vl();
+    if (titleEl) titleEl.textContent = l.title;
+    if (clearBtn) clearBtn.textContent = l.clear;
+    if (isRecording) {
+      if (btnLabel) btnLabel.textContent = l.stop;
+      if (statusEl) statusEl.textContent = l.recording;
+    } else if (hasRecording) {
+      if (btnLabel) btnLabel.textContent = l.rerec;
+      if (statusEl) statusEl.textContent = l.ready(recordedSeconds);
+    } else {
+      if (btnLabel) btnLabel.textContent = l.rec;
+      if (statusEl) statusEl.textContent = l.idle;
+    }
+  }
+
+  function encodeWav16kMono(audioBuffer) {
+    const targetRate = 16000;
+    const srcData = audioBuffer.getChannelData(0);
+    const ratio = audioBuffer.sampleRate / targetRate;
+    const outLen = Math.max(1, Math.floor(srcData.length / ratio));
+    const pcm = new Int16Array(outLen);
+    for (let i = 0; i < outLen; i++) {
+      const idx = Math.min(srcData.length - 1, Math.floor(i * ratio));
+      const s = Math.max(-1, Math.min(1, srcData[idx]));
+      pcm[i] = s < 0 ? s * 0x8000 : s * 0x7fff;
+    }
+    const buf = new ArrayBuffer(44 + pcm.length * 2);
+    const view = new DataView(buf);
+    function writeStr(off, str) {
+      for (let i = 0; i < str.length; i++) view.setUint8(off + i, str.charCodeAt(i));
+    }
+    writeStr(0, 'RIFF');
+    view.setUint32(4, 36 + pcm.length * 2, true);
+    writeStr(8, 'WAVE');
+    writeStr(12, 'fmt ');
+    view.setUint32(16, 16, true);
+    view.setUint16(20, 1, true);
+    view.setUint16(22, 1, true);
+    view.setUint32(24, targetRate, true);
+    view.setUint32(28, targetRate * 2, true);
+    view.setUint16(32, 2, true);
+    view.setUint16(34, 16, true);
+    writeStr(36, 'data');
+    view.setUint32(40, pcm.length * 2, true);
+    let offset = 44;
+    for (let i = 0; i < pcm.length; i++, offset += 2) {
+      view.setInt16(offset, pcm[i], true);
+    }
+    return new Blob([buf], { type: 'audio/wav' });
+  }
+
+  async function finalizeBlob(rawBlob) {
+    let finalBlob = rawBlob;
+    let ext = rawBlob.type.includes('mp4') ? 'm4a' : 'webm';
+    try {
+      const Ctx = window.AudioContext || window.webkitAudioContext;
+      if (Ctx) {
+        const ctx = new Ctx();
+        const ab = await rawBlob.arrayBuffer();
+        const decoded = await ctx.decodeAudioData(ab);
+        finalBlob = encodeWav16kMono(decoded);
+        ext = 'wav';
+        try { ctx.close(); } catch (_) {}
+      }
+    } catch (_) {}
+
+    const file = new File([finalBlob], `voltagem-recado-${Date.now()}.${ext}`, { type: finalBlob.type || 'audio/wav' });
+    try {
+      const dt = new DataTransfer();
+      dt.items.add(file);
+      fileInput.files = dt.files;
+    } catch (_) {}
+
+    if (previewUrl) URL.revokeObjectURL(previewUrl);
+    previewUrl = URL.createObjectURL(finalBlob);
+    if (audioEl) audioEl.src = previewUrl;
+    if (previewEl) previewEl.hidden = false;
+    hasRecording = true;
+    refreshLang();
+  }
+
+  function clearRecording() {
+    hasRecording = false;
+    recordedSeconds = 0;
+    if (previewUrl) {
+      URL.revokeObjectURL(previewUrl);
+      previewUrl = null;
+    }
+    if (audioEl) {
+      audioEl.pause();
+      audioEl.removeAttribute('src');
+      audioEl.load();
+    }
+    if (previewEl) previewEl.hidden = true;
+    if (barEl) barEl.style.width = '0%';
+    if (timerEl) timerEl.textContent = '00:00 / 00:10';
+    try {
+      fileInput.value = '';
+    } catch (_) {}
+    refreshLang();
+  }
+
+  function stopRecording() {
+    clearInterval(tickTimer);
+    clearTimeout(autoStopTimer);
+    if (mediaRecorder && mediaRecorder.state !== 'inactive') {
+      mediaRecorder.stop();
+    }
+    if (stream) {
+      stream.getTracks().forEach(tr => tr.stop());
+      stream = null;
+    }
+    isRecording = false;
+    box.classList.remove('is-recording');
+  }
+
+  async function startRecording() {
+    if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia || typeof MediaRecorder === 'undefined') {
+      if (statusEl) statusEl.textContent = vl().denied;
+      return;
+    }
+    clearRecording();
+    try {
+      stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+      chunks = [];
+      const mime = MediaRecorder.isTypeSupported('audio/webm;codecs=opus')
+        ? 'audio/webm;codecs=opus'
+        : MediaRecorder.isTypeSupported('audio/mp4')
+          ? 'audio/mp4'
+          : '';
+      mediaRecorder = mime ? new MediaRecorder(stream, { mimeType: mime }) : new MediaRecorder(stream);
+      mediaRecorder.ondataavailable = e => {
+        if (e.data && e.data.size > 0) chunks.push(e.data);
+      };
+      mediaRecorder.onstop = () => {
+        const raw = new Blob(chunks, { type: mediaRecorder.mimeType || 'audio/webm' });
+        recordedSeconds = Math.max(1, Math.min(MAX_SEC, Math.round((Date.now() - startTs) / 1000)));
+        if (timerEl) timerEl.textContent = `${fmtSec(recordedSeconds)} / 00:10`;
+        if (barEl) barEl.style.width = `${Math.min(100, (recordedSeconds / MAX_SEC) * 100)}%`;
+        finalizeBlob(raw);
+      };
+
+      startTs = Date.now();
+      isRecording = true;
+      box.classList.add('is-recording');
+      mediaRecorder.start(200);
+      refreshLang();
+
+      tickTimer = setInterval(() => {
+        const elapsed = (Date.now() - startTs) / 1000;
+        if (timerEl) timerEl.textContent = `${fmtSec(elapsed)} / 00:10`;
+        if (barEl) barEl.style.width = `${Math.min(100, (elapsed / MAX_SEC) * 100)}%`;
+      }, 100);
+
+      autoStopTimer = setTimeout(() => {
+        if (isRecording) stopRecording();
+      }, MAX_SEC * 1000);
+    } catch (_) {
+      stopRecording();
+      if (statusEl) statusEl.textContent = vl().denied;
+    }
+  }
+
+  btn.addEventListener('click', () => {
+    if (isRecording) stopRecording();
+    else startRecording();
+  });
+
+  if (clearBtn) {
+    clearBtn.addEventListener('click', clearRecording);
+  }
+
+  form.addEventListener('submit', e => {
+    if (isRecording) stopRecording();
+    const textVal = (msgInput && msgInput.value || '').trim();
+    if (!textVal && !hasRecording) {
+      e.preventDefault();
+      if (statusEl) statusEl.textContent = vl().needOne;
+      if (msgInput) msgInput.focus();
+      return;
+    }
+    if (!textVal && hasRecording && msgInput) {
+      msgInput.value = vl().autoMsg(recordedSeconds || 1);
+    }
+  });
+
+  refreshLang();
+  return { refreshLang };
+}
+
 function setLanguage(lang) {
   if (!I18N[lang]) return;
   currentLang = lang;
@@ -2367,6 +2664,7 @@ function setLanguage(lang) {
   if (catalogApi) catalogApi.refreshLang();
   if (turistinhaApi) turistinhaApi.refreshLang();
   if (heroCarouselApi) heroCarouselApi.refreshLang();
+  if (voiceRecorderApi) voiceRecorderApi.refreshLang();
 }
 
 document.querySelectorAll('.lang-btn').forEach(btn => {
@@ -2377,6 +2675,7 @@ applyStaticTranslations();
 workApi = initWork();
 turistinhaApi = initTuristinha();
 heroCarouselApi = initHeroCarousel();
+voiceRecorderApi = initVoiceRecorder();
 initCatalog().then(api => {
   catalogApi = api;
   const initialHash = window.location.hash.replace('#', '') || 'home';
