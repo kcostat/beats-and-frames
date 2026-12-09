@@ -241,7 +241,13 @@
           }
         ],
         "mixcloud_url": "https://www.mixcloud.com/voltagem/voltagem-t1-epis%C3%B3dio-1-antes-do-sintetizador-19201967/",
-        "mixcloud_embed": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fvoltagem%2Fvoltagem-t1-epis%C3%B3dio-1-antes-do-sintetizador-19201967%2F"
+        "mixcloud_embed": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fvoltagem%2Fvoltagem-t1-epis%C3%B3dio-1-antes-do-sintetizador-19201967%2F",
+        "mixcloud_embeds": {
+          "en": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fvoltagem%2Fvoltagem-s1-episode-1-before-the-synthesizer-19201967-en%2F",
+          "es": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fvoltagem%2Fvoltagem-t1-episodio-1-antes-del-sintetizador-19201967-es%2F",
+          "fr": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fvoltagem%2Fvoltagem-s1-%C3%A9pisode-1-avant-le-synth%C3%A9tiseur-19201967-fr%2F",
+          "ja": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fvoltagem%2Fvoltagem-s1-%E7%AC%AC1%E8%A9%B1-%E3%82%B7%E3%83%B3%E3%82%BB%E4%BB%A5%E5%89%8D19201967ja%2F"
+        }
       },
       {
         "code": "EP02",
@@ -436,7 +442,13 @@
           }
         ],
         "mixcloud_url": "https://www.mixcloud.com/voltagem/voltagem-t1-epis%C3%B3dio-2-o-moog-chega-%C3%A0s-paradas-19681973/",
-        "mixcloud_embed": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fvoltagem%2Fvoltagem-t1-epis%C3%B3dio-2-o-moog-chega-%C3%A0s-paradas-19681973%2F"
+        "mixcloud_embed": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fvoltagem%2Fvoltagem-t1-epis%C3%B3dio-2-o-moog-chega-%C3%A0s-paradas-19681973%2F",
+        "mixcloud_embeds": {
+          "en": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fvoltagem%2Fvoltagem-s1-episode-2-the-moog-hits-the-charts-19681973-en%2F",
+          "es": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fvoltagem%2Fvoltagem-t1-episodio-2-el-moog-llega-a-las-listas-19681973-es%2F",
+          "fr": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fvoltagem%2Fvoltagem-s1-%C3%A9pisode-2-le-moog-entre-au-hit-parade-19681973-fr%2F",
+          "ja": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fvoltagem%2Fvoltagem-s1-%E7%AC%AC2%E8%A9%B1-%E3%83%A2%E3%83%BC%E3%82%B0%E3%83%92%E3%83%83%E3%83%88%E3%83%81%E3%83%A3%E3%83%BC%E3%83%88%E3%81%B819681973ja%2F"
+        }
       },
       {
         "code": "EP03",
@@ -644,7 +656,13 @@
           }
         ],
         "mixcloud_url": "https://www.mixcloud.com/voltagem/voltagem-t1-epis%C3%B3dio-3-alemanha-e-o-som-das-m%C3%A1quinas-19741978/",
-        "mixcloud_embed": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fvoltagem%2Fvoltagem-t1-epis%C3%B3dio-3-alemanha-e-o-som-das-m%C3%A1quinas-19741978%2F"
+        "mixcloud_embed": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fvoltagem%2Fvoltagem-t1-epis%C3%B3dio-3-alemanha-e-o-som-das-m%C3%A1quinas-19741978%2F",
+        "mixcloud_embeds": {
+          "en": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fvoltagem%2Fvoltagem-s1-episode-3-germany-and-the-sound-of-machines-19741978-en%2F",
+          "es": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fvoltagem%2Fvoltagem-t1-episodio-3-alemania-y-el-sonido-de-las-m%C3%A1quinas-19741978-es%2F",
+          "fr": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fvoltagem%2Fvoltagem-s1-%C3%A9pisode-3-lallemagne-et-le-son-des-machines-19741978-fr%2F",
+          "ja": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fvoltagem%2Fvoltagem-s1-%E7%AC%AC3%E8%A9%B1-%E3%83%89%E3%82%A4%E3%83%84%E3%81%A8%E3%83%9E%E3%82%B7%E3%83%B3%E3%81%AE%E9%9F%B319741978ja%2F"
+        }
       },
       {
         "code": "EP04",
@@ -862,7 +880,13 @@
           }
         ],
         "mixcloud_url": "https://www.mixcloud.com/voltagem/voltagem-t1-epis%C3%B3dio-4-polifonia-e-synth-pop-19781984/",
-        "mixcloud_embed": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fvoltagem%2Fvoltagem-t1-epis%C3%B3dio-4-polifonia-e-synth-pop-19781984%2F"
+        "mixcloud_embed": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fvoltagem%2Fvoltagem-t1-epis%C3%B3dio-4-polifonia-e-synth-pop-19781984%2F",
+        "mixcloud_embeds": {
+          "en": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fvoltagem%2Fvoltagem-s1-episode-4-polyphony-and-synth-pop-19781984-en%2F",
+          "es": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fvoltagem%2Fvoltagem-t1-episodio-4-polifon%C3%ADa-y-synth-pop-19781984-es%2F",
+          "fr": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fvoltagem%2Fvoltagem-s1-%C3%A9pisode-4-polyphonie-et-synth-pop-19781984-fr%2F",
+          "ja": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fvoltagem%2Fvoltagem-s1-%E7%AC%AC4%E8%A9%B1-%E3%83%9D%E3%83%AA%E3%83%95%E3%82%A9%E3%83%8B%E3%83%BC%E3%81%A8%E3%82%B7%E3%83%B3%E3%82%BB%E3%83%9D%E3%83%83%E3%83%9719781984ja%2F"
+        }
       },
       {
         "code": "EP05",
@@ -1072,7 +1096,13 @@
           }
         ],
         "mixcloud_url": "https://www.mixcloud.com/voltagem/voltagem-t1-epis%C3%B3dio-5-a-revolu%C3%A7%C3%A3o-digital-19791992/",
-        "mixcloud_embed": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fvoltagem%2Fvoltagem-t1-epis%C3%B3dio-5-a-revolu%C3%A7%C3%A3o-digital-19791992%2F"
+        "mixcloud_embed": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fvoltagem%2Fvoltagem-t1-epis%C3%B3dio-5-a-revolu%C3%A7%C3%A3o-digital-19791992%2F",
+        "mixcloud_embeds": {
+          "en": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fvoltagem%2Fvoltagem-s1-episode-5-the-digital-revolution-19791992-en%2F",
+          "es": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fvoltagem%2Fvoltagem-t1-episodio-5-la-revoluci%C3%B3n-digital-19791992-es%2F",
+          "fr": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fvoltagem%2Fvoltagem-s1-%C3%A9pisode-5-la-r%C3%A9volution-num%C3%A9rique-19791992-fr%2F",
+          "ja": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fvoltagem%2Fvoltagem-s1-%E7%AC%AC5%E8%A9%B1-%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E9%9D%A9%E5%91%BD19791992ja%2F"
+        }
       },
       {
         "code": "EP06",
@@ -1293,7 +1323,13 @@
           }
         ],
         "mixcloud_url": "https://www.mixcloud.com/voltagem/voltagem-t1-epis%C3%B3dio-6-caixas-de-ritmo-house-e-techno-19801989/",
-        "mixcloud_embed": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fvoltagem%2Fvoltagem-t1-epis%C3%B3dio-6-caixas-de-ritmo-house-e-techno-19801989%2F"
+        "mixcloud_embed": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fvoltagem%2Fvoltagem-t1-epis%C3%B3dio-6-caixas-de-ritmo-house-e-techno-19801989%2F",
+        "mixcloud_embeds": {
+          "en": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fvoltagem%2Fvoltagem-s1-episode-6-drum-machines-house-and-techno-19801989-en%2F",
+          "es": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fvoltagem%2Fvoltagem-t1-episodio-6-cajas-de-ritmo-house-y-techno-19801989-es%2F",
+          "fr": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fvoltagem%2Fvoltagem-s1-%C3%A9pisode-6-bo%C3%AEtes-%C3%A0-rythmes-house-et-techno-19801989-fr%2F",
+          "ja": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fvoltagem%2Fvoltagem-s1-%E7%AC%AC6%E8%A9%B1-%E3%83%AA%E3%82%BA%E3%83%A0%E3%83%9E%E3%82%B7%E3%83%B3%E3%83%8F%E3%82%A6%E3%82%B9%E3%83%86%E3%82%AF%E3%83%8E19801989ja%2F"
+        }
       },
       {
         "code": "EP07",
@@ -1565,7 +1601,13 @@
           }
         ],
         "mixcloud_url": "https://www.mixcloud.com/voltagem/voltagem-t1-epis%C3%B3dio-7-brasil-sintetizado-19751985/",
-        "mixcloud_embed": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fvoltagem%2Fvoltagem-t1-epis%C3%B3dio-7-brasil-sintetizado-19751985%2F"
+        "mixcloud_embed": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fvoltagem%2Fvoltagem-t1-epis%C3%B3dio-7-brasil-sintetizado-19751985%2F",
+        "mixcloud_embeds": {
+          "en": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fvoltagem%2Fvoltagem-s1-episode-7-brazil-goes-synth-19751985-en%2F",
+          "es": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fvoltagem%2Fvoltagem-t1-episodio-7-brasil-sintetizado-19751985-es%2F",
+          "fr": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fvoltagem%2Fvoltagem-s1-%C3%A9pisode-7-le-br%C3%A9sil-synth%C3%A9tique-19751985-fr%2F",
+          "ja": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fvoltagem%2Fvoltagem-s1-%E7%AC%AC7%E8%A9%B1-%E3%82%B7%E3%83%B3%E3%82%BB%E3%81%A7%E9%B3%B4%E3%82%8B%E3%83%96%E3%83%A9%E3%82%B8%E3%83%AB19751985ja%2F"
+        }
       },
       {
         "code": "EP08",
@@ -1760,7 +1802,13 @@
           }
         ],
         "mixcloud_url": "https://www.mixcloud.com/voltagem/voltagem-t1-epis%C3%B3dio-8-dos-anos-90-at%C3%A9-hoje-19952019/",
-        "mixcloud_embed": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fvoltagem%2Fvoltagem-t1-epis%C3%B3dio-8-dos-anos-90-at%C3%A9-hoje-19952019%2F"
+        "mixcloud_embed": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fvoltagem%2Fvoltagem-t1-epis%C3%B3dio-8-dos-anos-90-at%C3%A9-hoje-19952019%2F",
+        "mixcloud_embeds": {
+          "en": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fvoltagem%2Fvoltagem-s1-episode-8-from-the-90s-to-today-19952019-en%2F",
+          "es": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fvoltagem%2Fvoltagem-t1-episodio-8-de-los-90-a-hoy-19952019-es%2F",
+          "fr": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fvoltagem%2Fvoltagem-s1-%C3%A9pisode-8-des-ann%C3%A9es-90-%C3%A0-aujourdhui-19952019-fr%2F",
+          "ja": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fvoltagem%2Fvoltagem-s1-%E7%AC%AC8%E8%A9%B1-90%E5%B9%B4%E4%BB%A3%E3%81%8B%E3%82%89%E7%8F%BE%E5%9C%A8%E3%81%B819952019ja%2F"
+        }
       },
       {
         "code": "EP09_EXTRA_Brasil",
