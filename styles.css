@@ -5020,6 +5020,20 @@ body[data-active-page="contato"] .contact-form button[type="submit"]:hover { bac
   margin: 0 0 12px;
   line-height: 0.92;
 }
+.trop-title-logo {
+  margin: 0 0 16px;
+  max-width: 560px;
+}
+.trop-logo-gif {
+  display: block;
+  width: 100%;
+  max-width: 540px;
+  height: auto;
+  mix-blend-mode: screen;
+  -webkit-mask-image: radial-gradient(ellipse 92% 88% at 50% 48%, #000 66%, transparent 100%);
+  mask-image: radial-gradient(ellipse 92% 88% at 50% 48%, #000 66%, transparent 100%);
+  filter: drop-shadow(0 10px 32px rgba(232, 54, 25, 0.38));
+}
 .trop-title-sub {
   display: block;
   font-family: 'JetBrains Mono', monospace;

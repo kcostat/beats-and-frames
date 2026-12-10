@@ -224,9 +224,9 @@ const TROPICANA_DATA = {
       art_heading: 'EXPLORE AS ARTES DO DISCO',
       art_sub: 'Clique em qualquer peça para abrir em tela cheia e observar cada detalhe — da capa física em vermelho-laranja ao encarte bilíngue, rótulos de vinil e arte psicodélica dos Remixes.',
       zoom_hint: 'AMPLIAR ARTE ↗',
-      quotes_kicker: '04 // NAS PISTAS E RÁDIOS DO MUNDO',
+      quotes_kicker: '03 // NAS PISTAS E RÁDIOS DO MUNDO',
       quotes_heading: 'O QUE OS DJS ESTÃO FALANDO',
-      liner_kicker: '05 // ENCARTE OFICIAL & FICHA TÉCNICA',
+      liner_kicker: '04 // ENCARTE OFICIAL & FICHA TÉCNICA',
       liner_heading: 'TEXTO DA CONTRACAPA & CRÉDITOS',
       liner_p1: 'Discoteca Tropicana é uma ode à natureza multicultural da música brasileira e aos diferentes ritmos e sotaques fiéis à matriz tropical-africana (daí o nome). É um projeto que nasceu como forma de resistência — um grito de guerra pela vida na pista de dança. “A festa não pode acabar!” era o lema.',
       liner_p2: 'Nascida da inquietude dos amigos Kiko Costato e Zé Nigro, a Discoteca Tropicana comunga da discoteca brasileira e faz uso de ritmos afro-caribenhos (como o carimbó e o soukous) para temperar seu repertório. Kiko, DJ e enfant terrible do audiovisual brasileiro, é a usina de desejos; Zé, produtor musical que já tem 2 prêmios Grammy na galeria, é o corpo-motor que materializou as ideias em estúdio.',
@@ -279,9 +279,9 @@ const TROPICANA_DATA = {
       art_heading: 'EXPLORE THE ALBUM ARTWORK',
       art_sub: 'Click any piece to inspect fullscreen — from the physical vermilion 12" sleeve to the bilingual gatefold, center labels and psychedelic Remixes cover.',
       zoom_hint: 'INSPECT ARTWORK ↗',
-      quotes_kicker: '04 // ON DANCEFLOORS & RADIO WORLDWIDE',
+      quotes_kicker: '03 // ON DANCEFLOORS & RADIO WORLDWIDE',
       quotes_heading: 'INTERNATIONAL DJ FEEDBACK',
-      liner_kicker: '05 // OFFICIAL LINER NOTES & CREDITS',
+      liner_kicker: '04 // OFFICIAL LINER NOTES & CREDITS',
       liner_heading: 'BACK COVER LINER NOTES & CREDITS',
       liner_p1: 'Discoteca Tropicana is an ode to the multicultural nature of Brazilian music and to the diverse rhythms and accents rooted in its tropical-African heritage (hence the name). It is a project that began as a form of resistance — a rallying cry for life on the dance floor. “The party must never end!” was the motto.',
       liner_p2: 'Born out of the restlessness of friends Kiko Costato and Zé Nigro, Discoteca Tropicana draws on Brazilian disco and uses Afro-Caribbean rhythms (such as carimbó and soukous) to spice up its repertoire. Kiko, DJ and enfant terrible of the Brazilian audiovisual scene, is the driving force behind the project; Zé, a music producer with two Grammy Awards to his name, brought the ideas to life in the studio.',
@@ -334,9 +334,9 @@ const TROPICANA_DATA = {
       art_heading: 'EXPLORA LAS ARTES DEL DISCO',
       art_sub: 'Haz clic en cualquier pieza para verla en pantalla completa — desde la portada física 12" hasta la contraportada bilingüe y la edición Remixes.',
       zoom_hint: 'AMPLIAR ARTE ↗',
-      quotes_kicker: '04 // EN PISTAS Y RADIOS DEL MUNDO',
+      quotes_kicker: '03 // EN PISTAS Y RADIOS DEL MUNDO',
       quotes_heading: 'QUÉ DICEN LOS DJS',
-      liner_kicker: '05 // TEXTO OFICIAL Y CRÉDITOS',
+      liner_kicker: '04 // TEXTO OFICIAL Y CRÉDITOS',
       liner_heading: 'CONTRAPORTADA Y FICHA TÉCNICA',
       liner_p1: 'Discoteca Tropicana es una oda a la naturaleza multicultural de la música brasileña y a sus diferentes ritmos y acentos de matriz tropical-africana. Un proyecto que nació como forma de resistencia y celebración de la vida en la pista de baile.',
       liner_p2: 'Creada por los amigos Kiko Costato y Zé Nigro, combina la discoteca brasileña con ritmos afro-caribeños como el carimbó y el soukous. Kiko es la usina creativa audiovisual y DJ; Zé, productor ganador de dos premios Grammy, dio cuerpo sonoro a cada tema en estudio.',
@@ -465,15 +465,18 @@ window.initTropicana = function initTropicana(getLang, onNavigate) {
         <div class="container trop-hero-grid">
           <div class="trop-hero-copy">
             <span class="trop-eyebrow">${c.eyebrow}</span>
-            <h1 class="trop-title">
-              <span class="trop-title-sub">DISCOTECA</span>
-              <span class="trop-title-main">TROPICANA</span>
+            <h1 class="trop-title trop-title-logo" aria-label="Discoteca Tropicana">
+              <img
+                src="assets/tropicana/logo-discoteca-tropicana.gif"
+                alt="Discoteca Tropicana"
+                class="trop-logo-gif"
+                decoding="async"
+              />
             </h1>
             <p class="trop-motto">${c.motto}</p>
             <p class="trop-lead">${c.lead}</p>
             <div class="trop-cta-row">
               <a href="#trop-films" class="trop-btn-primary" id="trop-jump-films">${c.cta_films}</a>
-              <a href="#trop-artwork" class="trop-btn-secondary" id="trop-jump-art">${c.cta_art}</a>
               <button type="button" class="trop-btn-ghost" id="trop-hero-spin">${c.cta_listen}</button>
             </div>
             <div class="trop-stats">
@@ -605,35 +608,6 @@ window.initTropicana = function initTropicana(getLang, onNavigate) {
         </div>
       </div>
 
-      <div class="trop-band trop-artwork-band" id="trop-artwork">
-        <div class="container">
-          <div class="trop-sec-head">
-            <span class="trop-kicker">${c.art_kicker}</span>
-            <h2>${c.art_heading}</h2>
-            <p class="trop-sec-sub">${c.art_sub}</p>
-          </div>
-
-          <div class="trop-art-grid">
-            ${TROPICANA_DATA.artworks.map((art, idx) => {
-              const loc = art[l] || art.pt;
-              return `
-                <figure class="trop-art-card ${idx < 2 ? 'trop-art-tall' : ''}" data-art-idx="${idx}" role="button" tabindex="0">
-                  <div class="trop-art-img-wrap">
-                    <img src="${art.img}" alt="${loc.title}" loading="lazy" />
-                    <span class="trop-art-zoom">${c.zoom_hint}</span>
-                  </div>
-                  <figcaption>
-                    <span class="trop-art-tag">${loc.tag}</span>
-                    <h3>${loc.title}</h3>
-                    <p>${loc.desc}</p>
-                  </figcaption>
-                </figure>
-              `;
-            }).join('')}
-          </div>
-        </div>
-      </div>
-
       <div class="trop-band trop-quotes-band">
         <div class="container">
           <div class="trop-sec-head">
@@ -682,17 +656,6 @@ window.initTropicana = function initTropicana(getLang, onNavigate) {
           <a href="#contato" class="trop-btn-primary" id="trop-contact-cta">${c.cta_box_btn}</a>
         </div>
       </div>
-
-      <div class="trop-lightbox" id="trop-lightbox" hidden>
-        <button type="button" class="trop-lightbox-close" id="trop-lightbox-close" aria-label="Fechar">✕</button>
-        <div class="trop-lightbox-inner">
-          <img id="trop-lightbox-img" src="" alt="" />
-          <div class="trop-lightbox-caption">
-            <strong id="trop-lightbox-title"></strong>
-            <p id="trop-lightbox-desc"></p>
-          </div>
-        </div>
-      </div>
     `;
 
     // Bind scroll shortcuts
@@ -701,14 +664,6 @@ window.initTropicana = function initTropicana(getLang, onNavigate) {
       jumpFilms.onclick = e => {
         e.preventDefault();
         const el = root.querySelector('#trop-films');
-        if (el) el.scrollIntoView({ behavior: 'smooth' });
-      };
-    }
-    const jumpArt = root.querySelector('#trop-jump-art');
-    if (jumpArt) {
-      jumpArt.onclick = e => {
-        e.preventDefault();
-        const el = root.querySelector('#trop-artwork');
         if (el) el.scrollIntoView({ behavior: 'smooth' });
       };
     }
@@ -752,43 +707,6 @@ window.initTropicana = function initTropicana(getLang, onNavigate) {
     root.querySelectorAll('[data-track-idx]').forEach(row => {
       row.onclick = () => playTrack(Number(row.dataset.trackIdx));
     });
-
-    // Bind artwork lightbox
-    const lb = root.querySelector('#trop-lightbox');
-    const lbImg = root.querySelector('#trop-lightbox-img');
-    const lbTitle = root.querySelector('#trop-lightbox-title');
-    const lbDesc = root.querySelector('#trop-lightbox-desc');
-    const lbClose = root.querySelector('#trop-lightbox-close');
-
-    const openArt = idx => {
-      const art = TROPICANA_DATA.artworks[idx];
-      if (!art || !lb) return;
-      const loc = art[l] || art.pt;
-      lightboxArt = art;
-      if (lbImg) { lbImg.src = art.img; lbImg.alt = loc.title; }
-      if (lbTitle) lbTitle.textContent = loc.title;
-      if (lbDesc) lbDesc.textContent = loc.desc;
-      lb.hidden = false;
-    };
-
-    root.querySelectorAll('[data-art-idx]').forEach(card => {
-      card.onclick = () => openArt(Number(card.dataset.artIdx));
-      card.onkeydown = e => {
-        if (e.key === 'Enter' || e.key === ' ') {
-          e.preventDefault();
-          openArt(Number(card.dataset.artIdx));
-        }
-      };
-    });
-
-    if (lb) {
-      lb.onclick = e => {
-        if (e.target === lb || e.target === lbClose) {
-          lb.hidden = true;
-          lightboxArt = null;
-        }
-      };
-    }
 
     // Contact CTA
     const contactCta = root.querySelector('#trop-contact-cta');
