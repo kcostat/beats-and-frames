@@ -1204,7 +1204,6 @@ window.initTropicana = function initTropicana(getLang, onNavigate) {
 
       <div class="trop-band trop-cta-band">
         <div class="container trop-cta-box">
-          <h3>${c.cta_box_title}</h3>
           <a href="#contato" class="trop-btn-primary" id="trop-contact-cta">${c.cta_box_btn}</a>
         </div>
       </div>
