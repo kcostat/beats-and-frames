@@ -243,8 +243,8 @@ const TROPICANA_DATA = {
         ['Selo', 'Selva Discos (SELVA 024 • Made in the EU)']
       ],
       cta_box_kicker: 'SHOWS, LICENCIAMENTO, SYNC & IMPRENSA',
-      cta_box_title: 'Quer levar a Discoteca Tropicana para sua pista, festival, filme ou campanha?',
-      cta_box_desc: 'Fale diretamente com Kiko Costato e a equipe da Beats and Frames Lab para bookings, licenciamento das faixas ou projetos audiovisuais.',
+      cta_box_title: 'Contato',
+      cta_box_desc: '',
       cta_box_btn: 'CONVERSAR SOBRE A TROPICANA →'
     },
     en: {
@@ -298,8 +298,8 @@ const TROPICANA_DATA = {
         ['Label', 'Selva Discos (SELVA 024 • Made in the EU)']
       ],
       cta_box_kicker: 'BOOKINGS, SYNC, LICENSING & PRESS',
-      cta_box_title: 'Bring Discoteca Tropicana to your dancefloor, festival, film or campaign.',
-      cta_box_desc: 'Reach out directly to Kiko Costato and Beats and Frames Lab for DJ bookings, track licensing or audiovisual collaborations.',
+      cta_box_title: 'Contact',
+      cta_box_desc: '',
       cta_box_btn: 'TALK ABOUT TROPICANA →'
     },
     es: {
@@ -353,8 +353,8 @@ const TROPICANA_DATA = {
         ['Sello', 'Selva Discos (SELVA 024 • Made in the EU)']
       ],
       cta_box_kicker: 'SHOWS, LICENCIAMIENTO, SYNC Y PRENSA',
-      cta_box_title: '¿Quieres llevar Discoteca Tropicana a tu pista, festival, película o campaña?',
-      cta_box_desc: 'Habla directamente con Kiko Costato y Beats and Frames Lab para bookings, licencias musicales o proyectos audiovisuales.',
+      cta_box_title: 'Contacto',
+      cta_box_desc: '',
       cta_box_btn: 'HABLAR SOBRE TROPICANA →'
     }
   }
@@ -651,7 +651,7 @@ window.initTropicana = function initTropicana(getLang, onNavigate) {
           <div>
             <span class="trop-kicker">${c.cta_box_kicker}</span>
             <h3>${c.cta_box_title}</h3>
-            <p>${c.cta_box_desc}</p>
+            ${c.cta_box_desc ? `<p>${c.cta_box_desc}</p>` : ''}
           </div>
           <a href="#contato" class="trop-btn-primary" id="trop-contact-cta">${c.cta_box_btn}</a>
         </div>
