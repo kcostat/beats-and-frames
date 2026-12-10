@@ -14,7 +14,9 @@ const TROPICANA_DATA = {
       audio: 'assets/tropicana/a1-corpos-celestes.mp3',
       mood_pt: 'Glamour noturno, cordas cósmicas e groove de discoteca brasileira.',
       mood_en: 'Nighttime glamour, cosmic strings and Brazilian disco groove.',
-      mood_es: 'Glamour nocturno, cuerdas cósmicas y groove de discoteca brasileña.'
+      mood_es: 'Glamour nocturno, cuerdas cósmicas y groove de discoteca brasileña.',
+      mood_fr: 'Glamour nocturne, cordes cosmiques et groove disco brésilien.',
+      mood_ja: '夜のグラマー、コズミックなストリングス、ブラジリアン・ディスコのグルーヴ。'
     },
     {
       side: 'A',
@@ -25,7 +27,9 @@ const TROPICANA_DATA = {
       audio: 'assets/tropicana/a2-corpo-treme.mp3',
       mood_pt: 'Sabor amazônico, carimbó eletrificado e percussão pulsante.',
       mood_en: 'Amazonian flavour, electrified carimbó and pulsing percussion.',
-      mood_es: 'Sabor amazónico, carimbó electrificado y percusión pulsante.'
+      mood_es: 'Sabor amazónico, carimbó electrificado y percusión pulsante.',
+      mood_fr: 'Saveur amazonienne, carimbó électrifié et percussions pulsantes.',
+      mood_ja: 'アマゾンの風味、エレクトリックなカリンボーと脈打つパーカッション。'
     },
     {
       side: 'B',
@@ -36,7 +40,9 @@ const TROPICANA_DATA = {
       audio: 'assets/tropicana/b1-tobina.mp3',
       mood_pt: 'Guitarra congolesa de soukous fundida à percussão brasileira.',
       mood_en: 'Congolese soukous guitar fused with Brazilian percussion & vocals.',
-      mood_es: 'Guitarra congoleña de soukous fusionada con percusión brasileña.'
+      mood_es: 'Guitarra congoleña de soukous fusionada con percusión brasileña.',
+      mood_fr: 'Guitare soukous congolaise fusionnée aux percussions et voix brésiliennes.',
+      mood_ja: 'コンゴのスークース・ギターとブラジルのパーカッション＆ヴォーカルの融合。'
     },
     {
       side: 'B',
@@ -47,7 +53,9 @@ const TROPICANA_DATA = {
       audio: 'assets/tropicana/b2-nao-pode-acabar.mp3',
       mood_pt: 'Batida crua e urbana, metais quentes e o grito de pista: a festa não pode acabar.',
       mood_en: 'Raw urban beat, blazing horns and the dancefloor anthem: the party must never end.',
-      mood_es: 'Ritmo crudo y urbano, metales ardientes y el himno: la fiesta no puede acabar.'
+      mood_es: 'Ritmo crudo y urbano, metales ardientes y el himno: la fiesta no puede acabar.',
+      mood_fr: 'Rythme brut et urbain, cuivres brûlants et hymne de piste : la fête ne doit jamais finir.',
+      mood_ja: '生々しい都会のビート、灼熱のホーン、そしてフロアのアンセム：パーティーは終われない。'
     }
   ],
   remixes: [
@@ -356,6 +364,116 @@ const TROPICANA_DATA = {
       cta_box_title: 'Contacto',
       cta_box_desc: '',
       cta_box_btn: 'HABLAR SOBRE TROPICANA →'
+    },
+    fr: {
+      eyebrow: 'SELVA DISCOS 024 • EP 12" & REMIXES • KIKO COSTATO & ZÉ NIGRO',
+      title: 'DISCOTECA TROPICANA',
+      motto: '« LA FÊTE NE DOIT JAMAIS FINIR. »',
+      lead: 'Une ode à la nature multiculturelle de la musique brésilienne et à ses rythmes issus de l’héritage tropical-africain. Née de l’effervescence des amis Kiko Costato et Zé Nigro, Discoteca Tropicana mêle disco brésilien, carimbó et soukous en pure électricité de piste.',
+      cta_films: 'VOIR LES FILMS ↓',
+      cta_art: 'EXPLORER LES VISUELS ↓',
+      cta_listen: 'ÉCOUTER LE VINYLE 12" ▶',
+      stat1: ['SELVA 024', 'Vinyle 12" & Digital'],
+      stat2: ['4 TITRES + REMIXES', 'Disco, Carimbó & Soukous'],
+      stat3: ['KIKO & ZÉ NIGRO', 'Estúdio Navegantes • SP'],
+      films_kicker: '01 // FILMS OFFICIELS • UNIVERS DISCOTECA TROPICANA',
+      films_heading: 'LES FILMS DE LA SORTIE',
+      films_sub: 'Deux films verticaux qui capturent l’esprit de Discoteca Tropicana : Kiko Costato et Zé Nigro sur l’autoroute nocturne à bord d’une voiture remplie de synthétiseurs, et le film des réactions de DJs internationaux.',
+      film1_badge: 'NOUVEAU FILM • KIKO & ZÉ EN VOITURE',
+      film1_title: 'Autoroute Nocturne & Synthétiseurs — EP & Remixes',
+      film1_desc: 'Sous un ciel étoilé, Kiko Costato et Zé Nigro conduisent une Mercedes classique chargée de synthétiseurs analogiques pour annoncer l’EP et les Remixes sur Selva Discos.',
+      film2_badge: 'FILM DES COMMENTAIRES • SELVA DISCOS',
+      film2_title: 'Le Vinyle autour du Monde — Réactions DJs',
+      film2_desc: 'Disquaires, platines et auditeurs brandissant la pochette rouge 12" tandis que des DJs et radios internationales réagissent à l’EP.',
+      play_film: 'LIRE LE FILM ▶',
+      vinyl_kicker: '02 // FACE A & FACE B • ÉCOUTER LE 12"',
+      vinyl_heading: 'FAITES TOURNER LE VINYLE',
+      vinyl_sub: 'Cliquez sur n’importe quel titre de l’EP pour lancer le disque avec son macaron Selva Discos et écouter un extrait de 30 secondes.',
+      now_spinning: 'EN LECTURE',
+      ready_spin: 'PRÊT À TOURNER',
+      spin_hint: 'Sélectionnez un titre pour poser le diamant sur le sillon.',
+      remixes_label: 'AUSSI DANS LES REMIXES',
+      art_kicker: '03 // DIRECTION ARTISTIQUE PAR RENATO BINDER',
+      art_heading: 'EXPLORER LES VISUELS DU DISQUE',
+      art_sub: 'Cliquez sur une pièce pour l’afficher en plein écran — de la pochette vermillon 12" au verso bilingue et à l’édition Remixes.',
+      zoom_hint: 'AGRANDIR ↗',
+      quotes_kicker: '03 // SUR LES PISTES ET RADIOS DU MONDE',
+      quotes_heading: 'CE QUE DISENT LES DJS',
+      liner_kicker: '04 // NOTES DE POCHETTE & CRÉDITS',
+      liner_heading: 'NOTES DE POCHETTE & FICHE TECHNIQUE',
+      liner_p1: 'Discoteca Tropicana est une ode à la richesse multiculturelle de la musique brésilienne et aux rythmes et accents de sa matrice tropical-africaine. Un projet né comme un geste de résistance — un hymne à la vie sur le dancefloor. « La fête ne doit jamais finir ! » en est la devise.',
+      liner_p2: 'Créée par les amis Kiko Costato et Zé Nigro, Discoteca Tropicana puise dans le disco brésilien et l’épice de rythmes afro-caribéens tels que le carimbó et le soukous. Kiko, DJ et enfant terrible de l’audiovisuel brésilien, impulse l’élan créatif ; Zé, producteur récompensé par deux Grammy Awards, donne corps au son en studio.',
+      liner_p3: 'L’EP navigue entre le glamour nocturne de « Corpos Celestes » et la chaleur amazonienne de « Corpo Treme » sur la face A, puis la guitare soukous congolaise de « Tobina » et l’hymne urbain « Não Pode Acabar » sur la face B.',
+      credits_title: 'CRÉDITS STUDIO COMPLETS (SELVA 024)',
+      credits: [
+        ['Production', 'Zé Nigro'],
+        ['Co-production & Production Exécutive', 'Kiko Costato'],
+        ['Production Exécutive Associée', 'Augusto Olivani'],
+        ['Enregistrement', 'Zé Nigro • Estúdio Navegantes (São Paulo, Brésil)'],
+        ['Mixage', 'Otavio Carvalho • Submarino Fantástico (São Paulo)'],
+        ['Mastering', 'Felipe Tichauer • RedTraxx (Miami, USA)'],
+        ['Direction Artistique & Design', 'Renato Binder'],
+        ['Label', 'Selva Discos (SELVA 024 • Made in the EU)']
+      ],
+      cta_box_kicker: 'SHOWS, LICENCES, SYNC & PRESSE',
+      cta_box_title: 'Contact',
+      cta_box_desc: '',
+      cta_box_btn: 'PARLER DE TROPICANA →'
+    },
+    ja: {
+      eyebrow: 'SELVA DISCOS 024 • 12インチEP & リミックス • KIKO COSTATO & ZÉ NIGRO',
+      title: 'DISCOTECA TROPICANA',
+      motto: '「パーティーは終われない。」',
+      lead: 'ブラジル音楽の多文化的な本質と、トロピカル・アフリカンに根ざした多彩なリズムへの賛歌。友人同士であるKiko CostatoとZé Nigroの衝動から生まれたDiscoteca Tropicanaは、ブラジリアン・ディスコ、カリンボー、スークースを融合させ、フロアを熱狂させます。',
+      cta_films: '公式映像を見る ↓',
+      cta_art: 'アートワークを見る ↓',
+      cta_listen: '12インチ盤を試聴 ▶',
+      stat1: ['SELVA 024', '12インチ盤＆デジタル'],
+      stat2: ['4曲＋リミックス', 'ディスコ・カリンボー・スークース'],
+      stat3: ['KIKO & ZÉ NIGRO', 'Estúdio Navegantes • サンパウロ'],
+      films_kicker: '01 // 公式映像 • DISCOTECA TROPICANA の世界',
+      films_heading: 'リリース記念フィルム',
+      films_sub: 'Discoteca Tropicanaの世界観を映し出す2本の縦型映像。アナログシンセを満載した車で夜のハイウェイを走るKiko Costato & Zé Nigroの映像と、世界中のDJコメント映像を収録。',
+      film1_badge: '最新映像 • KIKO & ZÉ ドライブ編',
+      film1_title: '真夜中のシンセ・ハイウェイ — EP & リミックス',
+      film1_desc: '満天の星空の下、アナログ・シンセサイザーをぎっしり積んだクラシック・メルセデスで疾走するKiko CostatoとZé Nigroが、Selva DiscosからのEP＆リミックスを発表。',
+      film2_badge: 'コメント映像 • SELVA DISCOS',
+      film2_title: '世界を巡る12インチ盤 — DJリアクション集',
+      film2_desc: 'レコード店やターンテーブル、象徴的な赤い12インチジャケットを掲げるリスナーたちと共に、海外DJやラジオ・セレクターのコメントを紹介。',
+      play_film: '映像を再生 ▶',
+      vinyl_kicker: '02 // SIDE A & SIDE B • 12インチ試聴',
+      vinyl_heading: 'ターンテーブルで試聴する',
+      vinyl_sub: 'EPの各トラックをクリックすると、Selva Discosのオリジナル・センターラベル付きレコードが回転し、30秒のプレビューを試聴できます。',
+      now_spinning: '再生中',
+      ready_spin: 'スタンバイ',
+      spin_hint: 'トラックを選んで針を落としてください。',
+      remixes_label: 'リミックス収録曲',
+      art_kicker: '03 // アートディレクション：RENATO BINDER',
+      art_heading: 'アルバム・アートワーク',
+      art_sub: '各アートワークをクリックすると全画面で拡大表示できます。鮮やかな朱色の12インチジャケットからバイリンガル解説、リミックス盤まで。',
+      zoom_hint: '拡大表示 ↗',
+      quotes_kicker: '03 // 世界中のフロアとラジオから',
+      quotes_heading: '海外DJのフィードバック',
+      liner_kicker: '04 // ライナーノーツ＆クレジット',
+      liner_heading: '裏ジャケット解説＆クレジット',
+      liner_p1: 'Discoteca Tropicanaは、ブラジル音楽の多文化的な本質と、トロピカル・アフリカンに由来する多彩なリズムとアクセントへの賛歌です。抵抗の表現として、そしてダンスフロアで生きる喜びを叫ぶプロジェクトとして誕生しました。モットーは「パーティーは終われない！」。',
+      liner_p2: '友人同士のKiko CostatoとZé Nigroの探究心から生まれ、ブラジリアン・ディスコを軸にカリンボーやスークースといったアフロ・カリビアン／アフリカン・リズムを融合。ブラジル映像界の異端児にしてDJのKikoが推進力となり、グラミー賞を2度受賞した音楽プロデューサーZéがスタジオで音像を完成させました。',
+      liner_p3: 'A面は夜のグラマーが漂う「Corpos Celestes」とアマゾンの熱気を帯びた「Corpo Treme」。B面はコンゴのスークース・ギターとブラジル打楽器が交錯する「Tobina」、そして無骨な都会のビートで締めくくる表題曲「Não Pode Acabar」を収録。',
+      credits_title: 'スタジオ・クレジット (SELVA 024)',
+      credits: [
+        ['プロデュース', 'Zé Nigro'],
+        ['共同プロデュース＆エグゼクティブ・プロデューサー', 'Kiko Costato'],
+        ['アソシエイト・エグゼクティブ・プロデューサー', 'Augusto Olivani'],
+        ['録音', 'Zé Nigro • Estúdio Navegantes（ブラジル・サンパウロ）'],
+        ['ミキシング', 'Otavio Carvalho • Submarino Fantástico（サンパウロ）'],
+        ['マスタリング', 'Felipe Tichauer • RedTraxx（アメリカ・マイアミ）'],
+        ['アートディレクション＆デザイン', 'Renato Binder'],
+        ['レーベル', 'Selva Discos (SELVA 024 • Made in the EU)']
+      ],
+      cta_box_kicker: '出演依頼・ライセンス・SYNC・プレス',
+      cta_box_title: 'お問い合わせ',
+      cta_box_desc: '',
+      cta_box_btn: 'TROPICANAについて相談する →'
     }
   }
 };
@@ -367,8 +485,130 @@ window.initTropicana = function initTropicana(getLang, onNavigate) {
   let activeTrackIdx = 0;
   let isPlayingAudio = false;
   let lightboxArt = null;
+  let starfieldCleanup = null;
   const audioEl = new Audio();
   audioEl.preload = 'metadata';
+
+  function mountStarfield(canvas) {
+    if (starfieldCleanup) {
+      starfieldCleanup();
+      starfieldCleanup = null;
+    }
+    if (!canvas) return;
+    const ctx = canvas.getContext('2d');
+    if (!ctx) return;
+
+    const reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const palette = ['#ffffff', '#ffffff', '#ffffff', '#fff7e6', '#dbeafe', '#fde68a'];
+    let stars = [];
+    let width = 0;
+    let height = 0;
+    let rafId = null;
+
+    function buildStars(now) {
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      width = window.innerWidth;
+      height = window.innerHeight;
+      canvas.width = Math.max(1, Math.floor(width * dpr));
+      canvas.height = Math.max(1, Math.floor(height * dpr));
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+      const count = Math.max(180, Math.min(360, Math.round((width * height) / 4800)));
+      stars = Array.from({ length: count }, () => {
+        const bright = Math.random() < 0.16;
+        const radius = bright
+          ? 1.05 + Math.random() * 0.85
+          : 0.4 + Math.random() * 0.75;
+        return {
+          x: Math.random() * width,
+          y: Math.random() * height,
+          r: radius,
+          baseAlpha: bright ? 0.6 + Math.random() * 0.35 : 0.22 + Math.random() * 0.52,
+          color: palette[Math.floor(Math.random() * palette.length)],
+          sparkle: bright || Math.random() < 0.25,
+          nextBlink: now + 1800 + Math.random() * 18000,
+          blinkStart: 0,
+          blinkDur: 0
+        };
+      });
+    }
+
+    function drawFrame(now) {
+      ctx.fillStyle = '#000000';
+      ctx.fillRect(0, 0, width, height);
+
+      for (let i = 0; i < stars.length; i++) {
+        const s = stars[i];
+        let alpha = s.baseAlpha;
+        let glint = 0;
+
+        if (!reducedMotion) {
+          if (s.blinkDur > 0) {
+            const elapsed = now - s.blinkStart;
+            if (elapsed >= s.blinkDur) {
+              s.blinkDur = 0;
+              s.nextBlink = now + 4500 + Math.random() * 19000;
+            } else {
+              const p = elapsed / s.blinkDur;
+              // Smooth pulse: gentle dip then bright twinkle peak and settle
+              const wave = Math.sin(p * Math.PI);
+              alpha = Math.min(1, s.baseAlpha * 0.55 + wave * 0.85);
+              if (s.sparkle) glint = wave;
+            }
+          } else if (now >= s.nextBlink) {
+            s.blinkStart = now;
+            s.blinkDur = 750 + Math.random() * 850;
+          }
+        }
+
+        ctx.globalAlpha = alpha;
+        ctx.fillStyle = s.color;
+        ctx.beginPath();
+        ctx.arc(s.x, s.y, s.r + glint * 0.45, 0, Math.PI * 2);
+        ctx.fill();
+
+        if (glint > 0.25) {
+          const arm = (s.r * 3.8 + 3.2) * glint;
+          ctx.globalAlpha = glint * 0.72;
+          ctx.strokeStyle = s.color;
+          ctx.lineWidth = 0.8;
+          ctx.beginPath();
+          ctx.moveTo(s.x - arm, s.y);
+          ctx.lineTo(s.x + arm, s.y);
+          ctx.moveTo(s.x, s.y - arm);
+          ctx.lineTo(s.x, s.y + arm);
+          ctx.stroke();
+        }
+      }
+      ctx.globalAlpha = 1;
+    }
+
+    function tick(now) {
+      if (!document.hidden && root.classList.contains('active')) {
+        drawFrame(now);
+      }
+      rafId = requestAnimationFrame(tick);
+    }
+
+    const onResize = () => {
+      const now = performance.now();
+      buildStars(now);
+      drawFrame(now);
+    };
+
+    const startNow = performance.now();
+    buildStars(startNow);
+    drawFrame(startNow);
+    if (!reducedMotion) {
+      rafId = requestAnimationFrame(tick);
+    }
+    window.addEventListener('resize', onResize);
+
+    starfieldCleanup = () => {
+      if (rafId !== null) cancelAnimationFrame(rafId);
+      window.removeEventListener('resize', onResize);
+    };
+  }
 
   function stopAudio() {
     if (!audioEl.paused) audioEl.pause();
@@ -449,19 +689,10 @@ window.initTropicana = function initTropicana(getLang, onNavigate) {
 
     root.innerHTML = `
       <div class="trop-backdrop" aria-hidden="true">
-        <div class="trop-stars"></div>
-        <div class="trop-glow-orb orb-1"></div>
-        <div class="trop-glow-orb orb-2"></div>
-        <div class="trop-glow-orb orb-3"></div>
-        <div class="trop-flare f1"></div>
-        <div class="trop-flare f2"></div>
-        <div class="trop-flare f3"></div>
+        <canvas class="trop-starfield-canvas" id="trop-starfield-canvas"></canvas>
       </div>
 
       <div class="trop-hero">
-        <div class="trop-hero-bg" aria-hidden="true">
-          <img src="assets/tropicana/arte-palmeiras-pb.jpg" alt="" />
-        </div>
         <div class="container trop-hero-grid">
           <div class="trop-hero-copy">
             <span class="trop-eyebrow">${c.eyebrow}</span>
@@ -657,6 +888,9 @@ window.initTropicana = function initTropicana(getLang, onNavigate) {
         </div>
       </div>
     `;
+
+    // Mount twinkling starfield canvas
+    mountStarfield(root.querySelector('#trop-starfield-canvas'));
 
     // Bind scroll shortcuts
     const jumpFilms = root.querySelector('#trop-jump-films');
