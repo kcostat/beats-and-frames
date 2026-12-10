@@ -5203,105 +5203,290 @@ body[data-active-page="contato"] .contact-form button[type="submit"]:hover { bac
   gap: 44px;
   align-items: center;
 }
-.trop-deck-card {
-  background: transparent;
-  border: 0;
-  border-radius: 0;
-  padding: 10px 0;
-  text-align: center;
-  box-shadow: none;
+/* Realistic Analog Open-Reel Tape Recorder (Gravador de Rolo — Studio 1/4") */
+.trop-turntable-layout {
+  display: grid;
+  grid-template-columns: 440px 1fr;
+  gap: 48px;
+  align-items: start;
 }
-.trop-platter {
-  position: relative;
-  width: 260px;
-  height: 260px;
-  margin: 0 auto 22px;
-}
-.trop-vinyl-disc {
-  position: relative;
+.rtr-deck {
+  position: sticky;
+  top: 88px;
   width: 100%;
-  height: 100%;
-  border-radius: 50%;
+  max-width: 460px;
+  margin: 0 auto;
+}
+.rtr-chassis {
+  position: relative;
+  border-radius: 14px;
+  overflow: hidden;
   background:
-    radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.14), transparent 45%),
-    repeating-radial-gradient(circle at center, #0a0a0a 0 2px, #1c1c1c 2px 4.5px);
-  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.8);
+    linear-gradient(180deg, #27292f 0%, #1c1e23 48%, #14161a 100%);
+  box-shadow:
+    0 34px 70px rgba(0, 0, 0, 0.92),
+    inset 0 1px 0 rgba(255, 255, 255, 0.16),
+    inset 0 -2px 6px rgba(0, 0, 0, 0.7),
+    inset 10px 0 0 #3d2415,
+    inset -10px 0 0 #3d2415;
+  padding: 16px 22px 20px;
+}
+.rtr-top-strip {
   display: flex;
   align-items: center;
-  justify-content: center;
+  justify-content: space-between;
+  padding-bottom: 10px;
+  margin-bottom: 8px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
 }
-.trop-vinyl-disc.spinning {
-  animation: tropVinylSpin 3.6s linear infinite;
+.rtr-brand-plate {
+  font-family: 'Oswald', sans-serif;
+  font-size: 0.92rem;
+  letter-spacing: 0.16em;
+  color: #e4e4e7;
 }
-@keyframes tropVinylSpin {
+.rtr-brand-plate strong {
+  color: #e83619;
+  margin-left: 4px;
+}
+.rtr-spec-plate {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.6rem;
+  letter-spacing: 0.12em;
+  color: #a1a1aa;
+}
+.rtr-reel-bay {
+  position: relative;
+  background:
+    radial-gradient(ellipse at 50% 40%, #23262d 0%, #131519 72%, #0c0d10 100%);
+  border-radius: 8px;
+  padding: 16px 14px 4px;
+  box-shadow: inset 0 4px 16px rgba(0, 0, 0, 0.8);
+}
+.rtr-reel {
+  display: inline-block;
+  width: 47%;
+  aspect-ratio: 1;
+  vertical-align: top;
+  filter: drop-shadow(0 10px 18px rgba(0, 0, 0, 0.85));
+}
+.rtr-reel-right {
+  margin-left: 5%;
+}
+.rtr-reel-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.rtr-deck.playing .rtr-reel-left .rtr-reel-svg {
+  animation: rtrReelSpin 2.6s linear infinite;
+}
+.rtr-deck.playing .rtr-reel-right .rtr-reel-svg {
+  animation: rtrReelSpin 2.2s linear infinite;
+}
+@keyframes rtrReelSpin {
   from { transform: rotate(0deg); }
   to { transform: rotate(360deg); }
 }
-.trop-vinyl-label {
-  width: 38%;
-  height: 38%;
-  border-radius: 50%;
-  overflow: hidden;
-  border: 2px solid #000;
-}
-.trop-vinyl-label img {
+.rtr-tape-path-svg {
+  display: block;
   width: 100%;
-  height: 100%;
-  object-fit: cover;
+  height: auto;
+  margin-top: -14px;
 }
-.trop-vinyl-spindle {
+
+/* Brushed Aluminum Control Faceplate */
+.rtr-faceplate {
+  margin-top: 14px;
+  background:
+    repeating-linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.018) 0px,
+      rgba(255, 255, 255, 0.018) 1px,
+      transparent 1px,
+      transparent 3px
+    ),
+    linear-gradient(180deg, #32353d 0%, #23252b 52%, #191b20 100%);
+  border-radius: 8px;
+  padding: 14px 14px 16px;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.14),
+    0 8px 20px rgba(0, 0, 0, 0.55);
+}
+
+/* Dual Warm Amber Analog VU Meters */
+.rtr-meters-row {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 14px;
+}
+.rtr-vu {
+  background: #0d0d0f;
+  padding: 4px;
+  border-radius: 6px;
+  box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.9);
+}
+.rtr-vu-glass {
+  position: relative;
+  height: 58px;
+  border-radius: 4px;
+  overflow: hidden;
+  background: radial-gradient(ellipse at 50% 90%, #ffcf6e 0%, #e69d35 45%, #8c5216 95%);
+  box-shadow:
+    inset 0 2px 10px rgba(0, 0, 0, 0.55),
+    0 0 14px rgba(246, 196, 83, 0.18);
+  transition: filter 0.3s ease;
+}
+.rtr-deck.playing .rtr-vu-glass {
+  box-shadow:
+    inset 0 2px 8px rgba(0, 0, 0, 0.4),
+    0 0 22px rgba(255, 195, 72, 0.42);
+}
+.rtr-vu-scale {
   position: absolute;
-  width: 12px;
-  height: 12px;
+  top: 7px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.48rem;
+  font-weight: 700;
+  color: #1f1408;
+  letter-spacing: -0.02em;
+}
+.rtr-vu-scale b {
+  color: #b91c1c;
+}
+.rtr-vu-label {
+  position: absolute;
+  top: 22px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-family: 'Oswald', sans-serif;
+  font-size: 0.62rem;
+  letter-spacing: 0.14em;
+  color: rgba(31, 20, 8, 0.72);
+}
+.rtr-vu-needle {
+  position: absolute;
+  left: 50%;
+  bottom: -6px;
+  width: 2px;
+  height: 50px;
+  margin-left: -1px;
+  background: linear-gradient(180deg, #b91c1c 0%, #1c1917 35%);
+  transform-origin: bottom center;
+  transform: rotate(-44deg);
+  border-radius: 2px;
+  box-shadow: 0 0 3px rgba(0, 0, 0, 0.45);
+}
+.rtr-vu-pivot {
+  position: absolute;
+  left: 50%;
+  bottom: -7px;
+  width: 14px;
+  height: 14px;
+  margin-left: -7px;
   border-radius: 50%;
-  background: #e5e7eb;
-  border: 2px solid #111;
+  background: #18181b;
 }
-.trop-tonearm {
-  position: absolute;
-  right: -10px;
-  top: 14px;
-  width: 10px;
-  height: 155px;
-  background: linear-gradient(180deg, #d6d3d1 0%, #78716c 100%);
-  border-radius: 999px;
-  transform-origin: top center;
-  transform: rotate(-10deg);
-  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
-  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.5);
+
+/* Mechanical Tape Counter + Status LEDs */
+.rtr-center-bay {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
 }
-.trop-tonearm.engaged {
-  transform: rotate(20deg);
+.rtr-counter-bezel {
+  background: #09090b;
+  border-radius: 4px;
+  padding: 5px 8px;
+  text-align: center;
+  box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.9);
+}
+.rtr-counter-label {
+  display: block;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.48rem;
+  letter-spacing: 0.16em;
+  color: #71717a;
+}
+.rtr-counter-digits {
+  display: block;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  color: #f4f4f5;
+  padding-left: 0.16em;
+}
+.rtr-leds {
+  display: flex;
+  gap: 10px;
+}
+.rtr-led {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.5rem;
+  letter-spacing: 0.1em;
+  color: #a1a1aa;
+}
+.rtr-led i {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #3f3f46;
+  display: inline-block;
+}
+.rtr-led-power.on i {
+  background: #22c55e;
+  box-shadow: 0 0 8px #22c55e;
+}
+.rtr-deck.playing .rtr-led-play i {
+  background: #ef4444;
+  box-shadow: 0 0 10px #ef4444;
+}
+
+/* Track Readout & Scrub Bar */
+.rtr-readout {
+  text-align: center;
+  margin-bottom: 14px;
 }
 .trop-spin-pill {
   display: inline-block;
   font-family: 'JetBrains Mono', monospace;
-  font-size: 0.68rem;
+  font-size: 0.64rem;
   font-weight: 700;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.14em;
   color: #f6c453;
-  margin-bottom: 6px;
+  margin-bottom: 4px;
 }
-.trop-deck-readout strong {
+.rtr-readout strong {
   display: block;
   font-family: 'Oswald', sans-serif;
-  font-size: 1.35rem;
+  font-size: 1.24rem;
   color: #fff;
+  line-height: 1.2;
 }
-.trop-deck-readout > span:not(.trop-spin-pill) {
+.rtr-readout > span:not(.trop-spin-pill) {
   display: block;
-  font-size: 0.85rem;
-  color: #d6d3d1;
-  margin-bottom: 14px;
+  font-size: 0.8rem;
+  color: #d4d4d8;
+  margin: 2px 0 12px;
 }
 .trop-progress-track {
   width: 100%;
-  max-width: 280px;
-  height: 4px;
-  background: rgba(255, 255, 255, 0.14);
+  height: 5px;
+  background: rgba(0, 0, 0, 0.55);
   border-radius: 999px;
   overflow: hidden;
-  margin: 0 auto 18px;
+  cursor: pointer;
 }
 .trop-progress-fill {
   width: 0%;
@@ -5310,22 +5495,99 @@ body[data-active-page="contato"] .contact-form button[type="submit"]:hover { bac
   transition: width 0.15s linear;
 }
 
+/* Tactile Metallic Transport Keys */
+.rtr-transport {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+.rtr-key {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  padding: 10px 6px;
+  border-radius: 6px;
+  border: 0;
+  background: linear-gradient(180deg, #52565f 0%, #34373e 55%, #24262b 100%);
+  color: #f4f4f5;
+  font-size: 0.92rem;
+  cursor: pointer;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.25),
+    0 4px 8px rgba(0, 0, 0, 0.65);
+  transition: transform 0.12s ease, background 0.18s ease, box-shadow 0.12s ease;
+}
+.rtr-key span {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.54rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: #d4d4d8;
+}
+.rtr-key:hover {
+  background: linear-gradient(180deg, #626773 0%, #3f434c 55%, #2b2e35 100%);
+}
+.rtr-key:active {
+  transform: translateY(1px);
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.6);
+}
+.rtr-key-play {
+  background: linear-gradient(180deg, #f0482b 0%, #c82a10 65%, #991f0b 100%);
+  color: #fff;
+}
+.rtr-key-play span {
+  color: #ffedd5;
+}
+.rtr-key-play:hover,
+.rtr-key-play.is-active {
+  background: linear-gradient(180deg, #ff5638 0%, #e03316 65%, #b3240d 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.32),
+    0 0 16px rgba(232, 54, 25, 0.55);
+}
+
+/* Complete Tracklist Groups (EP 12" + Remixes EP) */
+.trop-track-group + .trop-track-group {
+  margin-top: 34px;
+}
+.trop-track-group-head {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+.trop-group-thumb {
+  width: 50px;
+  height: 50px;
+  border-radius: 5px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+.trop-group-kicker {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: #f6c453;
+}
 .trop-tracklist {
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 6px;
 }
 .trop-track-row {
   display: grid;
   grid-template-columns: 38px 1fr auto 40px;
-  gap: 16px;
+  gap: 14px;
   align-items: center;
   width: 100%;
   text-align: left;
   background: transparent;
   border: 0;
   border-radius: 0;
-  padding: 14px 4px;
+  padding: 12px 4px;
   color: #faf6f0;
   cursor: pointer;
   transition: transform 0.2s ease, opacity 0.2s ease;
@@ -5340,11 +5602,10 @@ body[data-active-page="contato"] .contact-form button[type="submit"]:hover { bac
 }
 .trop-track-side {
   font-family: 'Oswald', sans-serif;
-  font-size: 1.25rem;
+  font-size: 1.2rem;
   color: #f6c453;
   background: transparent;
   border: 0;
-  border-radius: 0;
   height: auto;
   display: flex;
   align-items: center;
@@ -5352,7 +5613,7 @@ body[data-active-page="contato"] .contact-form button[type="submit"]:hover { bac
 }
 .trop-track-main strong {
   display: block;
-  font-size: 1.05rem;
+  font-size: 1.02rem;
   color: #fff;
   margin-bottom: 3px;
   transition: color 0.2s ease;
@@ -5361,11 +5622,12 @@ body[data-active-page="contato"] .contact-form button[type="submit"]:hover { bac
   font-style: normal;
   font-weight: 400;
   color: #f6c453;
-  font-size: 0.9rem;
+  font-size: 0.86rem;
+  margin-left: 6px;
 }
 .trop-track-main small {
   display: block;
-  font-size: 0.84rem;
+  font-size: 0.83rem;
   color: #a8a29e;
 }
 .trop-track-dur {
@@ -5374,47 +5636,15 @@ body[data-active-page="contato"] .contact-form button[type="submit"]:hover { bac
   color: #d6d3d1;
 }
 .trop-track-btn {
-  width: 38px;
-  height: 38px;
+  width: 36px;
+  height: 36px;
   border-radius: 50%;
   background: #e83619;
   color: #fff;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 0.82rem;
-}
-
-.trop-remixes-strip {
-  margin-top: 28px;
-  display: flex;
-  align-items: center;
-  gap: 18px;
-  background: transparent;
-  border: 0;
-  border-radius: 0;
-  padding: 0;
-}
-.trop-remixes-thumb {
-  width: 78px;
-  height: 78px;
-  border-radius: 6px;
-  object-fit: cover;
-  flex-shrink: 0;
-}
-.trop-remixes-kicker {
-  display: block;
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.68rem;
-  font-weight: 700;
-  letter-spacing: 0.12em;
-  color: #f6c453;
-  margin-bottom: 6px;
-}
-.trop-remix-item {
-  font-size: 0.92rem;
-  color: #fff;
-  line-height: 1.5;
+  font-size: 0.78rem;
 }
 
 /* Artwork Gallery (borderless) */
@@ -5525,24 +5755,22 @@ body[data-active-page="contato"] .contact-form button[type="submit"]:hover { bac
   color: #a8a29e;
 }
 
-/* Liner Notes & Credits — pure typography on the starry sky */
-.trop-liner-grid {
-  display: grid;
-  grid-template-columns: 1.15fr 0.85fr;
-  gap: 48px;
-  align-items: start;
+/* Two-Column Editorial Text Block (Titleless) + Studio Credits */
+.trop-liner-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 52px;
 }
-.trop-liner-text h2 {
-  font-family: 'Oswald', sans-serif;
-  font-size: clamp(1.8rem, 3.2vw, 2.5rem);
-  margin: 0 0 18px;
-  color: #fff;
+.trop-liner-two-cols {
+  column-count: 2;
+  column-gap: 52px;
 }
 .trop-liner-text p {
-  font-size: 0.98rem;
-  line-height: 1.78;
+  font-size: 1.02rem;
+  line-height: 1.82;
   color: #e7e5e4;
-  margin: 0 0 16px;
+  margin: 0 0 18px;
+  break-inside: avoid;
 }
 .trop-credits-card {
   background: transparent;
@@ -5552,16 +5780,16 @@ body[data-active-page="contato"] .contact-form button[type="submit"]:hover { bac
 }
 .trop-credits-card h3 {
   font-family: 'Oswald', sans-serif;
-  font-size: 1.25rem;
-  letter-spacing: 0.05em;
+  font-size: 1.15rem;
+  letter-spacing: 0.08em;
   color: #f6c453;
-  margin: 0 0 18px;
+  margin: 0 0 20px;
 }
-.trop-credits-list {
+.trop-credits-grid {
   margin: 0;
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px 28px;
 }
 .trop-credits-list > div {
   padding-bottom: 0;
@@ -5569,15 +5797,15 @@ body[data-active-page="contato"] .contact-form button[type="submit"]:hover { bac
 }
 .trop-credits-list dt {
   font-family: 'JetBrains Mono', monospace;
-  font-size: 0.7rem;
+  font-size: 0.68rem;
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: #f6c453;
-  margin-bottom: 2px;
+  margin-bottom: 4px;
 }
 .trop-credits-list dd {
   margin: 0;
-  font-size: 0.93rem;
+  font-size: 0.92rem;
   color: #fff;
 }
 
@@ -5588,9 +5816,9 @@ body[data-active-page="contato"] .contact-form button[type="submit"]:hover { bac
 }
 .trop-cta-box {
   display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 28px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
   background: transparent;
   border: 0;
   border-radius: 0;
@@ -5671,19 +5899,22 @@ body[data-active-page="contato"] .contact-form button[type="submit"]:hover { bac
 @media (max-width: 1120px) {
   .trop-films-grid { grid-template-columns: 1fr; }
   .trop-turntable-layout { grid-template-columns: 1fr; }
+  .rtr-deck { position: static; }
   .trop-art-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .trop-liner-grid { grid-template-columns: 1fr; }
+  .trop-credits-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 820px) {
   .trop-hero-grid { grid-template-columns: 1fr; }
   .trop-hero-sleeve-stage { max-width: 340px; padding-right: 48px; }
   .trop-film-card { grid-template-columns: 1fr; }
   .trop-film-stage { max-width: 340px; margin: 0 auto; width: 100%; }
+  .trop-liner-two-cols { column-count: 1; }
   .trop-cta-box { flex-direction: column; align-items: flex-start; padding: 0; }
 }
 @media (max-width: 600px) {
   .trop-art-grid { grid-template-columns: 1fr; }
   .trop-stats { grid-template-columns: 1fr; }
+  .trop-credits-grid { grid-template-columns: 1fr; }
 }
 
 /* ==========================================================================
