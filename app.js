@@ -1757,35 +1757,45 @@ const TURISTINHA_DATA = {
       isChristmas: true,
       pt: { tag: 'ESPECIAL DE NATAL • DESTAQUE', title: 'Turistinha Espacial em "Natal dos Animais"', desc: 'Uma história poética e acolhedora para toda a família celebrando amizade, empatia e o encontro mágico entre os animais da Terra sob o céu estrelado.' },
       en: { tag: 'CHRISTMAS SPECIAL • FEATURED', title: 'Turistinha Espacial in "Christmas of the Animals"', desc: 'A heartwarming story for the whole family celebrating friendship, empathy and the magical gathering of Earth’s animals under starry skies.' },
-      es: { tag: 'ESPECIAL DE NAVIDAD • DESTACADO', title: 'Turistinha Espacial en "Navidad de los Animales"', desc: 'Una historia poética para toda la familia que celebra la amistad, la empatía y el encuentro mágico entre los animales.' }
+      es: { tag: 'ESPECIAL DE NAVIDAD • DESTACADO', title: 'Turistinha Espacial en "Navidad de los Animales"', desc: 'Una historia poética para toda la familia que celebra la amistad, la empatía y el encuentro mágico entre los animales.' },
+      fr: { tag: 'SPÉCIAL NOËL • À LA UNE', title: 'Turistinha Espacial — « Le Noël des Animaux »', desc: 'Une histoire poétique et chaleureuse pour toute la famille célébrant l’amitié, l’empathie et la rencontre magique des animaux de la Terre sous un ciel étoilé.' },
+      ja: { tag: 'クリスマス特別編 • おすすめ', title: 'トゥリスチーニャ・エスパシアル「動物たちのクリスマス」', desc: '星空の下、友情と思いやり、地球の動物たちの魔法のような出会いを描いた、家族みんなで楽しめる心温まる物語。' }
     },
     {
       id: 'wm2gcUkSnUg',
       thumb: 'https://i.ytimg.com/vi/wm2gcUkSnUg/maxresdefault.jpg',
       pt: { tag: 'CLIPE TEMA', title: 'Turistinha Espacial — Música Tema', desc: 'A canção oficial de abertura que apresenta o pequeno ET viajando entre planetas em sua nave de bolhas de sabão até estacionar na Terra.' },
       en: { tag: 'THEME SONG', title: 'Turistinha Espacial — Theme Song', desc: 'The official opening song introducing the little alien traveling between planets in his soap-bubble saucer until landing on Earth.' },
-      es: { tag: 'CANCIÓN TEMA', title: 'Turistinha Espacial — Canción Tema', desc: 'La canción oficial que presenta al pequeño extraterrestre viajando entre planetas hasta aterrizar en la Tierra.' }
+      es: { tag: 'CANCIÓN TEMA', title: 'Turistinha Espacial — Canción Tema', desc: 'La canción oficial que presenta al pequeño extraterrestre viajando entre planetas hasta aterrizar en la Tierra.' },
+      fr: { tag: 'CHANSON THÈME', title: 'Turistinha Espacial — Chanson Thème', desc: 'La chanson officielle d’ouverture présentant le petit extraterrestre voyageant entre les planètes dans sa soucoupe à bulles jusqu’à atterrir sur Terre.' },
+      ja: { tag: 'テーマソング', title: 'トゥリスチーニャ・エスパシアル — テーマソング', desc: 'シャボン玉の宇宙船で星々を旅していた小さな宇宙人が、地球に降り立つ公式オープニングソング。' }
     },
     {
       id: 'jA6L6iOw7II',
       thumb: 'https://i.ytimg.com/vi/jA6L6iOw7II/sddefault.jpg',
       pt: { tag: 'AVENTURA & BIOMAS', title: 'É Tempo de Férias com o Turistinha Espacial!', desc: 'Do mergulho nos recifes de coral às praias, parques e fazendas: uma expedição alegre pelos biomas e pela preservação da natureza.' },
       en: { tag: 'ADVENTURE & BIOMES', title: "It's Vacation Time with Turistinha Espacial!", desc: 'From coral reef diving to beaches, parks and farms: a joyful expedition across Earth’s biomes and nature.' },
-      es: { tag: 'AVENTURA Y BIOMAS', title: '¡Es Tiempo de Vacaciones con Turistinha Espacial!', desc: 'Desde arrecifes de coral hasta playas, parques y granjas: una alegre expedición por los biomas de la Tierra.' }
+      es: { tag: 'AVENTURA Y BIOMAS', title: '¡Es Tiempo de Vacaciones con Turistinha Espacial!', desc: 'Desde arrecifes de coral hasta playas, parques y granjas: una alegre expedición por los biomas de la Tierra.' },
+      fr: { tag: 'AVENTURE & BIOMES', title: 'C’est les Vacances avec Turistinha Espacial !', desc: 'Des récifs coralliens aux plages, parcs et fermes : une joyeuse expédition à travers les biomes et la préservation de la nature.' },
+      ja: { tag: '冒険＆自然', title: 'トゥリスチーニャ・エスパシアルと夏休み！', desc: 'サンゴ礁の海からビーチ、公園、牧場まで。地球のさまざまな自然と環境保護をめぐる楽しい冒険。' }
     },
     {
       id: 'Q_jktf2-_qs',
       thumb: 'https://i.ytimg.com/vi/Q_jktf2-_qs/maxresdefault.jpg',
       pt: { tag: 'MUSICAL', title: 'Cante com o Turistinha! Venha Explorar o Mundo!', desc: 'Clipe musical convidando as crianças a cantarem e explorarem as maravilhas da fauna e da flora da Terra.' },
       en: { tag: 'MUSIC VIDEO', title: 'Sing with Turistinha! Come Explore the World!', desc: 'A sing-along music video inviting children to discover the wonders of Earth’s fauna and flora.' },
-      es: { tag: 'MUSICAL', title: '¡Canta con Turistinha! ¡Ven a Explorar el Mundo!', desc: 'Videoclip musical que invita a los niños a cantar y descubrir las maravillas de la fauna y flora terrestre.' }
+      es: { tag: 'MUSICAL', title: '¡Canta con Turistinha! ¡Ven a Explorar el Mundo!', desc: 'Videoclip musical que invita a los niños a cantar y descubrir las maravillas de la fauna y flora terrestre.' },
+      fr: { tag: 'CLIP MUSICAL', title: 'Chante avec Turistinha ! Viens Explorer le Monde !', desc: 'Un clip musical invitant les enfants à chanter et découvrir les merveilles de la faune et de la flore de la Terre.' },
+      ja: { tag: 'ミュージックビデオ', title: 'トゥリスチーニャと歌おう！世界を探検しよう！', desc: '歌いながら地球の動物や植物のふしぎを発見できる、楽しいミュージックビデオ。' }
     },
     {
       id: 'ZZLHNONNT08',
       thumb: 'https://i.ytimg.com/vi/ZZLHNONNT08/maxresdefault.jpg',
       pt: { tag: 'LYRIC VÍDEO', title: 'Lyric Vídeo — "Natal dos Animais"', desc: 'Versão com letra na tela para pais e crianças cantarem juntos a canção especial de Natal dos Animais.' },
       en: { tag: 'LYRIC VIDEO', title: 'Lyric Video — "Christmas of the Animals"', desc: 'Sing-along lyric version for parents and kids to enjoy the special Christmas of the Animals song together.' },
-      es: { tag: 'LYRIC VIDEO', title: 'Lyric Video — "Navidad de los Animales"', desc: 'Versión con letra en pantalla para que familias y niños canten juntos la canción de Navidad de los Animales.' }
+      es: { tag: 'LYRIC VIDEO', title: 'Lyric Video — "Navidad de los Animales"', desc: 'Versión con letra en pantalla para que familias y niños canten juntos la canción de Navidad de los Animales.' },
+      fr: { tag: 'VIDÉO PAROLES', title: 'Vidéo Paroles — « Le Noël des Animaux »', desc: 'Version avec paroles à l’écran pour chanter en famille la chanson spéciale du Noël des Animaux.' },
+      ja: { tag: 'リリックビデオ', title: 'リリックビデオ —「動物たちのクリスマス」', desc: '親子で一緒に歌える歌詞付きバージョンの「動物たちのクリスマス」。' }
     }
   ],
   shorts: [
@@ -1795,7 +1805,9 @@ const TURISTINHA_DATA = {
       url: 'https://www.youtube.com/shorts/IdVER7JRBRM',
       pt: { tag: 'SHORT 01', title: 'Conheça o Turistinha Espacial' },
       en: { tag: 'SHORT 01', title: 'Meet Turistinha Espacial' },
-      es: { tag: 'SHORT 01', title: 'Conoce a Turistinha Espacial' }
+      es: { tag: 'SHORT 01', title: 'Conoce a Turistinha Espacial' },
+      fr: { tag: 'SHORT 01', title: 'Découvrez Turistinha Espacial' },
+      ja: { tag: 'ショート 01', title: 'トゥリスチーニャ・エスパシアル紹介' }
     },
     {
       id: 'kCr70mKMW24',
@@ -1803,7 +1815,9 @@ const TURISTINHA_DATA = {
       url: 'https://www.youtube.com/shorts/kCr70mKMW24',
       pt: { tag: 'SHORT 02', title: 'Turistinha Espacial em Movimento' },
       en: { tag: 'SHORT 02', title: 'Turistinha Espacial in Motion' },
-      es: { tag: 'SHORT 02', title: 'Turistinha Espacial en Movimiento' }
+      es: { tag: 'SHORT 02', title: 'Turistinha Espacial en Movimiento' },
+      fr: { tag: 'SHORT 02', title: 'Turistinha Espacial en Mouvement' },
+      ja: { tag: 'ショート 02', title: '動き出すトゥリスチーニャ' }
     },
     {
       id: 'WlQFYepBInY',
@@ -1811,7 +1825,9 @@ const TURISTINHA_DATA = {
       url: 'https://www.youtube.com/shorts/WlQFYepBInY',
       pt: { tag: 'SHORT 03', title: 'Bom Dia com Energia!' },
       en: { tag: 'SHORT 03', title: 'Good Morning with Energy!' },
-      es: { tag: 'SHORT 03', title: '¡Buenos Días con Energía!' }
+      es: { tag: 'SHORT 03', title: '¡Buenos Días con Energía!' },
+      fr: { tag: 'SHORT 03', title: 'Bonjour plein d’Énergie !' },
+      ja: { tag: 'ショート 03', title: '元気におはよう！' }
     },
     {
       id: 'RPu1n8JhxYk',
@@ -1819,7 +1835,9 @@ const TURISTINHA_DATA = {
       url: 'https://www.youtube.com/shorts/RPu1n8JhxYk',
       pt: { tag: 'SHORT 04', title: 'Os Animais Também Se Divertem!' },
       en: { tag: 'SHORT 04', title: 'Animals Have Fun Too!' },
-      es: { tag: 'SHORT 04', title: '¡Los Animales También Se Divierten!' }
+      es: { tag: 'SHORT 04', title: '¡Los Animales También Se Divierten!' },
+      fr: { tag: 'SHORT 04', title: 'Les Animaux s’Amusent Aussi !' },
+      ja: { tag: 'ショート 04', title: '動物たちも楽しそう！' }
     }
   ],
   biomes: [
@@ -1827,61 +1845,81 @@ const TURISTINHA_DATA = {
       img: 'assets/turistinha/bioma-oceano.jpg',
       pt: ['Oceanos & Recifes de Coral', 'Peixes tropicais, tartarugas e jardins de corais vivos.', 'Lição: proteger os mares mantém a casa de milhares de espécies coloridas.'],
       en: ['Oceans & Coral Reefs', 'Tropical fish, sea turtles and living coral gardens.', 'Lesson: keeping oceans clean protects the home of thousands of species.'],
-      es: ['Océanos y Arrecifes', 'Peces tropicales, tortugas y jardines de coral.', 'Lección: cuidar el mar protege el hogar de miles de especies.']
+      es: ['Océanos y Arrecifes', 'Peces tropicales, tortugas y jardines de coral.', 'Lección: cuidar el mar protege el hogar de miles de especies.'],
+      fr: ['Océans & Récifs Coralliens', 'Poissons tropicaux, tortues marines et jardins de coraux vivants.', 'Leçon : protéger les mers préserve la maison de milliers d’espèces.'],
+      ja: ['海とサンゴ礁', '熱帯魚やウミガメ、色とりどりのサンゴの森。', '学び：きれいな海を守ることは、何千もの生き物の家を守ること。']
     },
     {
       img: 'assets/turistinha/bioma-floresta.jpg',
       pt: ['Florestas Tropicais', 'Árvores centenárias, borboletas, pássaros e os sons da mata.', 'Lição: cada árvore abriga vida, purifica o ar e guarda o equilíbrio da chuva.'],
       en: ['Tropical Rainforests', 'Giant trees, butterflies, birds and forest melodies.', 'Lesson: every tree shelters life, cleans the air and balances the rain.'],
-      es: ['Selvas Tropicales', 'Árboles gigantes, mariposas y sonidos del bosque.', 'Lección: cada árbol alberga vida, purifica el aire y cuida el clima.']
+      es: ['Selvas Tropicales', 'Árboles gigantes, mariposas y sonidos del bosque.', 'Lección: cada árbol alberga vida, purifica el aire y cuida el clima.'],
+      fr: ['Forêts Tropicales', 'Arbres centenaires, papillons, oiseaux et mélodies de la forêt.', 'Leçon : chaque arbre abrite la vie, purifie l’air et équilibre la pluie.'],
+      ja: ['熱帯雨林', '大きな木々、蝶や鳥たち、森に響くやさしい自然の音。', '学び：一本一本の木が命を育み、空気をきれいにし、雨のめぐみを守ります。']
     },
     {
       img: 'assets/turistinha/bioma-cerrado.jpg',
       pt: ['Cerrado, Cachoeiras & Fauna', 'Tamanduás, libélulas, águas cristalinas e a riqueza do Brasil.', 'Lição: a biodiversidade brasileira precisa ser conhecida para ser amada e preservada.'],
       en: ['Cerrado & Waterfalls', 'Anteaters, dragonflies and crystal-clear Brazilian springs.', 'Lesson: discovering local wildlife sparks lifelong care for biodiversity.'],
-      es: ['Cerrado y Cascadas', 'Osos hormigueros, libélulas y fauna brasileña.', 'Lección: conocer la biodiversidad despierta el amor por cuidarla.']
+      es: ['Cerrado y Cascadas', 'Osos hormigueros, libélulas y fauna brasileña.', 'Lección: conocer la biodiversidad despierta el amor por cuidarla.'],
+      fr: ['Cerrado, Cascades & Faune', 'Tamanoirs, libellules, eaux cristallines et richesse du Brésil.', 'Leçon : connaître la biodiversité donne envie de l’aimer et de la protéger.'],
+      ja: ['セラード・滝と野生動物', 'アリクイやトンボ、透き通った滝などブラジルの豊かな自然。', '学び：身近な生き物を知ることが、生物多様性を守る第一歩になります。']
     },
     {
       img: 'assets/turistinha/bioma-praia.jpg',
       pt: ['Litoral & Praias', 'Caranguejos, conchas, brisa salgada e maré calma.', 'Lição: na praia, deixamos apenas pegadas na areia e levamos o lixo embora.'],
       en: ['Coastlines & Beaches', 'Crabs, seashells, ocean breeze and calm tides.', 'Lesson: leave only footprints in the sand and protect coastal habitats.'],
-      es: ['Costas y Playas', 'Cangrejos, caracolas y brisa marina.', 'Lección: dejar solo huellas en la arena y cuidar las playas.']
+      es: ['Costas y Playas', 'Cangrejos, caracolas y brisa marina.', 'Lección: dejar solo huellas en la arena y cuidar las playas.'],
+      fr: ['Littoral & Plages', 'Crabes, coquillages, brise marine et marée calme.', 'Leçon : sur la plage, on ne laisse que ses empreintes dans le sable.'],
+      ja: ['海岸とビーチ', 'カニや貝殻、心地よい潮風と穏やかな波。', '学び：海辺には足跡だけを残し、ゴミは持ち帰って海を守ろう。']
     },
     {
       img: 'assets/turistinha/bioma-polar.jpg',
       pt: ['Regiões Polares & Auroras', 'Pinguins, neve fofa e auroras dançando sob o céu estrelado.', 'Lição: cuidar do clima da Terra protege até os lugares mais gelados e distantes.'],
       en: ['Polar Regions & Auroras', 'Penguins, snow and glowing auroras under starry skies.', 'Lesson: caring for Earth’s climate protects even the coldest, farthest worlds.'],
-      es: ['Regiones Polares', 'Pingüinos, nieve y auroras bajo las estrellas.', 'Lección: cuidar el clima protege incluso los polos más lejanos.']
+      es: ['Regiones Polares', 'Pingüinos, nieve y auroras bajo las estrellas.', 'Lección: cuidar el clima protege incluso los polos más lejanos.'],
+      fr: ['Régions Polaires & Aurores', 'Manchots, neige douce et aurores dansant sous le ciel étoilé.', 'Leçon : protéger le climat de la Terre préserve même les pôles les plus lointains.'],
+      ja: ['極地とオーロラ', 'ペンギンやふわふわの雪、星空に舞うオーロラ。', '学び：地球の気候を大切にすれば、遠い氷の世界の仲間たちも守れます。']
     },
     {
       img: 'assets/turistinha/bioma-lago.jpg',
       pt: ['Rios & Lagos de Água Doce', 'Vitórias-régias, peixinhos e aves aquáticas em harmonia.', 'Lição: a água doce é um tesouro precioso que alimenta plantas, bichos e pessoas.'],
       en: ['Rivers & Freshwater Lakes', 'Water lilies, fish and waterbirds living in harmony.', 'Lesson: freshwater is a precious treasure shared by plants, animals and people.'],
-      es: ['Ríos y Lagos', 'Nenúfares, peces y aves acuáticas en armonía.', 'Lección: el agua dulce es un tesoro compartido por toda la naturaleza.']
+      es: ['Ríos y Lagos', 'Nenúfares, peces y aves acuáticas en armonía.', 'Lección: el agua dulce es un tesoro compartido por toda la naturaleza.'],
+      fr: ['Rivières & Lacs d’Eau Douce', 'Nénuphars géants, petits poissons et oiseaux aquatiques en harmonie.', 'Leçon : l’eau douce est un trésor précieux partagé par les plantes, les animaux et nous.'],
+      ja: ['川と淡水の湖', 'オオオニバス、小さな魚や水鳥たちが仲良く暮らす水辺。', '学び：きれいな淡水は、植物・動物・人みんなにとって大切な宝物です。']
     },
     {
       img: 'assets/turistinha/bioma-parque.jpg',
       pt: ['Parques & Natureza Urbana', 'Patos, flores, caminhos verdes e convivência ao ar livre.', 'Lição: a natureza também mora pertinho de nós, nos parques e praças da cidade.'],
       en: ['Parks & Urban Nature', 'Ducks, blooming trees and peaceful green pathways.', 'Lesson: nature also lives right beside us in city parks and gardens.'],
-      es: ['Parques y Naturaleza Urbana', 'Patos, flores y senderos verdes.', 'Lección: la naturaleza también vive cerca en los parques de la ciudad.']
+      es: ['Parques y Naturaleza Urbana', 'Patos, flores y senderos verdes.', 'Lección: la naturaleza también vive cerca en los parques de la ciudad.'],
+      fr: ['Parcs & Nature Urbaine', 'Canards, fleurs, allées vertes et vie en plein air.', 'Leçon : la nature vit aussi tout près de nous, dans les parcs et jardins de la ville.'],
+      ja: ['公園と身近な自然', 'アヒルや花々、緑の小道でのびのび過ごす時間。', '学び：自然は遠い場所だけでなく、街の公園や広場にも息づいています。']
     },
     {
       img: 'assets/turistinha/bioma-fazenda.jpg',
       pt: ['Campo & Fazenda', 'Cavalos, aves, hortas e amizade carinhosa com os animais.', 'Lição: respeito, carinho e gratidão pelos animais e pelos alimentos da terra.'],
       en: ['Countryside & Farm', 'Horses, birds, gardens and gentle animal friendship.', 'Lesson: kindness toward animals and gratitude for what the earth grows.'],
-      es: ['Campo y Granja', 'Caballos, aves y convivencia cariñosa con animales.', 'Lección: respeto por los animales y gratitud por los frutos de la tierra.']
+      es: ['Campo y Granja', 'Caballos, aves y convivencia cariñosa con animales.', 'Lección: respeto por los animales y gratitud por los frutos de la tierra.'],
+      fr: ['Campagne & Ferme', 'Chevaux, oiseaux, potagers et tendre amitié avec les animaux.', 'Leçon : respect, tendresse et gratitude envers les animaux et les fruits de la terre.'],
+      ja: ['牧場と田園', '馬や鳥たち、畑の恵みとのやさしいふれあい。', '学び：動物への思いやりと、大地の恵みへの感謝の心を育みます。']
     },
     {
       img: 'assets/turistinha/bioma-copacabana.jpg',
       pt: ['Rio de Janeiro & Montanhas', 'A nave de bolhas sobrevoando o encontro do mar com a mata.', 'Lição: cidade, oceano e montanha podem conviver em equilíbrio e beleza.'],
       en: ['Rio de Janeiro & Mountains', 'The bubble saucer soaring where ocean meets lush peaks.', 'Lesson: cities, oceans and mountains can coexist in harmony.'],
-      es: ['Río de Janeiro y Montañas', 'La nave de burbujas volando entre el mar y la sierra.', 'Lección: ciudad, mar y montaña pueden convivir en equilibrio.']
+      es: ['Río de Janeiro y Montañas', 'La nave de burbujas volando entre el mar y la sierra.', 'Lección: ciudad, mar y montaña pueden convivir en equilibrio.'],
+      fr: ['Rio de Janeiro & Montagnes', 'La soucoupe à bulles survolant la rencontre de l’océan et de la forêt.', 'Leçon : ville, océan et montagne peuvent coexister en équilibre et en beauté.'],
+      ja: ['リオデジャネイロと山々', '海と緑の山々が出会う空を飛ぶシャボン玉の宇宙船。', '学び：街と海と山は、美しい調和の中で共に生きることができます。']
     },
     {
       img: 'assets/turistinha/bioma-bahia.jpg',
       pt: ['Costa Tropical & Bahia', 'Coqueiros, cores quentes e a energia solar do litoral brasileiro.', 'Lição: celebrar a diversidade cultural e natural de cada canto do planeta.'],
       en: ['Tropical Coast & Bahia', 'Palm trees, warm sunlight and Brazilian coastal life.', 'Lesson: celebrating the natural and cultural richness of every corner of Earth.'],
-      es: ['Costa Tropical y Bahía', 'Palmeras, sol cálido y energía costera brasileña.', 'Lección: celebrar la diversidad natural y cultural del planeta.']
+      es: ['Costa Tropical y Bahía', 'Palmeras, sol cálido y energía costera brasileña.', 'Lección: celebrar la diversidad natural y cultural del planeta.'],
+      fr: ['Côte Tropicale & Bahia', 'Cocotiers, couleurs chaudes et énergie solaire du littoral brésilien.', 'Leçon : célébrer la diversité culturelle et naturelle de chaque recoin de la planète.'],
+      ja: ['トロピカル海岸・バイーア', 'ヤシの木と太陽の光あふれるブラジルの海辺の風景。', '学び：地球のすみずみにある自然と文化の豊かさを分かち合おう。']
     }
   ],
   copy: {
@@ -2069,9 +2107,121 @@ const TURISTINHA_DATA = {
       bible_tab2: 'BIBLIA COMPLETA Y NAVE',
       bible_zoom: 'Haz clic en la lámina para ampliar ↗',
       partner_kicker: 'MULTIPLATAFORMA • TV, STREAMING Y LICENCIAS',
-      partner_title: 'Un universo original listo para TV, streaming, educación ambiental y licenciamiento.',
+      partner_title: 'Un universo original listo para TV, streaming, educación ambiental y licencias.',
       partner_desc: 'Creado por Beats and Frames Lab, con narrativa visual universal para mercados internacionales.',
       partner_cta: 'HABLAR SOBRE ALIANZAS →'
+    },
+    fr: {
+      eyebrow: 'SÉRIE ORIGINALE BEATS AND FRAMES LAB • UNIVERS JEUNESSE 3D • ÉDUCATION ENVIRONNEMENTALE',
+      title: 'TURISTINHA ESPACIAL',
+      lead: 'Un petit extraterrestre explorateur qui a traversé la galaxie dans sa soucoupe à bulles de savon, s’est posé sur Terre et est tombé amoureux de notre nature — invitant les 0–5 ans à découvrir la faune, la flore, les biomes et le respect de l’environnement avec calme, musique et poésie.',
+      cta_watch: 'VOIR LE SPÉCIAL NOËL ↓',
+      cta_biomes: 'EXPLORER LES 10 BIOMES ↓',
+      cta_channel: 'CHAÎNE YOUTUBE ↗',
+      stat1: ['0 À 5 ANS', 'Petite enfance sans hyperstimulation'],
+      stat2: ['10 BIOMES', 'Faune, flore & éducation écologique'],
+      stat3: ['SOUCOUPE À BULLES', 'Propulsion propre & récit universel'],
+      ship_badge: 'VAISSEAU POSÉ • SECTEUR PLANÈTE TERRE',
+      ship_title: 'La Soucoupe à Bulles de Savon',
+      ship_desc: 'Posée doucement entre nuages et jardins terrestres, la soucoupe de Turistinha possède un dôme transparent articulé et une propulsion 100 % propre aux bulles de savon iridescentes — symbole ludique d’une technologie douce.',
+      horiz_kicker: 'ÉPISODE EN LECTURE AUTO • SPÉCIAL NOËL & CLIPS 16:9',
+      horiz_heading: 'ÉPISODES & CLIPS MUSICAUX',
+      horiz_sub: 'Le spécial « Le Noël des Animaux » démarre automatiquement à votre arrivée. Activez le son en un clic ou choisissez un autre épisode ci-dessous.',
+      live_autoplay: '▶ EN LECTURE • AUTOPLAY',
+      unmute_btn: '🔊 ACTIVER LE SON DE L’ÉPISODE',
+      play_ep: 'REGARDER AVEC LE SON ▶',
+      open_yt: 'Ouvrir sur YouTube ↗',
+      char_kicker: 'DÉCOUVREZ LE PERSONNAGE • IDENTITÉ & UNIVERS',
+      char_heading: 'QUI EST TURISTINHA ESPACIAL ?',
+      char_lead: 'Loin des héros bruyants et frénétiques, Turistinha Espacial est un petit visiteur intergalactique au cœur doux et aux yeux remplis de curiosité. Après avoir posé sa soucoupe à bulles sur Terre, il contemple chaque papillon, corail ou feuille comme la plus grande merveille de l’univers.',
+      char_traits: [
+        { icon: '👒', title: 'Chapeau d’Explorateur', desc: 'Toujours prêt à parcourir les sentiers, observer la nature et saluer le soleil comme la pluie.' },
+        { icon: '📷', title: 'Appareil Photo sur la Poitrine', desc: 'Au lieu de capturer les animaux, Turistinha photographie chaque rencontre pour chérir la nature.' },
+        { icon: '🎒', title: 'Sac à Dos d’Expédition', desc: 'Emporte son carnet de terrain et ses outils d’observation pour cataloguer fleurs, sons et biomes.' },
+        { icon: '🫧', title: 'Soucoupe à Bulles de Savon', desc: 'Sans fumée ni bruit : elle plane paisiblement au-dessus des océans, forêts et montagnes.' }
+      ],
+      edu_kicker: 'PÉDAGOGIE & MISSION • PETITE ENFANCE',
+      edu_heading: 'L’ÉDUCATION ENVIRONNEMENTALE PAR L’ÉMERVEILLEMENT',
+      edu_sub: 'Conçu pour les 0–5 ans et leurs familles, Turistinha Espacial transforme la conscience écologique en tendresse, curiosité et beauté visuelle.',
+      edu_pillars: [
+        { num: '01', icon: '🌿', title: 'Empathie Réelle envers la Faune et la Flore', body: 'Les animaux vivent dans leurs vrais habitats — récifs, forêts, rivières, fermes et pôles — éveillant respect et affection dès le plus jeune âge.' },
+        { num: '02', icon: '💧', title: 'Conscience Écologique Ludique', body: 'Sans discours pesant, chaque épisode montre pourquoi l’eau propre, les arbres et un climat équilibré comptent pour tous les êtres vivants.' },
+        { num: '03', icon: '🫧', title: 'Rythme Apaisant & Zéro Hyperstimulation', body: 'Animation 3D contemplative, palette douce et mélodies originales offrent aux tout-petits un espace pour respirer et observer.' },
+        { num: '04', icon: '🎵', title: 'Langage Musical Universel', body: 'Guidé par des chansons originales et une narration visuelle limpide, chaque épisode voyage sans frontières à l’école, à la TV et en streaming.' }
+      ],
+      biomes_kicker: 'ATLAS PLANÈTE TERRE • 10 ÉCOSYSTÈMES',
+      biomes_heading: 'BIOMES, FAUNE & FLORE EXPLORÉS',
+      biomes_sub: 'Cliquez sur une scène pour l’agrandir en plein écran. Chaque biome présente un véritable écosystème, ses habitants et une leçon écologique.',
+      shorts_kicker: 'ÉPISODES VERTICAUX • 9:16',
+      shorts_heading: 'SHORTS DE TURISTINHA',
+      shorts_sub: 'Capsules musicales et petites découvertes au format vertical pour l’écran mobile.',
+      play_short: 'LIRE LE SHORT ▶',
+      bible_kicker: 'DESIGN DE PERSONNAGE & ART 3D',
+      bible_heading: 'BIBLE VISUELLE & DESIGN DU VAISSEAU',
+      bible_sub: 'Model sheet officiel en 4 vues, palette chromatique, dôme articulé, propulsion à bulles de savon, sac à dos et appareil photo.',
+      bible_tab1: 'MODEL SHEET — 4 VUES',
+      bible_tab2: 'BIBLE COMPLÈTE & VAISSEAU',
+      bible_zoom: 'Cliquez sur la planche pour l’agrandir en plein écran ↗',
+      partner_kicker: 'MULTIPLATEFORME • TV, STREAMING, ÉCOLES & LICENCES',
+      partner_title: 'Un univers original prêt pour la TV, le streaming, l’éducation environnementale et les licences.',
+      partner_desc: 'Créé par Beats and Frames Lab, Turistinha Espacial allie direction 3D cinématographique, musique originale et narration écologique universelle.',
+      partner_cta: 'PARLER PARTENARIATS →'
+    },
+    ja: {
+      eyebrow: 'BEATS AND FRAMES LAB オリジナル • 3Dキッズアニメ • 環境教育',
+      title: 'トゥリスチーニャ・エスパシアル',
+      lead: 'シャボン玉で動く宇宙船で銀河を旅し、地球に降り立った小さな宇宙の探検家。美しい地球の自然に心を奪われたトゥリスチーニャが、0〜5歳の子どもたちと一緒に動物・植物・10のバイオームと環境への思いやりを、穏やかな音楽と映像美で楽しく発見します。',
+      cta_watch: 'クリスマス特別編を見る ↓',
+      cta_biomes: '10のバイオームを探検 ↓',
+      cta_channel: 'YOUTUBEチャンネル ↗',
+      stat1: ['0〜5歳向け', '過度な刺激のない優しい演出'],
+      stat2: ['10のバイオーム', '生き物と環境を学ぶ物語'],
+      stat3: ['シャボン玉宇宙船', 'クリーンな動力と言葉を超える表現'],
+      ship_badge: '宇宙船着陸中 • 地球セクター',
+      ship_title: 'シャボン玉の宇宙船',
+      ship_desc: '雲と地球の庭のあいだにそっと着陸した宇宙船。透明な開閉式ドームと、虹色のシャボン玉だけで動く100%クリーンな推進装置は、地球にやさしいテクノロジーの象徴です。',
+      horiz_kicker: '自動再生エピソード • クリスマス特別編＆16:9作品',
+      horiz_heading: 'エピソード＆ミュージックビデオ',
+      horiz_sub: 'ページを開くと「動物たちのクリスマス」が自動で再生されます。ワンクリックで音声をオンにするか、下のエピソードをお選びください。',
+      live_autoplay: '▶ 再生中 • オートプレイ',
+      unmute_btn: '🔊 エピソードの音声をオンにする',
+      play_ep: '音声付きで再生 ▶',
+      open_yt: 'YouTubeで開く ↗',
+      char_kicker: 'キャラクター紹介 • 世界観と個性',
+      char_heading: 'トゥリスチーニャ・エスパシアルってだれ？',
+      char_lead: 'にぎやかで刺激の強すぎるヒーローとは違い、トゥリスチーニャはやさしい心と好奇心いっぱいの瞳をもつ小さな宇宙からの旅人。地球の蝶やサンゴ、葉っぱ、アリクイのすべてを宇宙で一番の不思議として見つめます——まるで初めて世界を知る子どものように。',
+      char_traits: [
+        { icon: '👒', title: '探検ハット', desc: '森の小道を歩き、太陽や雨とも仲良くなる探検家のトレードマーク。' },
+        { icon: '📷', title: '胸元のカメラ', desc: '生き物を捕まえるのではなく、素敵な出会いを写真に収めて自然を大切にします。' },
+        { icon: '🎒', title: '探検リュック', desc: 'フィールドノートと観察道具を入れて、花や音、自然環境を記録します。' },
+        { icon: '🫧', title: 'シャボン玉の宇宙船', desc: '煙も騒音もゼロ。海や森、山々の上を静かにふんわり飛びます。' }
+      ],
+      edu_kicker: '教育テーマ＆目的 • 乳幼児向け',
+      edu_heading: '感動からはじまる環境教育',
+      edu_sub: '0〜5歳のお子さまとご家族のために生まれ、環境への意識をやさしさ・好奇心・美しい映像体験へと変えていきます。',
+      edu_pillars: [
+        { num: '01', icon: '🌿', title: '生き物と自然へのまっすぐな思いやり', body: 'サンゴ礁、熱帯雨林、川、牧場、氷の世界など本物の生息地で動物たちを描き、幼い頃から命を大切にする心を育みます。' },
+        { num: '02', icon: '💧', title: '楽しく身につくエコ意識', body: '難しい説教ではなく、きれいな水や木々、健やかな気候が動物や私たちにとってなぜ大切かをやさしく伝えます。' },
+        { num: '03', icon: '🫧', title: '穏やかなテンポ＆刺激を抑えた設計', body: '落ち着いた3Dアニメーション、調和のとれた色彩、オリジナル音楽が、子どもの心にゆったり観察し感じる余白をつくります。' },
+        { num: '04', icon: '🎵', title: '音楽と映像のユニバーサル言語', body: 'オリジナル楽曲と分かりやすい映像表現により、言葉の壁を超えて世界中の家庭・学校・TV・配信へ届けられます。' }
+      ],
+      biomes_kicker: '地球アトラス • 10の生態系',
+      biomes_heading: '探検するバイオーム・動物・植物',
+      biomes_sub: '気になるシーンをクリックすると全画面で拡大できます。それぞれのバイオームに本物の生態系とやさしい環境メッセージが込められています。',
+      shorts_kicker: '縦型ショート • 9:16',
+      shorts_heading: 'トゥリスチーニャ・ショート',
+      shorts_sub: 'スマートフォンで気軽に楽しめる短い音楽クリップと自然の発見。',
+      play_short: 'ショートを再生 ▶',
+      bible_kicker: 'キャラクターデザイン＆3Dアート',
+      bible_heading: 'ビジュアルバイブル＆宇宙船設定',
+      bible_sub: '公式4面モデルシート、カラーパレット、開閉式ドームの宇宙船、シャボン玉推進、リュックとカメラの設定画。',
+      bible_tab1: 'モデルシート（4面図）',
+      bible_tab2: '公式バイブル＆宇宙船',
+      bible_zoom: '画像をクリックして全画面で拡大 ↗',
+      partner_kicker: 'マルチプラットフォーム • TV・配信・教育・ライセンス',
+      partner_title: 'TV放送、配信サービス、環境教育プロジェクト、ライセンス展開に対応するオリジナルIP。',
+      partner_desc: 'Beats and Frames Lab制作。映画品質の3D演出、オリジナル音楽、環境への想いを、国境を超える映像表現で届けます。',
+      partner_cta: 'パートナーシップのご相談 →'
     }
   }
 };
