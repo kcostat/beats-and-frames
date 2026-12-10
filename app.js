@@ -1958,7 +1958,7 @@ const TURISTINHA_DATA = {
       bible_zoom: 'Clique na prancha para ampliar em tela cheia ↗',
       partner_kicker: 'MULTIPLATAFORMA • TV, STREAMING, ESCOLAS & LICENCIAMENTO',
       partner_title: 'Um universo autoral pronto para TV, streaming, projetos de educação ambiental e licenciamento.',
-      partner_desc: 'Criado na Beats and Frames Lab por Kiko Costato, Turistinha Espacial une direção cinematográfica 3D, música original e propósito ecológico com narrativa universal.',
+      partner_desc: 'Criado pela Beats and Frames Lab, Turistinha Espacial une direção cinematográfica 3D, música original e propósito ecológico com narrativa universal.',
       partner_cta: 'CONVERSAR SOBRE PARCERIAS →'
     },
     en: {
@@ -2014,7 +2014,7 @@ const TURISTINHA_DATA = {
       bible_zoom: 'Click the artwork to inspect fullscreen ↗',
       partner_kicker: 'MULTIPLATFORM • TV, STREAMING, SCHOOLS & LICENSING',
       partner_title: 'An original kids IP built for broadcast TV, streaming, environmental education and licensing.',
-      partner_desc: 'Created at Beats and Frames Lab by Kiko Costato, Turistinha Espacial blends cinematic 3D craft, original music and universal ecological storytelling.',
+      partner_desc: 'Created by Beats and Frames Lab, Turistinha Espacial blends cinematic 3D craft, original music and universal ecological storytelling.',
       partner_cta: 'DISCUSS PARTNERSHIPS →'
     },
     es: {
@@ -2070,7 +2070,7 @@ const TURISTINHA_DATA = {
       bible_zoom: 'Haz clic en la lámina para ampliar ↗',
       partner_kicker: 'MULTIPLATAFORMA • TV, STREAMING Y LICENCIAS',
       partner_title: 'Un universo original listo para TV, streaming, educación ambiental y licenciamiento.',
-      partner_desc: 'Creado en Beats and Frames Lab por Kiko Costato, con narrativa visual universal para mercados internacionales.',
+      partner_desc: 'Creado por Beats and Frames Lab, con narrativa visual universal para mercados internacionales.',
       partner_cta: 'HABLAR SOBRE ALIANZAS →'
     }
   }
