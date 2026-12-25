@@ -973,7 +973,7 @@ function initWork() {
 const VISIBLE_SERIES_IDS = ['voltagem_t1'];
 
 async function initCatalog() {
-  const res = await fetch('data/catalogo.json?v=15');
+  const res = await fetch('data/catalogo.json?v=16');
   const fullCatalog = await res.json();
   const catalog = fullCatalog.filter(s => VISIBLE_SERIES_IDS.includes(s.id));
   const tabsEl = document.getElementById('series-tabs');
