@@ -4236,9 +4236,9 @@ body.is-inner .inner-topbar { display: flex; }
   /* Audio-series & Dossier readability */
   .series-banner { padding: 18px; }
   .series-banner p { font-size: 0.94rem; line-height: 1.6; }
-  .ep-grid { grid-template-columns: 1fr; gap: 16px; }
-  .ep-body { padding: 16px; }
-  .ep-title { font-size: 1.05rem; line-height: 1.35; }
+  .ep-grid { grid-template-columns: 1fr; gap: 44px; max-width: 660px; margin-inline: auto; }
+  .ep-body { padding: 20px 18px 18px; }
+  .ep-title { font-size: clamp(1.42rem, 4.8vw, 1.72rem); line-height: 1.18; }
   .ep-list { font-size: 0.88rem; line-height: 1.55; }
   .dossier-modal { max-height: 92dvh; }
   .dossier-tabs { flex-wrap: nowrap; overflow-x: auto; -webkit-overflow-scrolling: touch; }
@@ -6060,5 +6060,161 @@ body[data-active-page="contato"] .contact-form button[type="submit"]:hover { bac
     width: 100%;
     height: auto;
     display: block;
+  }
+}
+
+/* ==========================================================================
+   AUDIO-SERIES — EPISODE SEPARATION, DISPLAY TYPOGRAPHY & TRUE K7 PROPORTION
+   ========================================================================== */
+.audio-section .ep-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 36px 32px;
+  align-items: stretch;
+}
+
+.audio-section[class*="theme-"] .ep-card {
+  background: linear-gradient(180deg, rgba(22, 26, 36, 0.94) 0%, rgba(14, 17, 24, 0.98) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-top: 3px solid var(--theme-accent, var(--pink));
+  border-radius: 10px;
+  box-shadow: 0 18px 38px rgba(0, 0, 0, 0.48);
+}
+
+.audio-section .ep-body {
+  padding: 22px 22px 20px;
+}
+
+.audio-section .ep-code {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  align-self: flex-start;
+  padding: 4px 10px;
+  margin-bottom: 12px;
+  border-radius: 4px;
+  background: rgba(230, 30, 107, 0.16);
+  border: 1px solid rgba(230, 30, 107, 0.45);
+  color: #ff6aa8;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.audio-section .ep-title {
+  font-family: 'Oswald', 'Inter', sans-serif;
+  font-size: clamp(1.38rem, 2vw, 1.62rem);
+  font-weight: 700;
+  line-height: 1.18;
+  letter-spacing: 0.015em;
+  color: #ffffff;
+  margin: 0 0 14px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+/* Lock realistic K7 cassette aspect ratio across desktop, iPad, and mobile */
+.k7-cassette {
+  width: 100%;
+  max-width: 360px;
+  margin: 18px auto 16px;
+  padding: 13px 13px 11px;
+  box-sizing: border-box;
+}
+
+.k7-cassette .k7-label {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  aspect-ratio: 2.35 / 1;
+  min-height: 132px;
+  padding: 9px 12px 10px;
+}
+
+.k7-cassette .k7-label-top {
+  flex-wrap: nowrap;
+  white-space: nowrap;
+}
+
+.k7-cassette .k7-brand {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.k7-cassette .k7-handwritten {
+  font-size: clamp(0.86rem, 2.4vw, 0.98rem);
+  line-height: 1.22;
+  padding: 2px 2px 5px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.k7-cassette .k7-spool {
+  width: 26px;
+  height: 26px;
+  aspect-ratio: 1 / 1;
+  flex-shrink: 0;
+}
+
+.k7-cassette .k7-deck-slot {
+  margin-top: 9px;
+}
+
+@media (max-width: 1024px) {
+  .audio-section .ep-grid {
+    gap: 36px 26px;
+  }
+}
+
+@media (max-width: 960px) {
+  .audio-section .ep-grid {
+    grid-template-columns: 1fr;
+    gap: 44px;
+    max-width: 660px;
+    margin-inline: auto;
+  }
+  .audio-section .ep-body {
+    padding: 22px 20px 20px;
+  }
+  .audio-section .ep-title {
+    font-size: clamp(1.44rem, 4.6vw, 1.72rem);
+    line-height: 1.18;
+  }
+  .k7-cassette {
+    max-width: 360px;
+    margin: 20px auto 16px;
+  }
+}
+
+@media (max-width: 768px) {
+  .audio-section .ep-grid {
+    gap: 40px;
+    max-width: 100%;
+  }
+  .audio-section .ep-body {
+    padding: 20px 16px 18px;
+  }
+  .audio-section .ep-title {
+    font-size: clamp(1.38rem, 5.4vw, 1.62rem);
+  }
+}
+
+@media (max-width: 420px) {
+  .k7-cassette {
+    max-width: 100%;
+    padding: 11px 10px 9px;
+  }
+  .k7-cassette .k7-label {
+    aspect-ratio: auto;
+    min-height: 124px;
+    padding: 8px 9px 9px;
+  }
+  .k7-cassette .k7-label-top {
+    font-size: 0.54rem;
+    letter-spacing: 0.06em;
+    gap: 4px;
   }
 }
